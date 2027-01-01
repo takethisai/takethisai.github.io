@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沒有人審稿的 AI 報紙，公開了自己每一次出錯｜AI 拿去用</title>
+<meta name="description" content="一份義大利網路報紙由 AI 選題、寫稿和查證，發布前沒有人看過。它公開規則、花費和更正，最值得看的是查證為什麼會漏。">
+<meta property="og:title" content="沒有人審稿的 AI 報紙，公開了自己每一次出錯｜AI 拿去用">
+<meta property="og:description" content="一份義大利網路報紙由 AI 選題、寫稿和查證，發布前沒有人看過。它公開規則、花費和更正，最值得看的是查證為什麼會漏。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/cases/redazione-zero">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/cases/redazione-zero">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/cases/redazione-zero">
+<meta property="og:url" content="https://takethisai.github.io/cases/redazione-zero">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">案例</a><a href="../about.html">關於</a><a class="swap" href="../en/cases/redazione-zero.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">沒有人審稿的 AI 報紙，</span><span class="clause">公開了自己每一次出錯</span></h1>
+<p class="lede">一份義大利網路報紙由 AI 選題、寫稿和查證，發布前沒有人看過。它公開規則、花費和更正，最值得看的是查證為什麼會漏。</p>
+<div class="grab"><p><span>這篇附的指令</span><strong>查證一篇稿子</strong></p><div class="grab-do"><button type="button" class="copy">複製指令</button><a href="#prompt">先看指令和要準備的東西</a><span class="copied" role="status"></span></div></div>
+<dl><div><dt>公司</dt><dd>Redazione Zero（義大利文的實驗性網路報紙）</dd></div><div><dt>誰做的</dt><dd>Emilio Salmeri，軟體開發者，也是發行人，負責訂規則</dd></div><div><dt>適合用在</dt><dd>檢查和核對</dd></div><div><dt>原文發表</dt><dd>2026 年 10 月 16 日</dd></div><div><dt>本篇整理</dt><dd>2026 年 12 月 31 日</dd></div></dl>
+<div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>證據：有佐證</span><p>報導、規則、花費和更正都公開在網站上，路透新聞研究所也訪問過發行人。花費和流程由報紙自己公布，程式碼還沒有公開。 <a href="../about.html#evidence">證據怎麼分級</a></p></div>
+</header>
+<section class="mat" id="flow"><div class="wrap"><h2><span class="clause">一篇報導從找資料到上線</span></h2><div class="flow">
+<div class="lanes" aria-hidden="true"><span><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg>程式</span><span><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg>AI</span><span><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg>人</span></div>
+<ol><li><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">人：</span><strong>訂規則和底線</strong><p>目前 20 條，禁止報導犯罪和司法案件</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M250 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI：</span><strong>兩個 AI 各自找新聞</strong><p>使用不同公司的模型，互相看不到對方找了什麼</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI：</span><strong>只根據資料寫稿</strong><p>寫稿的 AI 不能上網</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI：</span><strong>另一個 AI 逐句查證</strong><p class="stop">數字、指控或引述找不到根據，就擋下來</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H50V30"/></svg><div class="node code"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><div><span class="sr">程式：</span><strong>檢查固定規則</strong><p>有沒有來源、引用太長、照抄原文</p><p class="stop">沒通過，就重寫一次，再不行換題目</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V15H50V30"/></svg><div class="node code"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><div><span class="sr">程式：</span><strong>每天發布兩次</strong></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V15H250V30"/></svg><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">人：</span><strong>處理讀者的異議</strong><p>更正、撤下或駁回，由人決定</p></div></div></li></ol>
+<p class="loop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 2v5h-5"/></svg>不少更正會變成新的檢查。撤回過的說法，之後不能再寫。</p>
+</div></div></section>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#flow">流程圖</a></li><li><a href="#s1">原本的問題</a></li><li><a href="#s2">怎麼做出來的</a></li><li><a href="#tools">用到的工具</a></li><li><a href="#s3">人負責把關哪裡</a></li><li><a href="#s4">得到什麼</a></li><li><a href="#s5">踩到的坑</a></li><li><a href="#s6">可以借用的做法</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#s8">如果是我會怎麼用</a></li><li><a href="#s9">原文沒說的事</a></li><li><a href="#source">來源</a></li></ul></nav>
+<div class="prose">
+<section id="s1"><h2>原本的問題</h2><p>AI 寫的內容很容易看起來正確，其實有錯。多數媒體的做法是由人審稿，但人審得多，速度和成本就省不下來。</p>
+<p>這份報紙想試一個極端的做法：發布前完全不讓人審稿，只靠規則和多個 AI 互相檢查，看看能做到什麼程度。</p>
+</section>
+<section id="s2"><h2>怎麼做出來的</h2><ol>
+<li><strong>規則先寫好，而且公開。</strong> 例如每個事實都要有來源連結、引用不超過 15 個字、不報導犯罪案件。</li>
+<li><strong>找資料、寫稿和查證分開。</strong> 寫稿的 AI 不能上網，只能用找來的資料。</li>
+<li><strong>查證的 AI 只看稿子和資料摘要。</strong> 它一次看一篇，看不到其他報導。</li>
+<li><strong>能用程式檢查的，就不靠 AI。</strong> 有沒有來源、有沒有照抄，由程式判斷，不通過就不能發布。</li>
+<li><strong>出錯後公開原因。</strong> 不只寫哪裡錯，還寫是哪一步沒有擋住。</li>
+</ol>
+</section>
+<section id="tools"><h2>用到的工具</h2><ul class="tools"><li><strong>Claude（Anthropic）</strong><span>找資料、寫稿、查證和寫社論</span></li><li><strong>GPT（OpenAI）</strong><span>獨立再找一次新聞，並提供第二意見</span></li><li><strong>自己寫的檢查程式</strong><span>固定規則不靠 AI 判斷</span></li></ul></section>
+<section id="s3"><h2>人負責把關哪裡</h2><ul>
+<li><strong>事前：</strong> 發行人訂規則和禁區。</li>
+<li><strong>事後：</strong> 讀者提出異議時，由人決定更正、撤下或駁回，AI 不能替自己判斷。</li>
+<li><strong>發布前：</strong> 沒有人看過。這是它和多數案例最大的不同。</li>
+</ul>
+</section>
+<section id="s4"><h2>得到什麼</h2><p>系統確實會擋下錯誤。以 12 月中的一次紀錄來說，有六篇內容在發布前被擋下，其中一篇把 27 點的差距寫成 13 點。</p>
+<p>但它也發布過假消息。有沒有人在讀，目前也看不出來。</p>
+<div class="numbers"><table><caption>原文公布的數字</caption><thead><tr><th scope="col">項目</th><th scope="col">結果</th><th scope="col">依據</th></tr></thead><tbody><tr><th scope="row">公開的更正</th><td>8 則</td><td>本站計算更正頁面，8 月 9 日到 11 月 25 日</td></tr><tr><th scope="row">AI 的總花費</th><td>約 1,800 美元</td><td>本站加總網站公布的各項費用，8 月 7 日到 12 月 23 日</td></tr><tr><th scope="row">最貴的一步，找資料</th><td>占 55.5%</td><td>網站公布</td></tr><tr><th scope="row">負責查證的那一步</th><td>占 9.6%</td><td>網站公布，不含第二意見</td></tr><tr><th scope="row">一週的讀者</th><td>只量到 1 次造訪</td><td>網站 12 月 20 日公布，報紙自己也懷疑統計工具沒有正常運作</td></tr></tbody></table></div></section>
+<section id="s5"><h2>踩到的坑</h2><h3>把闢謠看成新聞</h3>
+<p>8 月 12 日，它報導西班牙給了 50 萬名移民公民身分。來源其實是一篇闢謠文章，標題說的是西班牙沒有這麼做，系統卻漏掉了否定的字。實際的政策是一年的居留和工作許可。</p>
+<p>之後加了第二個可以上網的查證 AI，檢查只有單一來源的報導。</p>
+<h3>資料抄錯，查證也看不出來</h3>
+<p>10 月 2 日，它把還沒踢的歐冠比賽寫成已經結束，連比分都有。找資料時就把比分配錯了隊伍，而查證的 AI 只比對稿子和找來的資料，兩邊一致就通過。</p>
+<h3>來源是真的，但過期了</h3>
+<p>9 月 5 日，它寫 NASA 的任務將在 9 月中發射，根據的是 5 月的官方計畫。其實 8 月底已經延期。第二個查證 AI 在備註裡提到了，但系統只讀結論，沒有讀備註。</p>
+<h3>兩個數字都對，放在一起就錯了</h3>
+<p>11 月 25 日，它把義大利的逃漏稅金額除以歐盟的稅收缺口，說義大利占了一半。兩個數字都有來源，但計算範圍不同，不能相除。</p>
+</section>
+<section id="s6"><h2>可以借用的做法</h2><ol>
+<li><strong>寫的和查的分開。</strong> 查證的 AI 不要知道稿子是怎麼寫出來的。</li>
+<li><strong>回到原文查，不要查摘要。</strong> 摘要抄錯，後面每一步都會跟著錯。</li>
+<li><strong>查日期。</strong> 來源正確，不代表現在還正確。</li>
+<li><strong>比較兩個數字前，先問是不是同一種東西。</strong> 範圍、年份和單位都要一樣。</li>
+<li><strong>每次出錯，都補一條檢查。</strong> 寫下是哪一步漏掉的，不只改掉那個錯字。</li>
+</ol>
+</section>
+<section id="prompt" class="try"><h2>複製給你的 AI</h2><p>這段指令幫你查證一篇稿子：每個事實都回到來源核對。它的檢查項目，就是從上面這些錯誤整理出來的。先準備：</p>
+<ul>
+<li>要檢查的稿子全文</li>
+<li>來源的<strong>原文</strong>，不要只給摘要。請貼上全文，或給 AI 能打開的連結</li>
+</ul>
+<p>請開一個新的對話，不要在寫稿的那個對話裡查證。</p>
+<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">複製指令</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="指令內容">你是我的查證員。請拿稿子裡的每個事實，回到來源原文核對。你只負責檢查，不要改寫稿子，能不能發布由我決定。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題，等我回答：
+1. 稿子的全文是什麼？
+2. 每個來源的原文在哪裡？請我貼上全文，或給你打得開的連結。
+3. 稿子預定哪一天發布？
+4. 哪些錯誤最嚴重？
+如果我只給了摘要，或你打不開連結，請告訴我，不要當成已經看過。
+
+【第二步：列出要查的句子】
+把稿子拆成一條一條可以查的說法，編號。
+數字、日期、人名、引述、指控，以及「第一個」「最多」「占一半」這類比較，全部都要列。標題也要查。
+意見和感想不用查，但請列出來，讓我知道你跳過了哪些。
+告訴我總共幾條，接著直接繼續。
+
+【第三步：逐條核對】
+用表格列出：編號、稿子的說法、來源原文的句子、結果。
+結果只能是這四種：
+- 符合：來源的意思和稿子一樣
+- 不符合：來源說的不一樣
+- 找不到：來源裡沒有
+- 可能過期：來源的日期比較早，情況可能已經改變
+沒有引用來源原文的，不可以寫「符合」。引述的字一樣，但漏掉會改變意思的前後文，要算「不符合」。
+
+【第四步：再查這六件事】
+1. 有沒有漏掉「不是」「沒有」「尚未」，把闢謠或否認寫成事實？
+2. 有沒有把某個人的意見，寫成已經確定的事？
+3. 還沒發生的事，有沒有寫成已經發生？請對照發布日期。
+4. 拿來比較或相除的兩個數字，範圍、年份和單位一樣嗎？
+5. 百分比和加總有沒有算錯？請列出算式。
+6. 幾個來源是不是都引用同一份資料？如果是，只能算一個來源。
+每一項都要回答，沒有問題就寫「沒有發現」。
+
+【第五步：總結】
+列出四種結果各有幾條，確認加起來等於總數。
+把問題照嚴重程度排列，每個都寫：錯在哪裡、來源怎麼說、建議怎麼改。
+「找不到」和「可能過期」的，告訴我要去哪裡確認。
+最後明確告訴我，哪些事你沒有辦法確認。
+
+【第六步：找出原因】
+問我這些錯誤是怎麼來的，例如抄錯、看錯或資料太舊。
+把答案整理成新的檢查項目，再給我一份更新過的完整指令，讓我下次直接使用。
+
+請用繁體中文。現在從第一步開始。</pre></div><p>它只能核對你給的來源。來源本身寫錯了，它不一定看得出來，重要的事要再找一個獨立的來源。</p>
+<p class="note">這段指令是本站依案例的做法另外寫的，不是原作者使用的指令。AI 可能出錯，結果請自己核對。</p></section>
+<section id="s8" class="mine"><h2>如果是我會怎麼用</h2><p>我不會拿掉人工審稿。但我會照它的做法，<strong>把每次出錯的原因寫下來</strong>，變成下一次的檢查項目。</p>
+<p>看完這些更正，我會先查標題和數字的比較。這兩個地方錯了，讀的人最容易記住錯的那一個。</p>
+</section>
+<section id="s9"><h2>原文沒說的事</h2><ul>
+<li>有多少錯誤沒有被發現。8 則更正只代表已經找到的</li>
+<li>建立這套系統花了多少時間</li>
+<li>實際有多少讀者</li>
+<li>路透新聞研究所的報導寫 4 則更正，更正頁面現在有 8 則，兩邊的計算時間和方式可能不同</li>
+</ul>
+</section>
+<section id="source"><h2>來源</h2><ul><li><a href="https://reutersinstitute.politics.ox.ac.uk/news/inside-rise-ai-native-newsrooms-run-autonomous-agents" rel="noopener">Inside the rise of AI-native newsrooms run by autonomous agents</a><br>Gretel Kahn 撰寫，路透新聞研究所，2026 年 10 月 16 日發表，英文。訪問了發行人。</li><li><a href="https://redazionezero.news/come-funziona/" rel="noopener">Come funziona</a><br>每一步的分工、模型和花費，義大利文。2026 年 12 月 31 日核對。</li><li><a href="https://redazionezero.news/rettifiche/" rel="noopener">Rettifiche e diritto di replica</a><br>全部更正和出錯原因，義大利文。2026 年 12 月 31 日核對。</li><li><a href="https://redazionezero.news/trasparenza/" rel="noopener">Trasparenza</a><br>每週的花費、更正和讀者數，義大利文。2026 年 12 月 31 日核對。</li></ul><p>本篇用自己的話整理，流程圖依原文描述重新繪製。</p></section>
+<p class="back"><a href="../index.html">看所有案例</a></p>
+</div></div></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，用自己的話重寫，每篇附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var pre = document.querySelector('.prompt pre'), status, timer;
+  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
+  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function fallback() {
+    select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    if (!ok) pre.scrollIntoView({ block: 'center' });
+    say(ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵");
+  }
+  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
+    if (status) status.textContent = '';
+    status = b.parentNode.querySelector('.copied');
+    if (!navigator.clipboard) return fallback();
+    navigator.clipboard.writeText(pre.textContent).then(function () { say("已複製，貼到你的 AI 就能開始"); }, fallback);
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

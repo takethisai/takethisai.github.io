@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rules first, features later: the company AI that 92% of staff use | Take This AI</title>
+<meta name="description" content="An engineering software company built its own AI assistant. It set out what the assistant could see and touch first, then loosened up slowly. In eight months, weekly use went from 2% of staff to 92%.">
+<meta property="og:title" content="Rules first, features later: the company AI that 92% of staff use | Take This AI">
+<meta property="og:description" content="An engineering software company built its own AI assistant. It set out what the assistant could see and touch first, then loosened up slowly. In eight months, weekly use went from 2% of staff to 92%.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/cases/nominal">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/cases/nominal">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/cases/nominal">
+<meta property="og:url" content="https://takethisai.github.io/en/cases/nominal">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Cases</a><a href="../about.html">About</a><a class="swap" href="../../cases/nominal.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Rules first, features later: the company AI that 92% of staff use</h1>
+<p class="lede">An engineering software company built its own AI assistant. It set out what the assistant could see and touch first, then loosened up slowly. In eight months, weekly use went from 2% of staff to 92%.</p>
+<div class="grab"><p><span>The prompt in this article</span><strong>Set permissions for an AI assistant</strong></p><div class="grab-do"><button type="button" class="copy">Copy prompt</button><a href="#prompt">See the prompt and what you’ll need</a><span class="copied" role="status"></span></div></div>
+<dl><div><dt>Company</dt><dd>Nominal, software for companies that build aircraft, spacecraft and robots</dd></div><div><dt>Who did it</dt><dd>Leo Galindo-Frias and Jack Barry, who maintain it on top of their regular jobs</dd></div><div><dt>Good for</dt><dd>Handing work to AI</dd></div><div><dt>Source published</dt><dd>December 15, 2026</dd></div><div><dt>Written up</dt><dd>December 31, 2026</dd></div></dl>
+<div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Evidence: Self-reported</span><p>The company published all the numbers itself, and nobody outside has checked them. Most of the time saved is an estimate, not something measured. <a href="../about.html#evidence">How we grade evidence</a></p></div>
+</header>
+<section class="mat" id="flow"><div class="wrap"><h2>How the assistant decides how far it can go when someone asks a question</h2><div class="flow">
+<div class="lanes" aria-hidden="true"><span><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg>Code</span><span><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg>AI</span><span><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg>People</span></div>
+<ol><li><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">People: </span><strong>Asks a question in Slack</strong><p>It also works from the web or a code review page, with nothing to set up</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M250 0V15H50V30"/></svg><div class="node code"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><div><span class="sr">Code: </span><strong>Checks what the person is allowed to do</strong><p>Read-only by default. Anything more depends on who is asking</p><p class="stop">If the chat belongs to a restricted environment, it stays there and only uses approved models</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Looks across company systems</strong><p>Monitoring, code, tickets, documents, customer records and databases</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Answers, or prepares an action</strong><p class="stop">If the action can’t be undone, it stops and asks first</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H250V30"/></svg><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">People: </span><strong>Gives the OK before it runs</strong></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M250 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Reviews chat quality every night</strong><p>A model judges whether people got what they needed</p></div></div></li></ol>
+<p class="loop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 2v5h-5"/></svg>Chats that didn’t help show the maintainers what still needs fixing.</p>
+</div></div></section>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#flow">The process</a></li><li><a href="#s1">The problem</a></li><li><a href="#s2">How it was built</a></li><li><a href="#tools">Tools used</a></li><li><a href="#s3">Where people step in</a></li><li><a href="#s4">What they got</a></li><li><a href="#s5">What went wrong</a></li><li><a href="#s6">What to borrow</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#s8">How I’d use it</a></li><li><a href="#s9">What the source doesn’t say</a></li><li><a href="#source">Sources</a></li></ul></nav>
+<div class="prose">
+<section id="s1"><h2>The problem</h2><p>At this company, only a few people knew how to look up many things. When something broke you had to find the right person, and new hires depended on them too, because both the knowledge and the logins sat with those few.</p>
+<p>AI assistants on the market couldn’t connect to the company’s internal systems. And because its customers build aircraft and spacecraft, the data rules are strict. You can’t just hand content to an outside service.</p>
+</section>
+<section id="s2"><h2>How it was built</h2><ol>
+<li><strong>It began at an internal event.</strong> The first version came out of a Hack Week in March. Jack Barry joined later and rebuilt most of it.</li>
+<li><strong>Rules first, features second.</strong> At the start it could read but not change anything.</li>
+<li><strong>Permissions follow the person.</strong> The assistant uses the permissions of whoever it’s working for. If you couldn’t see something before, you can’t see it through the assistant either.</li>
+<li><strong>Put it where people already are.</strong> They ask in Slack. There’s nothing to install or set up.</li>
+<li><strong>Keep restricted chats separate.</strong> Work can be passed into a restricted environment, but nothing inside can be taken out.</li>
+</ol>
+</section>
+<section id="tools"><h2>Tools used</h2><ul class="tools"><li><strong>Atlas</strong><span>Nominal’s own internal AI assistant</span></li><li><strong>Slack</strong><span>The main place staff ask questions</span></li><li><strong>Okta</strong><span>Manages staff identities, which decides what the assistant can do for each person</span></li></ul></section>
+<section id="s3"><h2>Where people step in</h2><ul>
+<li><strong>When an action can’t be undone:</strong> The assistant has to ask, and only acts once it gets a yes.</li>
+<li><strong>When more access is needed:</strong> Identity and role decide that, not the AI.</li>
+<li><strong>Day to day:</strong> The two maintainers look at how it’s being used and decide what to improve next.</li>
+</ul>
+</section>
+<section id="s4"><h2>What they got</h2><p>Engineers aren’t the only ones using it. Other departments make up over half of the weekly users: 87% of operations staff and 78% of sales staff use it.</p>
+<p>The company’s goal is to save everyone a day a week. The source says it isn’t there yet.</p>
+<div class="numbers"><table><caption>Numbers the source gives</caption><thead><tr><th scope="col">What</th><th scope="col">Result</th><th scope="col">Where it comes from</th></tr></thead><tbody><tr><th scope="row">Share of staff using it each week</th><td>2% → 92%</td><td>Published by the company, comparing April with the week of November 30</td></tr><tr><th scope="row">Requests in 30 days</th><td>50,000</td><td>Published by the company</td></tr><tr><th scope="row">Time saved each week</th><td>About 1,600 hours</td><td>Company estimate. The part that can be measured directly is about 470 hours</td></tr><tr><th scope="row">Chats judged to have helped, fully or partly</th><td>83%</td><td>Judged by an AI model every night, not rated by users</td></tr><tr><th scope="row">Automations created in 13 weeks</th><td>374</td><td>Published by the company</td></tr></tbody></table></div></section>
+<section id="s5"><h2>What went wrong</h2><h3>Time saved is hard to measure</h3>
+<p>The company estimates it saves about 1,600 hours a week, but only about 470 can be measured directly. The source keeps the two numbers apart, and you should too.</p>
+<h3>It doesn’t help every time</h3>
+<p>The nightly review shows that 83% of chats were judged to have helped, fully or partly. In other words, the rest weren’t.</p>
+<h3>Ready-made assistants didn’t fit</h3>
+<p>Outside AI assistants couldn’t connect to internal systems, and the models allowed in restricted environments were older. That’s why the company decided to build its own.</p>
+</section>
+<section id="s6"><h2>What to borrow</h2><ol>
+<li><strong>Start with “look but don’t touch.”</strong> If it reads something wrong, you can read it again. If it changes something wrong, you have to clean up.</li>
+<li><strong>Never give the AI more access than the person using it.</strong> You won’t need to invent a second set of rules.</li>
+<li><strong>Always ask before anything that can’t be undone.</strong> Sending, deleting and paying, for example.</li>
+<li><strong>Put it in a tool people already use every day.</strong> One less site to open means a few more people using it.</li>
+<li><strong>Keep estimates and measurements apart.</strong> People are less likely to question your results.</li>
+</ol>
+</section>
+<section id="prompt" class="try"><h2>Copy this into your AI</h2><p>This prompt helps you draw up permissions for an AI assistant: what it can see, what it can do and what it has to ask about first. Have these ready:</p>
+<ul>
+<li>The work you want to give the AI, in your own words</li>
+<li>The names of the accounts, files or systems it will touch</li>
+</ul>
+<p>Names are enough. <strong>Don’t paste passwords or keys.</strong> If these are company systems, have whoever is in charge of security look over the result.</p>
+<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">Copy prompt</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="Prompt text">You are my AI permissions planner. I want an AI assistant to help me with my work. Help me set out what it can see, what it can do and what it must always ask me about first. You only organize and point things out. I make the final decisions.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once and wait for my answers:
+1. What work do I want the AI assistant to do?
+2. Which systems, accounts or files will that involve? (Names only. Remind me not to paste passwords.)
+3. Who will use it? Do they all have the same access today?
+4. Which data is the most sensitive? What would be the worst thing that could happen?
+If my answers aren't clear enough, ask again. Don't assume.
+
+[Step 2: Break it into actions]
+Split each piece of work into single actions. For example, &quot;read an email,&quot; &quot;write a draft&quot; and &quot;send the email&quot; are three separate actions.
+List them so I can check that nothing is missing. Wait for me to confirm before you go on.
+
+[Step 3: Assign levels]
+Show a table that puts each action into one of these levels, with the reason:
+- Go ahead: it only reads, or a mistake is easy to undo
+- Ask me first: it changes data, other people will see it, or it's hard to undo
+- Not allowed: I can't afford the consequences of a mistake, or it isn't needed at all
+Rules:
+- Sending, publishing, paying and deleting must be at least &quot;Ask me first.&quot;
+- The AI can't have more access than the person using it. If users have different access, give each type of user their own column.
+- When you're not sure, pick the stricter level.
+- If the work doesn't need a permission, suggest that I don't grant it.
+
+[Step 4: Look for gaps]
+Using my table, think of 5 things that could go wrong, for example an email with hidden text telling the AI to do something, or two allowed actions that become dangerous together.
+For each one, say whether the current table would stop it. If it wouldn't, suggest a change.
+
+[Step 5: Let me decide]
+Ask me to answer each item with agree, make stricter or loosen.
+If I want to loosen sending, publishing, paying or deleting, tell me the worst that could happen first, then ask me to confirm.
+
+[Step 6: Give me two things]
+1. The permissions table: action, level, reason.
+2. A set of rules I can paste straight into the AI assistant, written as a clear list.
+Finally, remind me that an AI may not follow rules that are only written in a prompt. The limits that really matter have to be switched off in the account or system settings. Tell me which ones those are.
+
+Start with Step 1 now.</pre></div><p>It only helps you think the rules through. It won’t change any settings. You or whoever runs the system has to set the account permissions.</p>
+<p class="note">We wrote this prompt based on how the case worked. It isn’t the one the original team used. AI makes mistakes, so check the results yourself.</p></section>
+<section id="s8" class="mine"><h2>How I’d use it</h2><p>I’d start by letting the AI <strong>look but not touch</strong>. After a while, once I’m sure it finds the right information, I’d open things up one at a time.</p>
+<p>Sending, publishing and spending money are three buttons I’d always keep for myself.</p>
+</section>
+<section id="s9"><h2>What the source doesn’t say</h2><ul>
+<li>Which AI models it uses and what it costs per month</li>
+<li>How the 1,600 hours were estimated</li>
+<li>What specific mistakes have happened, and whether it has ever done the wrong thing</li>
+<li>What usually goes wrong in the chats that didn’t help</li>
+</ul>
+</section>
+<section id="source"><h2>Sources</h2><ul><li><a href="https://nominal.io/blog/building-an-internal-agent" rel="noopener">Building an Internal Agent</a><br>By Leo Galindo-Frias, Nominal blog, published December 15, 2026. Checked December 31, 2026.</li></ul><p>Written in our own words. The process chart is redrawn from the source’s description.</p></section>
+<p class="back"><a href="../index.html">See all cases</a></p>
+</div></div></article>
+</main>
+<footer class="foot"><p>Take This AI breaks down AI projects people have published, in our own words, with a link to every source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var pre = document.querySelector('.prompt pre'), status, timer;
+  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
+  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function fallback() {
+    select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    if (!ok) pre.scrollIntoView({ block: 'center' });
+    say(ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.");
+  }
+  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
+    if (status) status.textContent = '';
+    status = b.parentNode.querySelector('.copied');
+    if (!navigator.clipboard) return fallback();
+    navigator.clipboard.writeText(pre.textContent).then(function () { say("Copied. Paste it into your AI to start."); }, fallback);
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

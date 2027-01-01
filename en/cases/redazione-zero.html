@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An AI newspaper with no human editor published every mistake it made | Take This AI</title>
+<meta name="description" content="At this Italian online paper, AI picks the stories, writes them and checks the facts. Nobody reads them before they go live. Its rules, costs and corrections are public, and the most useful part is why its fact-checks failed.">
+<meta property="og:title" content="An AI newspaper with no human editor published every mistake it made | Take This AI">
+<meta property="og:description" content="At this Italian online paper, AI picks the stories, writes them and checks the facts. Nobody reads them before they go live. Its rules, costs and corrections are public, and the most useful part is why its fact-checks failed.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/cases/redazione-zero">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/cases/redazione-zero">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/cases/redazione-zero">
+<meta property="og:url" content="https://takethisai.github.io/en/cases/redazione-zero">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Cases</a><a href="../about.html">About</a><a class="swap" href="../../cases/redazione-zero.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>An AI newspaper with no human editor published every mistake it made</h1>
+<p class="lede">At this Italian online paper, AI picks the stories, writes them and checks the facts. Nobody reads them before they go live. Its rules, costs and corrections are public, and the most useful part is why its fact-checks failed.</p>
+<div class="grab"><p><span>The prompt in this article</span><strong>Fact-check a draft</strong></p><div class="grab-do"><button type="button" class="copy">Copy prompt</button><a href="#prompt">See the prompt and what you’ll need</a><span class="copied" role="status"></span></div></div>
+<dl><div><dt>Company</dt><dd>Redazione Zero, an experimental online newspaper in Italian</dd></div><div><dt>Who did it</dt><dd>Emilio Salmeri, software developer and publisher, who sets the rules</dd></div><div><dt>Good for</dt><dd>Checking and reconciling</dd></div><div><dt>Source published</dt><dd>October 16, 2026</dd></div><div><dt>Written up</dt><dd>December 31, 2026</dd></div></dl>
+<div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Evidence: Partly checkable</span><p>The stories, rules, costs and corrections are all public on its site, and the Reuters Institute interviewed the publisher. The costs and process are the paper’s own account, and the code isn’t public yet. <a href="../about.html#evidence">How we grade evidence</a></p></div>
+</header>
+<section class="mat" id="flow"><div class="wrap"><h2>From finding a story to putting it online</h2><div class="flow">
+<div class="lanes" aria-hidden="true"><span><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg>Code</span><span><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg>AI</span><span><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg>People</span></div>
+<ol><li><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">People: </span><strong>Sets the rules and limits</strong><p>20 rules so far. Crime and court cases are off limits</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M250 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Two AIs look for news separately</strong><p>They run on models from different companies and can’t see each other’s finds</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Writes only from the research</strong><p>The AI that writes can’t go online</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Another AI checks it line by line</strong><p class="stop">A number, accusation or quote with nothing behind it gets blocked</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H50V30"/></svg><div class="node code"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><div><span class="sr">Code: </span><strong>Checks the fixed rules</strong><p>Missing sources, long quotes, copied text</p><p class="stop">If it fails, it’s rewritten once. If it fails again, the topic is swapped</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V15H50V30"/></svg><div class="node code"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><div><span class="sr">Code: </span><strong>Publishes twice a day</strong></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V15H250V30"/></svg><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">People: </span><strong>Handles reader complaints</strong><p>A person decides whether to correct, remove or reject</p></div></div></li></ol>
+<p class="loop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 2v5h-5"/></svg>Many corrections turn into new checks. A claim that has been withdrawn can’t be used again.</p>
+</div></div></section>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#flow">The process</a></li><li><a href="#s1">The problem</a></li><li><a href="#s2">How it was built</a></li><li><a href="#tools">Tools used</a></li><li><a href="#s3">Where people step in</a></li><li><a href="#s4">What they got</a></li><li><a href="#s5">What went wrong</a></li><li><a href="#s6">What to borrow</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#s8">How I’d use it</a></li><li><a href="#s9">What the source doesn’t say</a></li><li><a href="#source">Sources</a></li></ul></nav>
+<div class="prose">
+<section id="s1"><h2>The problem</h2><p>AI writing can easily look right and still be wrong. Most newsrooms have people review it, but the more they review, the less time and money they save.</p>
+<p>This paper wanted to try the extreme version. No human review before publishing at all, just rules and several AIs checking each other. How far could that go?</p>
+</section>
+<section id="s2"><h2>How it was built</h2><ol>
+<li><strong>Write the rules first, and make them public.</strong> For example: every fact needs a source link, quotes can’t run past 15 words, and no crime stories.</li>
+<li><strong>Keep research, writing and checking apart.</strong> The AI that writes can’t go online. It can only use the research it’s given.</li>
+<li><strong>The checker sees only the draft and a summary of the research.</strong> It looks at one article at a time and can’t see the others.</li>
+<li><strong>If code can check it, don’t use AI.</strong> Code decides whether sources are missing or text was copied. If a piece fails, it can’t be published.</li>
+<li><strong>When something goes wrong, publish the reason.</strong> They say not just what was wrong, but which step let it through.</li>
+</ol>
+</section>
+<section id="tools"><h2>Tools used</h2><ul class="tools"><li><strong>Claude (Anthropic)</strong><span>Research, writing, fact-checking and editorials</span></li><li><strong>GPT (OpenAI)</strong><span>Searches for news separately and gives a second opinion</span></li><li><strong>Their own checking code</strong><span>Handles the fixed rules so AI doesn’t have to judge them</span></li></ul></section>
+<section id="s3"><h2>Where people step in</h2><ul>
+<li><strong>Beforehand:</strong> The publisher sets the rules and the off-limits topics.</li>
+<li><strong>Afterward:</strong> When readers complain, a person decides whether to correct, remove or reject. The AI doesn’t get to judge itself.</li>
+<li><strong>Before publishing:</strong> Nobody looks. That’s the biggest difference from most cases.</li>
+</ul>
+</section>
+<section id="s4"><h2>What they got</h2><p>The system does stop mistakes. In one log from mid-December, six pieces were blocked before publishing. One of them had turned a 27-point gap into 13 points.</p>
+<p>But it has also published false news. And so far there’s no telling whether anyone is reading.</p>
+<div class="numbers"><table><caption>Numbers the source gives</caption><thead><tr><th scope="col">What</th><th scope="col">Result</th><th scope="col">Where it comes from</th></tr></thead><tbody><tr><th scope="row">Public corrections</th><td>8</td><td>We counted them on the corrections page, August 9 to November 25</td></tr><tr><th scope="row">Total spent on AI</th><td>About $1,800</td><td>We added up the costs listed on the site, August 7 to December 23</td></tr><tr><th scope="row">The most expensive step, research</th><td>55.5% of the cost</td><td>Published on the site</td></tr><tr><th scope="row">The fact-checking step</th><td>9.6% of the cost</td><td>Published on the site, not counting the second opinion</td></tr><tr><th scope="row">Readers in one week</th><td>Only 1 visit recorded</td><td>Published on December 20. The paper itself suspects its tracking isn’t working</td></tr></tbody></table></div></section>
+<section id="s5"><h2>What went wrong</h2><h3>It read a debunking as news</h3>
+<p>On August 12, it reported that Spain had given citizenship to 500,000 migrants. The source was actually a fact-check whose headline said Spain had <em>not</em> done that. The system dropped the “not.” The real policy was a one-year residence and work permit.</p>
+<p>They then added a second fact-checking AI that can go online, to look at stories with only one source.</p>
+<h3>The research was wrong, so the check passed</h3>
+<p>On October 2, it reported a Champions League match as finished, score included, before it had been played. The research step had matched a score to the wrong teams. The checker only compares the draft with the research, and the two agreed.</p>
+<h3>The source was real, but out of date</h3>
+<p>On September 5, it wrote that a NASA mission would launch in mid-September, based on an official plan from May. The launch had already been pushed back in late August. The second checker mentioned this in its notes, but the system only reads the verdict, not the notes.</p>
+<h3>Both numbers were right, but not together</h3>
+<p>On November 25, it divided Italy’s tax evasion figure by the EU’s tax gap and said Italy made up half. Both numbers had sources, but they measured different things, so one can’t be divided by the other.</p>
+</section>
+<section id="s6"><h2>What to borrow</h2><ol>
+<li><strong>Keep the writer and the checker apart.</strong> The checker shouldn’t know how the draft was written.</li>
+<li><strong>Check against the original, not a summary.</strong> If the summary is wrong, every step after it is wrong too.</li>
+<li><strong>Check the dates.</strong> A source can be right and still no longer be true.</li>
+<li><strong>Before comparing two numbers, ask if they’re the same kind of thing.</strong> Scope, year and unit all have to match.</li>
+<li><strong>Add a check after every mistake.</strong> Write down which step missed it. Don’t just fix the error.</li>
+</ol>
+</section>
+<section id="prompt" class="try"><h2>Copy this into your AI</h2><p>This prompt helps you fact-check a draft by taking every fact back to its source. Its checklist comes from the mistakes above. Have these ready:</p>
+<ul>
+<li>The full text of the draft</li>
+<li>The <strong>original</strong> sources, not just summaries. Paste the full text or give links the AI can open</li>
+</ul>
+<p>Start a new chat. Don’t fact-check in the same chat where the draft was written.</p>
+<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">Copy prompt</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="Prompt text">You are my fact-checker. Trace every fact in the draft to its original source and check it. You only check. Don't rewrite the draft. I decide whether it gets published.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once and wait for my answers:
+1. What is the full text of the draft?
+2. Where is the original text of each source? Ask me to paste the full text or give you links you can open.
+3. What date will the draft be published?
+4. Which mistakes would be the most serious?
+If I only gave you a summary, or you can't open a link, tell me. Don't act as if you've read it.
+
+[Step 2: List what needs checking]
+Break the draft into separate claims that can be checked, and number them.
+Include every number, date, name, quote and accusation, plus comparisons such as &quot;the first,&quot; &quot;the most&quot; or &quot;half of.&quot; Check the headline too.
+Opinions and impressions don't need checking, but list them so I know what you skipped.
+Tell me how many claims there are, then carry on without waiting.
+
+[Step 3: Check each one]
+Show a table with: number, what the draft says, the exact sentence in the source, result.
+The result can only be one of these four:
+- Matches: the source means the same thing as the draft
+- Doesn't match: the source says something different
+- Not found: it isn't in the source
+- May be out of date: the source is older and things may have changed
+If you can't quote the source, you can't write &quot;Matches.&quot; If a quote has the right words but leaves out context that changes its meaning, it &quot;Doesn't match.&quot;
+
+[Step 4: Check these six things as well]
+1. Did the draft drop a &quot;not,&quot; &quot;no&quot; or &quot;not yet&quot; and turn a denial or a debunking into a fact?
+2. Did it present one person's opinion as settled fact?
+3. Did it describe something that hasn't happened yet as if it had? Compare with the publication date.
+4. Where two numbers are compared or divided, do their scope, year and unit match?
+5. Are the percentages and totals right? Show the math.
+6. Do several sources rely on the same original? If so, count them as one source.
+Answer all six. If there's no problem, write &quot;Nothing found.&quot;
+
+[Step 5: Sum up]
+Give the count for each of the four results and confirm they add up to the total.
+List the problems from most to least serious. For each one: what's wrong, what the source says and how to fix it.
+For &quot;Not found&quot; and &quot;May be out of date,&quot; tell me where to confirm it.
+Finish by telling me clearly what you were not able to confirm.
+
+[Step 6: Find the cause]
+Ask me how these mistakes happened, for example copied wrong, misread or old information.
+Turn my answers into new checks, then give me an updated version of this whole prompt so I can use it straight away next time.
+
+Start with Step 1 now.</pre></div><p>It can only check against the sources you give it. If a source is wrong, it may not notice, so find a second, independent source for anything important.</p>
+<p class="note">We wrote this prompt based on how the case worked. It isn’t the one the original team used. AI makes mistakes, so check the results yourself.</p></section>
+<section id="s8" class="mine"><h2>How I’d use it</h2><p>I wouldn’t drop human review. But I would do what they do and <strong>write down the cause of every mistake</strong>, so it becomes a check for next time.</p>
+<p>After reading these corrections, the first things I’d check are the headline and any comparison of numbers. When those are wrong, the wrong version is the one readers are most likely to remember.</p>
+</section>
+<section id="s9"><h2>What the source doesn’t say</h2><ul>
+<li>How many mistakes nobody has caught. The 8 corrections are only the ones that were found</li>
+<li>How long the system took to build</li>
+<li>How many people actually read it</li>
+<li>Why the counts differ. The Reuters Institute article says 4 corrections, and the corrections page now shows 8. They may have counted at different times or in different ways</li>
+</ul>
+</section>
+<section id="source"><h2>Sources</h2><ul><li><a href="https://reutersinstitute.politics.ox.ac.uk/news/inside-rise-ai-native-newsrooms-run-autonomous-agents" rel="noopener">Inside the rise of AI-native newsrooms run by autonomous agents</a><br>By Gretel Kahn, Reuters Institute for the Study of Journalism, published October 16, 2026. Includes an interview with the publisher.</li><li><a href="https://redazionezero.news/come-funziona/" rel="noopener">Come funziona</a><br>What each step does, which models it uses and what it costs. In Italian. Checked December 31, 2026.</li><li><a href="https://redazionezero.news/rettifiche/" rel="noopener">Rettifiche e diritto di replica</a><br>Every correction and what caused it. In Italian. Checked December 31, 2026.</li><li><a href="https://redazionezero.news/trasparenza/" rel="noopener">Trasparenza</a><br>Weekly costs, corrections and reader numbers. In Italian. Checked December 31, 2026.</li></ul><p>Written in our own words. The process chart is redrawn from the source’s description.</p></section>
+<p class="back"><a href="../index.html">See all cases</a></p>
+</div></div></article>
+</main>
+<footer class="foot"><p>Take This AI breaks down AI projects people have published, in our own words, with a link to every source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var pre = document.querySelector('.prompt pre'), status, timer;
+  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
+  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function fallback() {
+    select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    if (!ok) pre.scrollIntoView({ block: 'center' });
+    say(ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.");
+  }
+  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
+    if (status) status.textContent = '';
+    status = b.parentNode.querySelector('.copied');
+    if (!navigator.clipboard) return fallback();
+    navigator.clipboard.writeText(pre.textContent).then(function () { say("Copied. Paste it into your AI to start."); }, fallback);
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

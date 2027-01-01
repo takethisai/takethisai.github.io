@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a marketer who had never coded writes ads in bulk with AI | Take This AI</title>
+<meta name="description" content="A marketer at Anthropic built two small AI tools. One swaps the text on ad images, the other writes Google ads. A person still checks everything before upload.">
+<meta property="og:title" content="How a marketer who had never coded writes ads in bulk with AI | Take This AI">
+<meta property="og:description" content="A marketer at Anthropic built two small AI tools. One swaps the text on ad images, the other writes Google ads. A person still checks everything before upload.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/cases/anthropic-ads">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/cases/anthropic-ads">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/cases/anthropic-ads">
+<meta property="og:url" content="https://takethisai.github.io/en/cases/anthropic-ads">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Cases</a><a href="../about.html">About</a><a class="swap" href="../../cases/anthropic-ads.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>How a marketer who had never coded writes ads in bulk with AI</h1>
+<p class="lede">A marketer at Anthropic built two small AI tools. One swaps the text on ad images, the other writes Google ads. A person still checks everything before upload.</p>
+<div class="grab"><p><span>The prompt in this article</span><strong>Write Google ad copy</strong></p><div class="grab-do"><button type="button" class="copy">Copy prompt</button><a href="#prompt">See the prompt and what you’ll need</a><span class="copied" role="status"></span></div></div>
+<dl><div><dt>Company</dt><dd>Anthropic, the AI company behind Claude</dd></div><div><dt>Who did it</dt><dd>Austin Lau, growth marketer with no coding background</dd></div><div><dt>Good for</dt><dd>Marketing and ads</dd></div><div><dt>Source published</dt><dd>January 26, 2026</dd></div><div><dt>Written up</dt><dd>December 31, 2026</dd></div></dl>
+<div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Evidence: Self-reported</span><p>This was published on Claude’s own website and features the company’s own product. Nobody outside has checked the results. <a href="../about.html#evidence">How we grade evidence</a></p></div>
+</header>
+<section class="mat" id="flow"><div class="wrap"><h2>How Google ad copy goes from data to an upload file</h2><div class="flow">
+<div class="lanes" aria-hidden="true"><span><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg>Code</span><span><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg>AI</span><span><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg>People</span></div>
+<ol><li><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">People: </span><strong>Types a custom command</strong><p>Typing /rsa starts it</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M250 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Asks for the data</strong><p>Ad results, current copy and keywords</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Checks three guides</strong><p>Brand voice, product accuracy and how to write Google ads</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Writes the first draft</strong><p>15 headlines and 4 descriptions per ad</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H250V30"/></svg><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">People: </span><strong>Edits line by line</strong><p>Selling point, tone and how it differs from competitors</p><p class="stop">The first try is often not good enough, so this goes back and forth</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M250 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI: </span><strong>Builds the upload file</strong></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H250V30"/></svg><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">People: </span><strong>Checks it, then uploads</strong></div></div></li></ol>
+<p class="loop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 2v5h-5"/></svg>Past ad results feed into the next batch of copy.</p>
+</div></div></section>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#flow">The process</a></li><li><a href="#s1">The problem</a></li><li><a href="#s2">How it was built</a></li><li><a href="#tools">Tools used</a></li><li><a href="#s3">Where people step in</a></li><li><a href="#s4">What they got</a></li><li><a href="#s5">What went wrong</a></li><li><a href="#s6">What to borrow</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#s8">How I’d use it</a></li><li><a href="#s9">What the source doesn’t say</a></li><li><a href="#source">Sources</a></li></ul></nav>
+<div class="prose">
+<section id="s1"><h2>The problem</h2><p>One responsive search ad on Google needs 15 different headlines, and they have to be refreshed every few weeks.</p>
+<p>That used to mean thinking up headlines in a spreadsheet, counting characters one by one and pasting them into the ad platform. Images took even longer: duplicate the frame, switch to a document to find the copy, switch back, paste. Then repeat that for a dozen versions in several sizes.</p>
+</section>
+<section id="s2"><h2>How it was built</h2><ol>
+<li><strong>Start with something that doesn’t matter.</strong> The first thing they asked the AI to make was a calculator, just to see what would happen.</li>
+<li><strong>Describe the problem in plain words.</strong> For the plugin, they only explained that they kept copying and pasting in Figma, and asked the AI to fix it.</li>
+<li><strong>Give the AI the manual.</strong> They had it read Figma’s official documentation, build a version that barely worked, then improve it bit by bit.</li>
+<li><strong>Turn the standards into files.</strong> Brand voice, product facts and Google ad rules each became a guide the AI can look up.</li>
+<li><strong>Turn the process into one command.</strong> Type one word and the AI knows what to ask for and what to do in what order.</li>
+</ol>
+</section>
+<section id="tools"><h2>Tools used</h2><ul class="tools"><li><strong>Claude Code</strong><span>Built the plugin and runs the copy process</span></li><li><strong>Figma</strong><span>Holds the ad designs. The plugin runs here</span></li><li><strong>Google Ads</strong><span>Runs the ads. Copy is uploaded as a file</span></li></ul></section>
+<section id="s3"><h2>Where people step in</h2><ul>
+<li><strong>Before it starts:</strong> The example copy the AI learns from was written by the product marketing and copywriting teams.</li>
+<li><strong>Along the way:</strong> Someone reads each line for its selling point and tone, and asks the AI for changes.</li>
+<li><strong>Before upload:</strong> A person checks the file.</li>
+</ul>
+</section>
+<section id="s4"><h2>What they got</h2><p>AI took over most of the copying, pasting and character counting. The time saved goes into testing more versions of the copy.</p>
+<p>The article’s headline says one ad went from 30 minutes to 30 seconds. The text separately says the plugin saves nearly 30 minutes on each bulk update. It doesn’t explain how either figure was worked out, so don’t use them to estimate your own time.</p>
+<div class="numbers"><table><caption>Numbers the source gives</caption><thead><tr><th scope="col">What</th><th scope="col">Result</th><th scope="col">Where it comes from</th></tr></thead><tbody><tr><th scope="row">Time to make one ad</th><td>30 minutes → 30 seconds</td><td>Published by the company. It doesn’t say whether human editing is included</td></tr><tr><th scope="row">Building the Figma plugin</th><td>About 45 to 60 minutes</td><td>Published by the company</td></tr><tr><th scope="row">Each bulk update of ad images</th><td>Nearly 30 minutes saved</td><td>Published by the company</td></tr><tr><th scope="row">Change in ad performance</th><td>Not published</td><td>The article only covers production time</td></tr></tbody></table></div></section>
+<section id="s5"><h2>What went wrong</h2><h3>The first draft is often not good enough</h3>
+<p>Austin Lau says the AI sometimes gets it wrong on the first try, and a lot of the time goes into going back and forth. What’s fast is the first draft, not the final one.</p>
+<h3>The plugin didn’t work right away</h3>
+<p>It took some debugging. The earliest version barely ran, but that was enough to show the idea could work.</p>
+<h3>No good examples, no good results</h3>
+<p>This works because the copy team had already written strong material. The article also says human judgment goes in before the AI starts.</p>
+</section>
+<section id="s6"><h2>What to borrow</h2><ol>
+<li><strong>Practice on something small.</strong> Get comfortable before you use it for real work.</li>
+<li><strong>Explain the problem, not the technology.</strong> Say which step is a pain and what you want to end up with.</li>
+<li><strong>Write down what “good copy” means, with examples.</strong> That gives the AI something to measure against.</li>
+<li><strong>Let code count the characters.</strong> AI often miscounts when it eyeballs the length.</li>
+<li><strong>Keep the last step for a person.</strong> Creating the file and uploading it are two separate jobs.</li>
+</ol>
+</section>
+<section id="prompt" class="try"><h2>Copy this into your AI</h2><p>This prompt helps you write 15 headlines and 4 descriptions for a Google search ad, then puts them in a spreadsheet file. Have these ready:</p>
+<ul>
+<li>Accurate product details, such as price, specs and when an offer ends</li>
+<li>2 to 5 lines of copy you think are good</li>
+<li>Keywords</li>
+<li>Past ad results, if you have them</li>
+</ul>
+<p>Use an AI that can run code, or the character counts won’t be reliable. If the material is confidential, check that your company allows you to upload it.</p>
+<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">Copy prompt</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="Prompt text">You are my ad copy assistant. Help me write one Google responsive search ad: 15 headlines and 4 descriptions. You only write drafts. I decide what gets used, and you must not upload anything for me.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once and wait for my answers:
+1. What are we selling? Ask me to paste accurate product details, including price, offers and end dates.
+2. Who is it for? What problem are they trying to solve when they search?
+3. What are the keywords?
+4. Ask me to paste 2 to 5 lines of copy I like and list any words you must not use.
+5. Are there past ad results you can look at?
+If the product details aren't enough, ask me for more. Don't fill in prices, statistics, awards or guarantees yourself.
+
+[Step 2: Write the guidelines]
+Turn my answers into three short guides:
+- Tone: what it sounds like, and what it doesn't
+- Facts: what we can say. Every item must come from the product details I gave you. Use the copy I like only as a reference for tone. Don't treat it as fact, and don't copy it.
+- Limits: headlines up to 30 characters, descriptions up to 90. Letters, numbers, spaces and punctuation each count as 1.
+Wait for my OK before you start writing.
+
+[Step 3: Write the drafts]
+Write 15 headlines and 4 descriptions.
+- Split the headlines into 5 angles with 3 each, for example: solving a problem, price, features, audience, call to action. Adjust the angles to fit the product.
+- Every headline has to make sense on its own, because Google will mix up the order.
+- If two say the same thing, keep only one.
+- Use a keyword in at least 3 headlines, but don't force it.
+
+[Step 4: Check with code]
+Use code to count the characters in every line. If you can't run code, tell me first. Don't count in your head.
+Rewrite anything over the limit, then count again.
+Show a table with: number, copy, character count, angle, and which fact it's based on.
+If a line has no fact behind it, delete it and write a new one.
+
+[Step 5: Let me choose]
+Ask me to mark each line keep, change or delete, and say why.
+Make my changes and count the characters again. If there are fewer than 15 headlines, write more to fill the gap.
+
+[Step 6: Hand it over]
+1. A CSV file with these columns: type, number, copy, character count.
+2. A &quot;copy decisions log&quot;: what I kept, what I deleted and why.
+3. An updated version of this whole prompt with the guides and the decisions log built in, so I can use it straight away next time.
+Remind me to double-check prices and offer end dates before uploading.
+
+Start with Step 1 now.</pre></div><p>The CSV is for you to check and copy from. Google Ads has its own column layout for bulk uploads, so download the official template and paste your copy into that.</p>
+<p class="note">We wrote this prompt based on how the case worked. It isn’t the one the original team used. AI makes mistakes, so check the results yourself.</p></section>
+<section id="s8" class="mine"><h2>How I’d use it</h2><p>I’d start by going through <strong>the copy I’ve kept and the copy I’ve thrown out</strong>, and write down why. Only then would I ask AI for anything new.</p>
+<p>This case looks like a story about AI writing fast, but what really does the work is the guides and examples. Without them, 30 seconds just gets you 15 very ordinary headlines.</p>
+</section>
+<section id="s9"><h2>What the source doesn’t say</h2><ul>
+<li>Whether the ads performed any better</li>
+<li>Whether the 30 seconds includes human editing and checking</li>
+<li>What’s actually in the three guides</li>
+<li>How many of the 15 headlines are usually ready to use</li>
+</ul>
+</section>
+<section id="source"><h2>Sources</h2><ul><li><a href="https://claude.com/blog/how-anthropic-uses-claude-marketing" rel="noopener">How Anthropic's Growth Marketing team cut ad creation time from 30 minutes to 30 seconds with Claude Code</a><br>Claude’s official blog, published January 26, 2026. Checked December 31, 2026.</li></ul><p>Written in our own words. The process chart is redrawn from the source’s description.</p></section>
+<p class="back"><a href="../index.html">See all cases</a></p>
+</div></div></article>
+</main>
+<footer class="foot"><p>Take This AI breaks down AI projects people have published, in our own words, with a link to every source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var pre = document.querySelector('.prompt pre'), status, timer;
+  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
+  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function fallback() {
+    select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    if (!ok) pre.scrollIntoView({ block: 'center' });
+    say(ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.");
+  }
+  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
+    if (status) status.textContent = '';
+    status = b.parentNode.querySelector('.copied');
+    if (!navigator.clipboard) return fallback();
+    navigator.clipboard.writeText(pre.textContent).then(function () { say("Copied. Paste it into your AI to start."); }, fallback);
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

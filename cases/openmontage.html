@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>還沒花錢就先讓你看分鏡：一套公開的 AI 影片流程｜AI 拿去用</title>
+<meta name="description" content="OpenMontage 把做影片拆成七個階段，每到花錢或難回頭的地方就停下來，等人同意。">
+<meta property="og:title" content="還沒花錢就先讓你看分鏡：一套公開的 AI 影片流程｜AI 拿去用">
+<meta property="og:description" content="OpenMontage 把做影片拆成七個階段，每到花錢或難回頭的地方就停下來，等人同意。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/cases/openmontage">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/cases/openmontage">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/cases/openmontage">
+<meta property="og:url" content="https://takethisai.github.io/cases/openmontage">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">案例</a><a href="../about.html">關於</a><a class="swap" href="../en/cases/openmontage.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">還沒花錢就先讓你看分鏡：</span><span class="clause">一套公開的 AI 影片流程</span></h1>
+<p class="lede">OpenMontage 把做影片拆成七個階段，每到花錢或難回頭的地方就停下來，等人同意。</p>
+<div class="grab"><p><span>這篇附的指令</span><strong>規劃影片、分鏡和預算</strong></p><div class="grab-do"><button type="button" class="copy">複製指令</button><a href="#prompt">先看指令和要準備的東西</a><span class="copied" role="status"></span></div></div>
+<dl><div><dt>公司</dt><dd>OpenMontage（公開程式碼的影片製作專案）</dd></div><div><dt>誰做的</dt><dd>calesthio，專案作者，說明裡寫這是利用晚上和週末做的</dd></div><div><dt>適合用在</dt><dd>做影片</dd></div><div><dt>原文發表</dt><dd>未標示</dd></div><div><dt>本篇整理</dt><dd>2026 年 12 月 31 日</dd></div></dl>
+<div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>證據：有佐證</span><p>程式碼和流程說明都公開，做法可以檢查。本站只讀了說明文件，沒有實際安裝或做出影片，費用是專案自己寫的。 <a href="../about.html#evidence">證據怎麼分級</a></p></div>
+</header>
+<section class="mat" id="flow"><div class="wrap"><h2><span class="clause">一句話怎麼變成一支影片</span></h2><div class="flow">
+<div class="lanes" aria-hidden="true"><span><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg>程式</span><span><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg>AI</span><span><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg>人</span></div>
+<ol><li><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">人：</span><strong>說想要什麼影片</strong><p>也可以貼一支喜歡的影片當參考</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M250 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI：</span><strong>上網查資料</strong></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI：</span><strong>提出企劃和費用</strong></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H250V30"/></svg><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">人：</span><strong>核准企劃、腳本和分鏡</strong><p class="stop">沒有核准紀錄，系統不會進入下一階段</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M250 0V15H150V30"/></svg><div class="node ai"><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><div><span class="sr">AI：</span><strong>產生圖片、影片和配音</strong><p>單次超過 0.5 美元先問，預設總額上限 10 美元</p></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0V15H250V30"/></svg><div class="node human"><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><div><span class="sr">人：</span><strong>逐場看過素材</strong></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M250 0V15H50V30"/></svg><div class="node code"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><div><span class="sr">程式：</span><strong>剪輯並輸出</strong></div></div></li>
+<li><svg class="wire" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V15H50V30"/></svg><div class="node code"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><div><span class="sr">程式：</span><strong>檢查成品</strong><p>有沒有黑畫面、沒聲音、少了字幕</p><p class="stop">檢查沒過，就不會拿給你看</p></div></div></li></ol>
+<p class="loop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 2v5h-5"/></svg>每次選了什麼工具、為什麼選、花了多少，都會留下紀錄。</p>
+</div></div></section>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#flow">流程圖</a></li><li><a href="#s1">原本的問題</a></li><li><a href="#s2">怎麼做出來的</a></li><li><a href="#tools">用到的工具</a></li><li><a href="#s3">人負責把關哪裡</a></li><li><a href="#s4">得到什麼</a></li><li><a href="#s5">踩到的坑</a></li><li><a href="#s6">可以借用的做法</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#s8">如果是我會怎麼用</a></li><li><a href="#s9">原文沒說的事</a></li><li><a href="#source">來源</a></li></ul></nav>
+<div class="prose">
+<section id="s1"><h2>原本的問題</h2><p>多數 AI 影片工具是輸入一句話，給你一小段畫面。但一支完整的影片還需要查資料、寫腳本、排分鏡、配音、剪輯和字幕。</p>
+<p>另一個問題是錢。影片生成是按次收費，如果腳本還沒想清楚就開始產生畫面，每改一次就要再付一次。</p>
+</section>
+<section id="s2"><h2>怎麼做出來的</h2><ol>
+<li><strong>照製作公司的順序走。</strong> 研究、企劃、腳本、分鏡、素材、剪輯、輸出，一共七個階段。</li>
+<li><strong>每個階段有一份文字說明。</strong> AI 助手先讀說明，再照著做。說明是一般文字，看得懂也改得動。</li>
+<li><strong>先估價再動手。</strong> 企劃階段就列出要用的工具和費用。</li>
+<li><strong>關卡是強制的。</strong> 沒有核准紀錄，程式不會讓下一階段開始。</li>
+<li><strong>輸出後自己檢查。</strong> 抽幾個畫面看有沒有全黑，也檢查聲音和字幕。</li>
+</ol>
+</section>
+<section id="tools"><h2>用到的工具</h2><ul class="tools"><li><strong>Claude Code、Cursor 等</strong><span>照著流程執行每一步的 AI 助手</span></li><li><strong>Veo、Kling、FLUX 等</strong><span>產生影片和圖片，付費</span></li><li><strong>Piper</strong><span>在自己電腦上產生配音，免費</span></li><li><strong>Remotion、HyperFrames、FFmpeg</strong><span>把素材合成影片</span></li></ul></section>
+<section id="s3"><h2>人負責把關哪裡</h2><ul>
+<li><strong>企劃：</strong> 方向和預算對不對。</li>
+<li><strong>腳本和分鏡：</strong> 花錢產生畫面之前，先看過每一場。</li>
+<li><strong>素材：</strong> 每一場的畫面能不能用。</li>
+<li><strong>發布：</strong> 要不要公開。</li>
+</ul>
+</section>
+<section id="s4"><h2>得到什麼</h2><p>公開的成果是一套可以下載使用的流程，和一批展示影片。說明裡列出解說動畫、產品廣告、紀錄片剪輯等類型。</p>
+<p>有一條路線不用付費工具：用公開的影像資料和免費配音，剪成一支影片。</p>
+<div class="numbers"><table><caption>原文公布的數字</caption><thead><tr><th scope="col">項目</th><th scope="col">結果</th><th scope="col">依據</th></tr></thead><tbody><tr><th scope="row">一支影片的費用</th><td>約 0.15 到 3 美元</td><td>專案說明的預估，不含使用 AI 助手的費用</td></tr><tr><th scope="row">預設的花費上限</th><td>10 美元</td><td>專案說明，可以自己修改</td></tr><tr><th scope="row">動筆前的搜尋次數</th><td>15 到 25 次以上</td><td>專案說明</td></tr><tr><th scope="row">成品能不能用的比例</th><td>沒有公布</td><td>說明裡展示的是挑選過的作品</td></tr></tbody></table></div></section>
+<section id="s5"><h2>踩到的坑</h2><p>說明文件沒有寫作者遇過的失敗，但從它設的檢查，看得出在防哪些問題：</p>
+<h3>說好是影片，結果像投影片</h3>
+<p>系統會檢查靜態圖片的比例和重複程度。說要有動態，結果大多是圖片，就會在輸出前擋下來。</p>
+<h3>不知不覺花太多</h3>
+<p>所以有事前估價、單次核准和總額上限。</p>
+<h3>需要會一點技術</h3>
+<p>自己安裝要有 Python、Node.js 和 FFmpeg。專案另外提供桌面版，本站沒有測試。</p>
+</section>
+<section id="s6"><h2>可以借用的做法</h2><ol>
+<li><strong>先核准文字，再產生畫面。</strong> 改一句腳本不用錢，改一段影片要。</li>
+<li><strong>每場寫出預估費用。</strong> 貴的那一場，先想有沒有便宜的做法。</li>
+<li><strong>關卡要擋得住。</strong> 只寫「請先問我」，AI 有時會跳過。</li>
+<li><strong>留下選擇的原因。</strong> 下次就知道哪個工具適合哪種畫面。</li>
+</ol>
+</section>
+<section id="prompt" class="try"><h2>複製給你的 AI</h2><p>這段指令幫你在花錢之前，先把企劃、腳本和分鏡談好。先準備：</p>
+<ul>
+<li>影片要講什麼、給誰看</li>
+<li>長度、尺寸和預算</li>
+<li>你打算用的影片工具，以及它的收費方式，不知道也可以</li>
+</ul>
+<p>用一般的聊天 AI 就能做，不用安裝任何東西。</p>
+<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">複製指令</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="指令內容">你是我的影片企劃。請幫我在花錢產生畫面之前，先把企劃、腳本和分鏡談好。你只負責文字和估算，不要產生圖片或影片。每一關都要等我同意。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題，等我回答：
+1. 影片要講什麼？看完希望對方做什麼？
+2. 給誰看？放在哪裡？長度和尺寸？
+3. 總預算多少？
+4. 我打算用哪個影片工具？每段最長幾秒？每段或每秒多少錢？
+5. 有哪些現成的照片、影片或標誌可以用？
+6. 有沒有一定要出現，或絕對不能出現的東西？
+收費方式不知道的，請寫「沒有資料」，不要自己猜價格。
+
+【第二步：企劃】
+提出 2 個不同的方向，每個用三句話說明：開頭怎麼吸引人、中間講什麼、結尾要對方做什麼。
+等我選一個才繼續。
+
+【第三步：腳本】
+寫出旁白或對白，並標出每一段的秒數。
+檢查秒數加起來等於總長度。中文旁白以每秒約 4 個字估算，太長就刪短。
+沒有根據的數據或功效，不要寫進去，列出來問我。
+等我同意才繼續。
+
+【第四步：分鏡】
+用表格列出每一場：
+- 第幾場、秒數
+- 畫面內容和鏡頭怎麼動
+- 對應的旁白
+- 做法：用現成素材、圖片加動態、文字動畫，或 AI 產生影片
+- 預估費用
+規則：
+- 能用現成素材或文字動畫的，就不要用 AI 產生影片。
+- 每場不可以超過影片工具的長度上限，超過就拆開。
+- 產品標誌和畫面上的文字，之後剪輯時再加，不要叫 AI 畫。
+
+【第五步：算錢】
+列出算式，算出每場產生 1 次的費用，和每場產生 3 次的費用。
+沒有價格就寫「沒有資料」，只列出需要產生幾段、共幾秒。
+如果產生 3 次會超過預算，請告訴我可以把哪一場改成便宜的做法。
+
+【第六步：最後確認】
+問我：哪幾場可以開始產生，哪幾場要改。
+我同意的，才整理成一份「製作清單」，照順序列出每場要準備什麼。
+提醒我先做最難的一場，確定做得出來，再做其他的。
+
+請用繁體中文。現在從第一步開始。</pre></div><p>算「產生 3 次」是因為第一次常常不能用。3 次是本站建議的估算方式，不是原作者的數字。</p>
+<p class="note">這段指令是本站依案例的做法另外寫的，不是原作者使用的指令。AI 可能出錯，結果請自己核對。</p></section>
+<section id="s8" class="mine"><h2>如果是我會怎麼用</h2><p>我最想借的是<strong>分鏡先過關，才開始花錢</strong>。</p>
+<p>看到分鏡表時，我會先問每一場：不用 AI 影片能不能做？能用現成畫面或文字動畫，就把錢留給真的需要的那一場。</p>
+</section>
+<section id="s9"><h2>原文沒說的事</h2><ul>
+<li>展示的影片實際花了多少錢、重做幾次</li>
+<li>多少作品沒通過檢查</li>
+<li>人在每一關平均花多久</li>
+<li>用 AI 助手跑完一次流程，要多少費用</li>
+</ul>
+</section>
+<section id="source"><h2>來源</h2><ul><li><a href="https://github.com/OpenMontageInc/OpenMontage" rel="noopener">OpenMontage 專案說明</a><br>GitHub 公開專案，AGPL-3.0 授權，持續更新，沒有標示發表日期，英文。2026 年 12 月 31 日核對。</li></ul><p>本篇用自己的話整理，流程圖依原文描述重新繪製。</p></section>
+<p class="back"><a href="../index.html">看所有案例</a></p>
+</div></div></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，用自己的話重寫，每篇附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var pre = document.querySelector('.prompt pre'), status, timer;
+  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
+  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function fallback() {
+    select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    if (!ok) pre.scrollIntoView({ block: 'center' });
+    say(ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵");
+  }
+  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
+    if (status) status.textContent = '';
+    status = b.parentNode.querySelector('.copied');
+    if (!navigator.clipboard) return fallback();
+    navigator.clipboard.writeText(pre.textContent).then(function () { say("已複製，貼到你的 AI 就能開始"); }, fallback);
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>
