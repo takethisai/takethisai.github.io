@@ -28,7 +28,7 @@
 <header class="wrap case-head">
 <h1><span class="clause">先訂規矩再加功能：</span><span class="clause">92% 員工在用的公司 AI</span></h1>
 <p class="lede">一家工程軟體公司做了內部 AI 助手，先規定它能看什麼、能動什麼，才慢慢放寬。八個月內，每週使用的員工從 2% 變成 92%。</p>
-<div class="grab"><p><span>這篇附的指令</span><strong>替 AI 助手訂權限表</strong></p><div class="grab-do"><button type="button" class="copy">複製指令</button><a href="#prompt">先看指令和要準備的東西</a><span class="copied" role="status"></span></div></div>
+<div class="grab slip red"><div class="sheet"><p>這篇附的指令<strong>替 AI 助手訂權限表</strong></p><a href="#prompt">先看指令和要準備的東西</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
 <dl><div><dt>公司</dt><dd>Nominal（提供飛機、太空船和機器人製造商使用的軟體）</dd></div><div><dt>誰做的</dt><dd>Leo Galindo-Frias 和 Jack Barry，由這兩人在本業之外維護</dd></div><div><dt>適合用在</dt><dd>把工作交給 AI</dd></div><div><dt>原文發表</dt><dd>2026 年 12 月 15 日</dd></div><div><dt>本篇整理</dt><dd>2026 年 12 月 31 日</dd></div></dl>
 <div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>證據：自述</span><p>數字都由公司自己公布，沒有外部查核。省下的時間大部分是估計，不是實際量到的。 <a href="../about.html#evidence">證據怎麼分級</a></p></div>
 </header>
@@ -81,13 +81,13 @@
 <li><strong>估計和實測分開寫。</strong> 回報成果時，比較不會被質疑。</li>
 </ol>
 </section>
-<section id="prompt" class="try"><h2>複製給你的 AI</h2><p>這段指令幫你替一個 AI 助手訂出權限表，決定它能看什麼、能做什麼、什麼要先問。先準備：</p>
+<section id="prompt" class="try slip red"><h2>複製給你的 AI</h2><p>這段指令幫你替一個 AI 助手訂出權限表，決定它能看什麼、能做什麼、什麼要先問。先準備：</p>
 <ul>
 <li>你想交給 AI 的工作，用自己的話講就可以</li>
 <li>它會碰到的帳號、檔案或系統名稱</li>
 </ul>
 <p>只要寫名稱，<strong>不要貼密碼或金鑰</strong>。如果是公司的系統，訂好之後要請負責資訊安全的人看過。</p>
-<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">複製指令</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="指令內容">你是我的 AI 權限規劃助理。我想讓一個 AI 助手幫我工作，請幫我訂出它能看什麼、能做什麼、什麼一定要先問我。你只負責整理和提醒，最後由我決定。
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的 AI 權限規劃助理。我想讓一個 AI 助手幫我工作，請幫我訂出它能看什麼、能做什麼、什麼一定要先問我。你只負責整理和提醒，最後由我決定。
 
 【第一步：先問我】
 開始之前，請一次問完這些問題，等我回答：
@@ -139,25 +139,29 @@
 </section>
 <section id="source"><h2>來源</h2><ul><li><a href="https://nominal.io/blog/building-an-internal-agent" rel="noopener">Building an Internal Agent</a><br>Leo Galindo-Frias 撰寫，Nominal 部落格，2026 年 12 月 15 日發表，英文。2026 年 12 月 31 日核對。</li></ul><p>本篇用自己的話整理，流程圖依原文描述重新繪製。</p></section>
 <p class="back"><a href="../index.html">看所有案例</a></p>
-</div></div></article>
+</div></div><p class="sr" id="said" role="status"></p></article>
 </main>
 <footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，用自己的話重寫，每篇附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
 <script>
 (function () {
-  var pre = document.querySelector('.prompt pre'), status, timer;
-  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
-  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-  function fallback() {
-    select();
-    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
-    if (!ok) pre.scrollIntoView({ block: 'center' });
-    say(ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵");
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
   }
-  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
-    if (status) status.textContent = '';
-    status = b.parentNode.querySelector('.copied');
-    if (!navigator.clipboard) return fallback();
-    navigator.clipboard.writeText(pre.textContent).then(function () { say("已複製，貼到你的 AI 就能開始"); }, fallback);
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
   }); });
 })();
 </script>

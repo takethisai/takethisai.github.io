@@ -28,7 +28,7 @@
 <header class="wrap case-head">
 <h1><span class="clause">AI 說做完了，</span><span class="clause">其實沒有：</span><span class="clause">行銷公司的兩個月實測</span></h1>
 <p class="lede">一家行銷公司讓 AI 代理做 SEO、網站和社群的工作。有些真的做成了，但最大的問題是，代理回報「完成」時，事情不一定做好了。</p>
-<div class="grab"><p><span>這篇附的指令</span><strong>驗收 AI 交出來的成果</strong></p><div class="grab-do"><button type="button" class="copy">複製指令</button><a href="#prompt">先看指令和要準備的東西</a><span class="copied" role="status"></span></div></div>
+<div class="grab slip green"><div class="sheet"><p>這篇附的指令<strong>驗收 AI 交出來的成果</strong></p><a href="#prompt">先看指令和要準備的東西</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
 <dl><div><dt>公司</dt><dd>一家數位行銷公司（原文沒有公開名稱）</dd></div><div><dt>誰做的</dt><dd>Fahad Ali，參與這次實測，也是 Vyrade 的執行長</dd></div><div><dt>適合用在</dt><dd>檢查和核對、行銷和廣告</dd></div><div><dt>原文發表</dt><dd>2026 年 10 月 27 日</dd></div><div><dt>本篇整理</dt><dd>2026 年 12 月 31 日</dd></div></dl>
 <div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>證據：自述</span><p>作者說明這是親身經驗，不是受控測試。Vyrade 販售自動化規劃服務，文章的結論也會導向它的產品。 <a href="../about.html#evidence">證據怎麼分級</a></p></div>
 </header>
@@ -89,13 +89,13 @@
 <li><strong>算「做好一件」的成本。</strong> 把失敗、重做和人工檢查的時間都算進去，再除以真正做好的件數。</li>
 </ol>
 </section>
-<section id="prompt" class="try"><h2>複製給你的 AI</h2><p>這段指令讓 AI 當驗收員，檢查另一個 AI（或人）交出來的成果是不是真的完成。先準備：</p>
+<section id="prompt" class="try slip green"><h2>複製給你的 AI</h2><p>這段指令讓 AI 當驗收員，檢查另一個 AI（或人）交出來的成果是不是真的完成。先準備：</p>
 <ul>
 <li>你當初的要求</li>
 <li>實際的成品，例如文案全文、檔案或截圖，不要只給「我做完了」的回報</li>
 </ul>
 <p>請開一個新的對話，或改用另一個 AI，不要讓做事的那個 AI 自己驗收。內容有客戶資料或公司機密時，先確認公司允許上傳。</p>
-<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">複製指令</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="指令內容">你是我的驗收員。有人（或另一個 AI）說一件工作已經完成，請幫我檢查是不是真的做到了。你只負責檢查，不要動手修改，要不要通過由我決定。
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的驗收員。有人（或另一個 AI）說一件工作已經完成，請幫我檢查是不是真的做到了。你只負責檢查，不要動手修改，要不要通過由我決定。
 
 【第一步：先問我】
 開始之前，請一次問完這些問題，等我回答：
@@ -144,25 +144,29 @@
 </section>
 <section id="source"><h2>來源</h2><ul><li><a href="https://vyrade.ai/guide/ai-agents-marketing-agency-case-study" rel="noopener">We Built an AI Workforce Inside a Marketing Agency. Here's What Actually Happened</a><br>Fahad Ali 撰寫，Vyrade 網站，2026 年 10 月 27 日發表，英文。2026 年 12 月 31 日核對。</li></ul><p>本篇用自己的話整理，流程圖依原文描述重新繪製。</p></section>
 <p class="back"><a href="../index.html">看所有案例</a></p>
-</div></div></article>
+</div></div><p class="sr" id="said" role="status"></p></article>
 </main>
 <footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，用自己的話重寫，每篇附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
 <script>
 (function () {
-  var pre = document.querySelector('.prompt pre'), status, timer;
-  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
-  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-  function fallback() {
-    select();
-    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
-    if (!ok) pre.scrollIntoView({ block: 'center' });
-    say(ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵");
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
   }
-  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
-    if (status) status.textContent = '';
-    status = b.parentNode.querySelector('.copied');
-    if (!navigator.clipboard) return fallback();
-    navigator.clipboard.writeText(pre.textContent).then(function () { say("已複製，貼到你的 AI 就能開始"); }, fallback);
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
   }); });
 })();
 </script>

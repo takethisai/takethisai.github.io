@@ -28,7 +28,7 @@
 <header class="wrap case-head">
 <h1>Where the money went on an $855 ad made entirely with AI</h1>
 <p class="lede">A software company’s marketing team spent five weeks making an AI ad and published what every part cost. Video generation cost the most. Music came second.</p>
-<div class="grab"><p><span>The prompt in this article</span><strong>Turn an idea into shot prompts</strong></p><div class="grab-do"><button type="button" class="copy">Copy prompt</button><a href="#prompt">See the prompt and what you’ll need</a><span class="copied" role="status"></span></div></div>
+<div class="grab slip blue"><div class="sheet"><p>The prompt in this article<strong>Turn an idea into shot prompts</strong></p><a href="#prompt">See the prompt and what you’ll need</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
 <dl><div><dt>Company</dt><dd>Cresta, AI software for contact centers</dd></div><div><dt>Who did it</dt><dd>Russell Banzon, chief marketing officer, with colleagues from video, content and social</dd></div><div><dt>Good for</dt><dd>Making videos, Marketing and ads</dd></div><div><dt>Source published</dt><dd>September 19, 2025</dd></div><div><dt>Written up</dt><dd>December 31, 2026</dd></div></dl>
 <div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Evidence: Self-reported</span><p>The chief marketing officer wrote up the costs and process, with no receipts attached. This is from 2025, so tools and prices may have changed. <a href="../about.html#evidence">How we grade evidence</a></p></div>
 </header>
@@ -85,14 +85,14 @@
 <li><strong>Count your time as part of the cost.</strong> If you only list the tools, people will underestimate it.</li>
 </ol>
 </section>
-<section id="prompt" class="try"><h2>Copy this into your AI</h2><p>This prompt turns one idea into shot prompts that a video tool can understand. Have these ready:</p>
+<section id="prompt" class="try slip blue"><h2>Copy this into your AI</h2><p>This prompt turns one idea into shot prompts that a video tool can understand. Have these ready:</p>
 <ul>
 <li>An idea for one scene. One or two sentences is fine</li>
 <li>The name of your video tool and the longest clip it can make</li>
 <li>Reference images, if you have them</li>
 </ul>
 <p>If a reference image shows a real person, get their permission first.</p>
-<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">Copy prompt</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="Prompt text">You are my storyboard director. Turn one idea of mine into shot prompts I can paste into an AI video tool. You only write the prompts. Don't generate any video. I decide what gets used.
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my storyboard director. Turn one idea of mine into shot prompts I can paste into an AI video tool. You only write the prompts. Don't generate any video. I decide what gets used.
 
 [Step 1: Ask me first]
 Before you start, ask me all of these questions at once and wait for my answers:
@@ -148,25 +148,29 @@ Start with Step 1 now.</pre></div><p>Even a very clear prompt may not work. If a
 </section>
 <section id="source"><h2>Sources</h2><ul><li><a href="https://cresta.com/blog/how-we-created-our-first-fully-ai-generated-ad" rel="noopener">How We Created Our First Fully AI-Generated Ad for $855.07</a><br>By Russell Banzon, Cresta blog, published September 19, 2025. Checked December 31, 2026.</li></ul><p>Written in our own words. The process chart is redrawn from the source’s description.</p></section>
 <p class="back"><a href="../index.html">See all cases</a></p>
-</div></div></article>
+</div></div><p class="sr" id="said" role="status"></p></article>
 </main>
 <footer class="foot"><p>Take This AI breaks down AI projects people have published, in our own words, with a link to every source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
 <script>
 (function () {
-  var pre = document.querySelector('.prompt pre'), status, timer;
-  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
-  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-  function fallback() {
-    select();
-    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
-    if (!ok) pre.scrollIntoView({ block: 'center' });
-    say(ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.");
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
   }
-  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
-    if (status) status.textContent = '';
-    status = b.parentNode.querySelector('.copied');
-    if (!navigator.clipboard) return fallback();
-    navigator.clipboard.writeText(pre.textContent).then(function () { say("Copied. Paste it into your AI to start."); }, fallback);
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
   }); });
 })();
 </script>

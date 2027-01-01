@@ -28,7 +28,7 @@
 <header class="wrap case-head">
 <h1><span class="clause">還沒花錢就先讓你看分鏡：</span><span class="clause">一套公開的 AI 影片流程</span></h1>
 <p class="lede">OpenMontage 把做影片拆成七個階段，每到花錢或難回頭的地方就停下來，等人同意。</p>
-<div class="grab"><p><span>這篇附的指令</span><strong>規劃影片、分鏡和預算</strong></p><div class="grab-do"><button type="button" class="copy">複製指令</button><a href="#prompt">先看指令和要準備的東西</a><span class="copied" role="status"></span></div></div>
+<div class="grab slip blue"><div class="sheet"><p>這篇附的指令<strong>規劃影片、分鏡和預算</strong></p><a href="#prompt">先看指令和要準備的東西</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
 <dl><div><dt>公司</dt><dd>OpenMontage（公開程式碼的影片製作專案）</dd></div><div><dt>誰做的</dt><dd>calesthio，專案作者，說明裡寫這是利用晚上和週末做的</dd></div><div><dt>適合用在</dt><dd>做影片</dd></div><div><dt>原文發表</dt><dd>未標示</dd></div><div><dt>本篇整理</dt><dd>2026 年 12 月 31 日</dd></div></dl>
 <div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>證據：有佐證</span><p>程式碼和流程說明都公開，做法可以檢查。本站只讀了說明文件，沒有實際安裝或做出影片，費用是專案自己寫的。 <a href="../about.html#evidence">證據怎麼分級</a></p></div>
 </header>
@@ -84,14 +84,14 @@
 <li><strong>留下選擇的原因。</strong> 下次就知道哪個工具適合哪種畫面。</li>
 </ol>
 </section>
-<section id="prompt" class="try"><h2>複製給你的 AI</h2><p>這段指令幫你在花錢之前，先把企劃、腳本和分鏡談好。先準備：</p>
+<section id="prompt" class="try slip blue"><h2>複製給你的 AI</h2><p>這段指令幫你在花錢之前，先把企劃、腳本和分鏡談好。先準備：</p>
 <ul>
 <li>影片要講什麼、給誰看</li>
 <li>長度、尺寸和預算</li>
 <li>你打算用的影片工具，以及它的收費方式，不知道也可以</li>
 </ul>
 <p>用一般的聊天 AI 就能做，不用安裝任何東西。</p>
-<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">複製指令</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="指令內容">你是我的影片企劃。請幫我在花錢產生畫面之前，先把企劃、腳本和分鏡談好。你只負責文字和估算，不要產生圖片或影片。每一關都要等我同意。
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的影片企劃。請幫我在花錢產生畫面之前，先把企劃、腳本和分鏡談好。你只負責文字和估算，不要產生圖片或影片。每一關都要等我同意。
 
 【第一步：先問我】
 開始之前，請一次問完這些問題，等我回答：
@@ -149,25 +149,29 @@
 </section>
 <section id="source"><h2>來源</h2><ul><li><a href="https://github.com/OpenMontageInc/OpenMontage" rel="noopener">OpenMontage 專案說明</a><br>GitHub 公開專案，AGPL-3.0 授權，持續更新，沒有標示發表日期，英文。2026 年 12 月 31 日核對。</li></ul><p>本篇用自己的話整理，流程圖依原文描述重新繪製。</p></section>
 <p class="back"><a href="../index.html">看所有案例</a></p>
-</div></div></article>
+</div></div><p class="sr" id="said" role="status"></p></article>
 </main>
 <footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，用自己的話重寫，每篇附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
 <script>
 (function () {
-  var pre = document.querySelector('.prompt pre'), status, timer;
-  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
-  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-  function fallback() {
-    select();
-    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
-    if (!ok) pre.scrollIntoView({ block: 'center' });
-    say(ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵");
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
   }
-  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
-    if (status) status.textContent = '';
-    status = b.parentNode.querySelector('.copied');
-    if (!navigator.clipboard) return fallback();
-    navigator.clipboard.writeText(pre.textContent).then(function () { say("已複製，貼到你的 AI 就能開始"); }, fallback);
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
   }); });
 })();
 </script>

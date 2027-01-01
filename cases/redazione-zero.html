@@ -28,7 +28,7 @@
 <header class="wrap case-head">
 <h1><span class="clause">沒有人審稿的 AI 報紙，</span><span class="clause">公開了自己每一次出錯</span></h1>
 <p class="lede">一份義大利網路報紙由 AI 選題、寫稿和查證，發布前沒有人看過。它公開規則、花費和更正，最值得看的是查證為什麼會漏。</p>
-<div class="grab"><p><span>這篇附的指令</span><strong>查證一篇稿子</strong></p><div class="grab-do"><button type="button" class="copy">複製指令</button><a href="#prompt">先看指令和要準備的東西</a><span class="copied" role="status"></span></div></div>
+<div class="grab slip green"><div class="sheet"><p>這篇附的指令<strong>查證一篇稿子</strong></p><a href="#prompt">先看指令和要準備的東西</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
 <dl><div><dt>公司</dt><dd>Redazione Zero（義大利文的實驗性網路報紙）</dd></div><div><dt>誰做的</dt><dd>Emilio Salmeri，軟體開發者，也是發行人，負責訂規則</dd></div><div><dt>適合用在</dt><dd>檢查和核對</dd></div><div><dt>原文發表</dt><dd>2026 年 10 月 16 日</dd></div><div><dt>本篇整理</dt><dd>2026 年 12 月 31 日</dd></div></dl>
 <div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>證據：有佐證</span><p>報導、規則、花費和更正都公開在網站上，路透新聞研究所也訪問過發行人。花費和流程由報紙自己公布，程式碼還沒有公開。 <a href="../about.html#evidence">證據怎麼分級</a></p></div>
 </header>
@@ -85,13 +85,13 @@
 <li><strong>每次出錯，都補一條檢查。</strong> 寫下是哪一步漏掉的，不只改掉那個錯字。</li>
 </ol>
 </section>
-<section id="prompt" class="try"><h2>複製給你的 AI</h2><p>這段指令幫你查證一篇稿子：每個事實都回到來源核對。它的檢查項目，就是從上面這些錯誤整理出來的。先準備：</p>
+<section id="prompt" class="try slip green"><h2>複製給你的 AI</h2><p>這段指令幫你查證一篇稿子：每個事實都回到來源核對。它的檢查項目，就是從上面這些錯誤整理出來的。先準備：</p>
 <ul>
 <li>要檢查的稿子全文</li>
 <li>來源的<strong>原文</strong>，不要只給摘要。請貼上全文，或給 AI 能打開的連結</li>
 </ul>
 <p>請開一個新的對話，不要在寫稿的那個對話裡查證。</p>
-<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">複製指令</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="指令內容">你是我的查證員。請拿稿子裡的每個事實，回到來源原文核對。你只負責檢查，不要改寫稿子，能不能發布由我決定。
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的查證員。請拿稿子裡的每個事實，回到來源原文核對。你只負責檢查，不要改寫稿子，能不能發布由我決定。
 
 【第一步：先問我】
 開始之前，請一次問完這些問題，等我回答：
@@ -149,25 +149,29 @@
 </section>
 <section id="source"><h2>來源</h2><ul><li><a href="https://reutersinstitute.politics.ox.ac.uk/news/inside-rise-ai-native-newsrooms-run-autonomous-agents" rel="noopener">Inside the rise of AI-native newsrooms run by autonomous agents</a><br>Gretel Kahn 撰寫，路透新聞研究所，2026 年 10 月 16 日發表，英文。訪問了發行人。</li><li><a href="https://redazionezero.news/come-funziona/" rel="noopener">Come funziona</a><br>每一步的分工、模型和花費，義大利文。2026 年 12 月 31 日核對。</li><li><a href="https://redazionezero.news/rettifiche/" rel="noopener">Rettifiche e diritto di replica</a><br>全部更正和出錯原因，義大利文。2026 年 12 月 31 日核對。</li><li><a href="https://redazionezero.news/trasparenza/" rel="noopener">Trasparenza</a><br>每週的花費、更正和讀者數，義大利文。2026 年 12 月 31 日核對。</li></ul><p>本篇用自己的話整理，流程圖依原文描述重新繪製。</p></section>
 <p class="back"><a href="../index.html">看所有案例</a></p>
-</div></div></article>
+</div></div><p class="sr" id="said" role="status"></p></article>
 </main>
 <footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，用自己的話重寫，每篇附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
 <script>
 (function () {
-  var pre = document.querySelector('.prompt pre'), status, timer;
-  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
-  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-  function fallback() {
-    select();
-    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
-    if (!ok) pre.scrollIntoView({ block: 'center' });
-    say(ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵");
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
   }
-  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
-    if (status) status.textContent = '';
-    status = b.parentNode.querySelector('.copied');
-    if (!navigator.clipboard) return fallback();
-    navigator.clipboard.writeText(pre.textContent).then(function () { say("已複製，貼到你的 AI 就能開始"); }, fallback);
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
   }); });
 })();
 </script>

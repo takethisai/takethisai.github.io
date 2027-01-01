@@ -28,7 +28,7 @@
 <header class="wrap case-head">
 <h1><span class="clause">十人廣告團隊，</span><span class="clause">讓 AI 每週一先寫好優化建議</span></h1>
 <p class="lede">程式打分數，AI 寫建議，專員決定要不要改廣告。被刪掉的建議，會成為 AI 下週的參考。</p>
-<div class="grab"><p><span>這篇附的指令</span><strong>挑出該改的廣告</strong></p><div class="grab-do"><button type="button" class="copy">複製指令</button><a href="#prompt">先看指令和要準備的東西</a><span class="copied" role="status"></span></div></div>
+<div class="grab slip yellow"><div class="sheet"><p>這篇附的指令<strong>挑出該改的廣告</strong></p><a href="#prompt">先看指令和要準備的東西</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
 <dl><div><dt>公司</dt><dd>Sababa team（荷蘭成效廣告團隊）</dd></div><div><dt>誰做的</dt><dd>共同創辦人 Sjoerd van Harmelen，自己寫過程式和 API 串接</dd></div><div><dt>適合用在</dt><dd>行銷和廣告</dd></div><div><dt>原文發表</dt><dd>未標示</dd></div><div><dt>本篇整理</dt><dd>2026 年 12 月 31 日</dd></div></dl>
 <div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>證據：自述</span><p>兩份來源都由 Whatagraph 發表，而它就是文中工具的廠商。沒有成效數字，團隊也說還沒量過省下多少時間。 <a href="../about.html#evidence">證據怎麼分級</a></p></div>
 </header>
@@ -81,14 +81,14 @@
 <li><strong>買現成的，做獨特的。</strong> 接數據很多人都會做，你的判斷標準只有你有。</li>
 </ol>
 </section>
-<section id="prompt" class="try"><h2>複製給你的 AI</h2><p>這段指令幫你從廣告報表挑出最好和最差的廣告，並寫成可以動手的建議。先準備：</p>
+<section id="prompt" class="try slip yellow"><h2>複製給你的 AI</h2><p>這段指令幫你從廣告報表挑出最好和最差的廣告，並寫成可以動手的建議。先準備：</p>
 <ul>
 <li>一個廣告平台匯出的報表，最好有花費、曝光、點擊和轉換</li>
 <li>你心裡「好廣告」的樣子，用自己的話講就可以</li>
 <li>廣告的文案或畫面說明，沒有也可以，但建議會偏向調整預算或暫停</li>
 </ul>
 <p>請用能讀檔案的 AI。報表有客戶資料或公司機密時，先確認公司允許上傳，或把名稱換成代號。</p>
-<div class="prompt"><div class="prompt-bar"><button type="button" class="copy">複製指令</button><span class="copied" role="status"></span></div><pre tabindex="0" aria-label="指令內容">你是我的廣告分析助理。請從我的廣告報表挑出最好和最差的廣告，寫成可以馬上做的建議。你只提建議，不可以修改任何廣告。
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的廣告分析助理。請從我的廣告報表挑出最好和最差的廣告，寫成可以馬上做的建議。你只提建議，不可以修改任何廣告。
 
 【第一步：先問我】
 開始之前，請一次問完這些問題，等我回答：
@@ -139,25 +139,29 @@
 </section>
 <section id="source"><h2>來源</h2><ul><li><a href="https://whatagraph.com/case-studies/sababa-team" rel="noopener">How Sababa team Uses Whatagraph IQ Agents to Make More Room for Proactive Client Work</a><br>Whatagraph 的客戶專訪，英文，頁面沒有日期。本篇的主要來源，2026 年 12 月 31 日核對。</li><li><a href="https://whatagraph.com/blog/articles/ai-marketing-workflows" rel="noopener">Whatagraph 整理的行銷公司 AI 流程（第 3 項）</a><br>Whatagraph 的內容行銷經理 Yamon 撰寫，英文。2026 年 9 月 24 日發表，11 月 17 日更新。</li></ul><p>本篇用自己的話整理，流程圖依原文描述重新繪製。</p></section>
 <p class="back"><a href="../index.html">看所有案例</a></p>
-</div></div></article>
+</div></div><p class="sr" id="said" role="status"></p></article>
 </main>
 <footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，用自己的話重寫，每篇附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
 <script>
 (function () {
-  var pre = document.querySelector('.prompt pre'), status, timer;
-  function say(text) { status.textContent = text; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ''; }, 6000); }
-  function select() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-  function fallback() {
-    select();
-    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
-    if (!ok) pre.scrollIntoView({ block: 'center' });
-    say(ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵");
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
   }
-  document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () {
-    if (status) status.textContent = '';
-    status = b.parentNode.querySelector('.copied');
-    if (!navigator.clipboard) return fallback();
-    navigator.clipboard.writeText(pre.textContent).then(function () { say("已複製，貼到你的 AI 就能開始"); }, fallback);
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
   }); });
 })();
 </script>
