@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../fonts.css?v=38aacf78">
-<link rel="stylesheet" href="../../style.css?v=a617cdd0">
+<link rel="stylesheet" href="../../fonts.css?v=7f87b8bd">
+<link rel="stylesheet" href="../../style.css?v=711caed8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -89,6 +89,7 @@
 <li><strong>Work out the cost of one job done <em>right</em>.</strong> Add up the failures, the redoing and the time people spend checking, then divide by the number of jobs that were really finished.</li>
 </ol>
 </section>
+
 <section id="prompt" class="try slip green"><h2>Copy this into your AI</h2><p>This prompt makes AI the inspector. It checks whether work from another AI, or a person, is really finished. Have these ready:</p>
 <ul>
 <li>Your original request</li>
@@ -158,6 +159,8 @@ Start with Step 1 now.</pre></div><p>It can only check what you show it. Whether
   }
   document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
     var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
     function done(ok) {
       var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
       reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });

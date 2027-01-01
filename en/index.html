@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../fonts.css?v=38aacf78">
-<link rel="stylesheet" href="../style.css?v=a617cdd0">
+<link rel="stylesheet" href="../fonts.css?v=7f87b8bd">
+<link rel="stylesheet" href="../style.css?v=711caed8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,6 +36,7 @@
 <h2>Write Google ad copy</h2>
 <p class="need-head">Have ready</p><ul class="need"><li>Accurate product details, such as price, specs and when an offer ends</li><li>2 to 5 lines of copy you think are good</li></ul>
 <p class="from">Learned from <a href="cases/anthropic-ads.html">How a marketer who had never coded writes ads in bulk with AI</a></p>
+<p class="see"><a href="cases/anthropic-ads.html#sample">See a sample result</a></p>
 </div>
 <button type="button" class="tear" aria-label="Copy prompt: Write Google ad copy"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button>
 <pre hidden>You are my ad copy assistant. Help me write one Google responsive search ad: 15 headlines and 4 descriptions. You only write drafts. I decide what gets used, and you must not upload anything for me.
@@ -293,6 +294,7 @@ Start with Step 1 now.</pre>
 <h2>Sort messages and draft replies</h2>
 <p class="need-head">Have ready</p><ul class="need"><li>10 to 20 messages, such as customer DMs or emails</li><li>The categories you want</li></ul>
 <p class="from">Learned from <a href="cases/first-agent.html">Four hours, three failures: building a first no-code AI agent</a></p>
+<p class="see"><a href="cases/first-agent.html#sample">See a sample result</a></p>
 </div>
 <button type="button" class="tear" aria-label="Copy prompt: Sort messages and draft replies"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button>
 <pre hidden>You are my message-sorting assistant. Sort the messages I give you and draft replies. You must not send anything or agree to anything on my behalf.
@@ -341,6 +343,7 @@ Start with Step 1 now.</pre>
 <h2>Check a bill for wrong charges</h2>
 <p class="need-head">Have ready</p><ul class="need"><li>One bill or report file</li><li>Something to check it against, such as a rate card, a contract or naming rules</li></ul>
 <p class="from">Learned from <a href="cases/joom.html">A logistics worker who isn’t a developer had AI read 3 GB of shipping bills</a></p>
+<p class="see"><a href="cases/joom.html#sample">See a sample result</a></p>
 </div>
 <button type="button" class="tear" aria-label="Copy prompt: Check a bill for wrong charges"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button>
 <pre hidden>You are my bill and report checker. Help me check a file I go through every month and find anything suspicious. You only find problems. I decide what to do about them.
@@ -556,6 +559,8 @@ Start with Step 1 now.</pre>
   }
   document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
     var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
     function done(ok) {
       var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. Try it from the article.";
       reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });

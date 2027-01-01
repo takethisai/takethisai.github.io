@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../fonts.css?v=38aacf78">
-<link rel="stylesheet" href="../style.css?v=a617cdd0">
+<link rel="stylesheet" href="../fonts.css?v=7f87b8bd">
+<link rel="stylesheet" href="../style.css?v=711caed8">
 </head>
 <body>
 <a class="skip" href="#main">跳到內容</a>
@@ -85,6 +85,7 @@
 <li><strong>算成本時把時間寫進去。</strong> 只寫工具費，會讓人低估。</li>
 </ol>
 </section>
+
 <section id="prompt" class="try slip blue"><h2>複製給你的 AI</h2><p>這段指令幫你把一個想法，改寫成影片工具看得懂的鏡頭指令。先準備：</p>
 <ul>
 <li>一場戲的想法，一兩句話就可以</li>
@@ -163,6 +164,8 @@
   }
   document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
     var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
     function done(ok) {
       var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
       reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });

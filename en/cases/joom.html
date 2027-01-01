@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../fonts.css?v=38aacf78">
-<link rel="stylesheet" href="../../style.css?v=a617cdd0">
+<link rel="stylesheet" href="../../fonts.css?v=7f87b8bd">
+<link rel="stylesheet" href="../../style.css?v=711caed8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,7 +28,7 @@
 <header class="wrap case-head">
 <h1>A logistics worker who isn’t a developer had AI read 3 GB of shipping bills</h1>
 <p class="lede">They started with one carrier and wrote down the rule each time a step worked. After about 16 hours of building, the monthly check went from about 8 hours to about 2.</p>
-<div class="grab slip green"><div class="sheet"><p>The prompt in this article<strong>Check a bill for wrong charges</strong></p><a href="#prompt">See the prompt and what you’ll need</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<div class="grab slip green"><div class="sheet"><p>The prompt in this article<strong>Check a bill for wrong charges</strong></p><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
 <dl><div><dt>Company</dt><dd>Joom, a cross-border online retailer</dd></div><div><dt>Who did it</dt><dd>Sergei Komissarov of the Hong Kong logistics team, who says they’re not a developer</dd></div><div><dt>Good for</dt><dd>Checking and reconciling</dd></div><div><dt>Source published</dt><dd>December 3, 2026</dd></div><div><dt>Written up</dt><dd>December 31, 2026</dd></div></dl>
 <div class="proof"><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Evidence: Self-reported</span><p>The person who did the work published the results on the company blog. Nobody outside has checked them, and the code and bills aren’t public. The savings are what could be saved, not what has been. <a href="../about.html#evidence">How we grade evidence</a></p></div>
 </header>
@@ -44,7 +44,7 @@
 <p class="loop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 2v5h-5"/></svg>After every mistake, a new rule goes into the agent’s guide and the next run follows it.</p>
 </div></div></section>
 <div class="wrap read">
-<nav class="toc" aria-label="In this article"><ul><li><a href="#flow">The process</a></li><li><a href="#s1">The problem</a></li><li><a href="#s2">How it was built</a></li><li><a href="#tools">Tools used</a></li><li><a href="#s3">Where people step in</a></li><li><a href="#s4">What they got</a></li><li><a href="#s5">What went wrong</a></li><li><a href="#s6">What to borrow</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#s8">How I’d use it</a></li><li><a href="#s9">What the source doesn’t say</a></li><li><a href="#source">Sources</a></li></ul></nav>
+<nav class="toc" aria-label="In this article"><ul><li><a href="#flow">The process</a></li><li><a href="#s1">The problem</a></li><li><a href="#s2">How it was built</a></li><li><a href="#tools">Tools used</a></li><li><a href="#s3">Where people step in</a></li><li><a href="#s4">What they got</a></li><li><a href="#s5">What went wrong</a></li><li><a href="#s6">What to borrow</a></li><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#s8">How I’d use it</a></li><li><a href="#s9">What the source doesn’t say</a></li><li><a href="#source">Sources</a></li></ul></nav>
 <div class="prose">
 <section id="s1"><h2>The problem</h2><p>Joom picks up goods from merchants in China and brings them to its own warehouse. Four carriers handle that leg. Each sends a monthly bill in its own format, written in Chinese, with volume discounts, regional rules and its own way of rounding weights.</p>
 <p>Together the bills come to nearly 3 GB. That’s around a dozen Excel files, each with tens of thousands of lines. Komissarov spent a full working day on them every month. Nobody had time to read every line, and there was no development team to help.</p>
@@ -85,6 +85,59 @@
 <li><strong>Watch for names that shouldn’t be there.</strong> The total didn’t give this mistake away. A merchant that didn’t belong on the list did.</li>
 </ol>
 </section>
+<section id="sample" class="sample slip green"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>Out of 12 charges, the AI flagged <strong>2</strong>, for a possible overcharge of <strong>$20</strong>:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th>Row</th>
+<th>Original</th>
+<th>Calculated</th>
+<th>Difference</th>
+<th>Rule</th>
+<th>How sure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>A003, 3 kg standard, $14</td>
+<td>$9</td>
+<td>+$5</td>
+<td>Check 1: max($3 × 3, $8)</td>
+<td>High. It doesn’t match the rate card.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>A002, 11/09, 5 kg standard, $15</td>
+<td>$0 if it’s a repeat of row 2</td>
+<td>+$15</td>
+<td>Check 4: same ID as row 2 (11/03)</td>
+<td>Medium. Same ID, weight and amount, but a different date. It could be a real redelivery.</td>
+</tr>
+</tbody>
+</table></div><p>A002 might really have been delivered twice, so the AI marked it “Medium” and left the call to the user. The $20 island delivery looks high, but the user had said that was normal, and the AI didn’t flag it.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this data is made up.
+
+1. A November bill from our delivery company. It's the only one we use.
+2. Rate card: standard parcels are $3 per kg with an $8 minimum. Express is $6 per kg with a $12 minimum.
+3. I'm most worried about duplicate charges and wrong amounts.
+4. Island deliveries are a flat $20. That's normal.
+
+The bill:
+date,shipment,area,weight_kg,service,amount
+2026-11-02,A001,north,2,standard,8
+2026-11-03,A002,south,5,standard,15
+2026-11-05,A003,north,3,standard,14
+2026-11-05,A004,south,1,express,12
+2026-11-09,A002,south,5,standard,15
+2026-11-12,A005,north,4,standard,12
+2026-11-16,A006,central,6,standard,18
+2026-11-18,A007,central,3,express,18
+2026-11-20,A008,island,2,standard,20
+2026-11-24,A009,north,1,standard,8
+2026-11-26,A010,central,7,standard,21
+2026-11-28,A011,south,2,express,12</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
 <section id="prompt" class="try slip green"><h2>Copy this into your AI</h2><p>This prompt helps you check a bill or report you go through every month. Have two things ready:</p>
 <ul>
 <li>One bill or report file. Start with a single source</li>
@@ -152,6 +205,8 @@ Start with Step 1 now.</pre></div><p>This is the manual version. You paste it in
   }
   document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
     var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
     function done(ok) {
       var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
       reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });

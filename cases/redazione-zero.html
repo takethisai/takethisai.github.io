@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../fonts.css?v=38aacf78">
-<link rel="stylesheet" href="../style.css?v=a617cdd0">
+<link rel="stylesheet" href="../fonts.css?v=7f87b8bd">
+<link rel="stylesheet" href="../style.css?v=711caed8">
 </head>
 <body>
 <a class="skip" href="#main">跳到內容</a>
@@ -85,6 +85,7 @@
 <li><strong>每次出錯，都補一條檢查。</strong> 寫下是哪一步漏掉的，不只改掉那個錯字。</li>
 </ol>
 </section>
+
 <section id="prompt" class="try slip green"><h2>複製給你的 AI</h2><p>這段指令幫你查證一篇稿子：每個事實都回到來源核對。它的檢查項目，就是從上面這些錯誤整理出來的。先準備：</p>
 <ul>
 <li>要檢查的稿子全文</li>
@@ -163,6 +164,8 @@
   }
   document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
     var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
     function done(ok) {
       var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
       reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });

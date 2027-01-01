@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="fonts.css?v=38aacf78">
-<link rel="stylesheet" href="style.css?v=a617cdd0">
+<link rel="stylesheet" href="fonts.css?v=7f87b8bd">
+<link rel="stylesheet" href="style.css?v=711caed8">
 </head>
 <body>
 <a class="skip" href="#main">跳到內容</a>
@@ -36,6 +36,7 @@
 <h2>寫 Google 廣告文案</h2>
 <p class="need-head">先準備</p><ul class="need"><li>產品的正確資訊，例如價格、規格、優惠期限</li><li>2 到 5 句你覺得寫得好的文案</li></ul>
 <p class="from">學自 <a href="cases/anthropic-ads.html">沒寫過程式的行銷人，怎麼用 AI 量產廣告文案</a></p>
+<p class="see"><a href="cases/anthropic-ads.html#sample">看範例結果</a></p>
 </div>
 <button type="button" class="tear" aria-label="複製指令：寫 Google 廣告文案"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button>
 <pre hidden>你是我的廣告文案助理。請幫我寫一則 Google 回應式搜尋廣告：15 個標題和 4 個說明。你只寫草稿，要用哪些由我決定，不可以幫我上傳。
@@ -294,6 +295,7 @@
 <h2>分類訊息，擬好回覆草稿</h2>
 <p class="need-head">先準備</p><ul class="need"><li>10 到 20 則訊息，例如客人的私訊或信件</li><li>你想分成哪幾類，不知道也可以，AI 會先提議</li></ul>
 <p class="from">學自 <a href="cases/first-agent.html">四小時、三次失敗：第一個不寫程式的 AI 代理</a></p>
+<p class="see"><a href="cases/first-agent.html#sample">看範例結果</a></p>
 </div>
 <button type="button" class="tear" aria-label="複製指令：分類訊息，擬好回覆草稿"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button>
 <pre hidden>你是我的訊息分類助理。請把我給的訊息分類，並準備回覆草稿。你不可以寄出任何東西，也不可以替我答應任何事。
@@ -342,6 +344,7 @@
 <h2>核對帳單，找出收錯的錢</h2>
 <p class="need-head">先準備</p><ul class="need"><li>一份帳單或報表的檔案，先只拿一個來源</li><li>核對用的依據，例如價目表、合約或命名規則</li></ul>
 <p class="from">學自 <a href="cases/joom.html">不是工程師的物流人員，讓 AI 讀完 3 GB 帳單</a></p>
+<p class="see"><a href="cases/joom.html#sample">看範例結果</a></p>
 </div>
 <button type="button" class="tear" aria-label="複製指令：核對帳單，找出收錯的錢"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button>
 <pre hidden>你是我的帳單和報表檢查員。請幫我檢查一份每個月都要看的檔案，找出可疑的地方。你只負責找出問題，要怎麼處理由我決定。
@@ -557,6 +560,8 @@
   }
   document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
     var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
     function done(ok) {
       var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功，請到文章裡複製";
       reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
