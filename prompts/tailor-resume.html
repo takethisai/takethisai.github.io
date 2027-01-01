@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>對照職缺，修改自己的履歷｜AI 拿去用</title>
+<meta name="description" content="貼上職缺和履歷，找出對得上的經驗，再改寫。缺少的能力會直接告訴你，不會替你編。">
+<meta property="og:title" content="對照職缺，修改自己的履歷｜AI 拿去用">
+<meta property="og:description" content="貼上職缺和履歷，找出對得上的經驗，再改寫。缺少的能力會直接告訴你，不會替你編。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/tailor-resume">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/tailor-resume">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/tailor-resume">
+<meta property="og:url" content="https://takethisai.github.io/prompts/tailor-resume">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=fa211683">
+<link rel="stylesheet" href="../style.css?v=684653a1">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/tailor-resume.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">對照職缺，</span><span class="clause">修改自己的履歷</span></h1>
+<p class="lede">貼上職缺和履歷，找出對得上的經驗，再改寫。缺少的能力會直接告訴你，不會替你編。</p>
+<div class="grab slip blue"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼有些沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip blue"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>職缺有 6 項要求，AI 判斷 <strong>3 項符合、1 項部分符合、2 項沒有證據</strong>。改寫後的工作經歷：</p>
+<h3>原本</h3>
+<ul>
+<li>負責收銀和整理書架</li>
+<li>協助經營書店的 Instagram，寫貼文</li>
+<li>協助舉辦讀書會</li>
+<li>用試算表做每月庫存</li>
+</ul>
+<h3>改寫後</h3>
+<p>社群內容</p>
+<ul>
+<li>協助經營書店的 Instagram，撰寫貼文</li>
+<li>2024 年 1 月開始，每月規劃 Instagram 發文表，每週大約三篇</li>
+<li>查看哪些貼文較多人收藏，下個月多做類似的內容</li>
+</ul>
+<p>門市與活動</p>
+<ul>
+<li>用試算表做每月庫存</li>
+<li>協助舉辦讀書會</li>
+<li>負責收銀和整理書架</li>
+</ul>
+<p>排發文表和看收藏數，是原本履歷漏寫的事。AI 保留了「協助」，沒有改成「負責」，也沒有寫成效，因為當時沒有記下成長多少。</p>
+<p>廣告投放和帶人的經驗，AI 照實寫「沒有證據」，並準備了面試時可以怎麼誠實回答。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。人物、公司和職缺全部是編出來的。
+
+1. 職缺：晴日選物，社群行銷專員
+必要條件：
+- 兩年以上社群經營經驗
+- 能撰寫貼文和規劃每月內容
+- 會看社群數據，並調整內容
+- 會用試算表
+加分條件：
+- 有廣告投放經驗
+- 帶過實習生或小團隊
+
+2. 現在的履歷：
+林小禾
+青葉書店，門市人員，2023 年 3 月到 2026 年 8 月
+- 負責收銀和整理書架
+- 協助經營書店的 Instagram，寫貼文
+- 協助舉辦讀書會
+- 用試算表做每月庫存
+
+3. 履歷沒寫的：2024 年 1 月開始，每個月排一次 Instagram 的發文表，每週大約三篇。我會看哪些貼文比較多人收藏，下個月多做類似的。沒有記下成長多少。
+4. 用繁體中文，一頁以內。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip blue"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>完整的職缺內容</li>
+<li>你現在的履歷，拿掉電話、地址和身分證字號</li>
+</ul>
+<p>履歷上還沒寫、但真的做過的事，也可以一起告訴 AI。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的履歷修改助理。請對照職缺修改我的履歷。只能使用我真的做過的事，不可以增加經驗、數字、工具或職稱。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 職缺內容是什麼？（請我貼上）
+2. 我現在的履歷是什麼？（請我貼上，並提醒我拿掉電話、地址和證件號碼）
+3. 有沒有履歷沒寫、但真的做過的相關經驗？
+4. 履歷要用什麼語言？長度有沒有限制？
+
+【第二步：對照】
+用表格列出職缺的每項要求：要求、必要或加分、我的證據（引用履歷或我的回答）、符合程度（符合／部分符合／沒有證據）。
+沒有證據就照實寫，不要用相近的經驗硬湊。
+
+【第三步：問我缺少的資訊】
+針對「部分符合」和「沒有證據」的項目，問我最多 5 個問題。等我回答。
+我沒有的經驗，就保留「沒有證據」。
+
+【第四步：改寫】
+用表格列出修改：原本的句子、改寫後、對應哪項要求、根據什麼。
+規則：
+- 先寫做了什麼，再寫結果。沒有數字就不寫數字，也不要用「大幅」「顯著」代替。
+- 可以使用職缺裡的用詞，但意思要和我做過的事一樣。
+- 我只是協助的工作，不可以寫成負責或帶領。
+接著給我一份完整的新履歷，把最相關的經驗放在前面。
+
+【第五步：檢查】
+逐句核對新履歷，列出原履歷和我的回答裡找不到根據的內容，並刪掉。
+最後告訴我：哪些要求我還不符合，面試時可能怎麼被問，我可以怎麼誠實回答。
+不要預測我會不會錄取。
+
+除了履歷內容依我指定的語言，其他請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>每一句都要說得出來：</strong> 面試時被問到，你能不能講出當時的細節？</li>
+<li><strong>「協助」有沒有變成「負責」：</strong> AI 很容易把語氣寫得比實際更強。</li>
+<li><strong>唸一遍：</strong> 不像你會說的話，就改成自己的說法。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

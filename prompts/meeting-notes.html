@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把會議逐字稿整理成待辦｜AI 拿去用</title>
+<meta name="description" content="貼上逐字稿，整理出誰要做什麼、什麼時候完成。沒說清楚的事會另外列出，不會自己補。">
+<meta property="og:title" content="把會議逐字稿整理成待辦｜AI 拿去用">
+<meta property="og:description" content="貼上逐字稿，整理出誰要做什麼、什麼時候完成。沒說清楚的事會另外列出，不會自己補。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/meeting-notes">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/meeting-notes">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/meeting-notes">
+<meta property="og:url" content="https://takethisai.github.io/prompts/meeting-notes">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=fa211683">
+<link rel="stylesheet" href="../style.css?v=684653a1">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/meeting-notes.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">把會議逐字稿整理成待辦</span></h1>
+<p class="lede">貼上逐字稿，整理出誰要做什麼、什麼時候完成。沒說清楚的事會另外列出，不會自己補。</p>
+<div class="grab slip violet"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼有些沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip violet"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 找出 1 個決定和 5 件待辦，其中 <strong>3 件要再確認</strong>：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th>要做什麼</th>
+<th>負責人</th>
+<th>期限</th>
+<th>逐字稿原話</th>
+<th>確定程度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>做報名表，給大家看</td>
+<td>阿哲</td>
+<td>9 月 11 日（五）</td>
+<td>阿哲：「我來做，這週五給大家看。」</td>
+<td>確定</td>
+</tr>
+<tr>
+<td>畫海報</td>
+<td>美玲</td>
+<td>9 月 18 日（五）。<strong>改過</strong>，原本是 9 月 16 日（三）</td>
+<td>美玲：「海報下週三來不及，改下週五好了。」小安：「可以，就下週五。」</td>
+<td>確定</td>
+</tr>
+<tr>
+<td>付場地費的訂金</td>
+<td>國華（阿哲提議，國華不在場）</td>
+<td>沒有說</td>
+<td>阿哲：「這個應該請國華去付，他上次有處理過。」</td>
+<td>要確認</td>
+</tr>
+<tr>
+<td>問保險</td>
+<td>沒有說</td>
+<td>沒有說</td>
+<td>小安：「要有人去問保險。」美玲：「嗯，要問。」</td>
+<td>要確認</td>
+</tr>
+<tr>
+<td>借音響</td>
+<td>阿哲</td>
+<td>沒有說</td>
+<td>阿哲：「音響我應該可以借到，我看看。」</td>
+<td>要確認</td>
+</tr>
+</tbody>
+</table></div><p>三件事要再確認的原因都不同：國華不在場，保險沒人接，阿哲只說「應該可以」。海報中途改期，AI 用了最後的日期，也註明改過。</p>
+<p>雨天怎麼辦沒有結論，所以 AI 另外列在「還沒決定的事」。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 秋季市集的準備會議，2026 年 9 月 7 日（星期一）開的。
+2. 小安、阿哲、美玲參加。我是小安。
+3. 要給市集小組的所有人看。
+4. 逐字稿：
+
+小安：攤位確定是 20 攤，對嗎？
+美玲：對，就 20 攤，不再增加。
+小安：那報名表誰做？
+阿哲：我來做，這週五給大家看。
+美玲：海報我可以畫，下週三交。
+小安：好。場地費的訂金呢？
+阿哲：這個應該請國華去付，他上次有處理過。
+小安：國華今天沒來。
+美玲：還有雨天怎麼辦？
+阿哲：改室內？可是體育館不知道能不能借。
+小安：這個先放著。對了，要有人去問保險。
+美玲：嗯，要問。
+阿哲：音響我應該可以借到，我看看。
+美玲：啊，海報下週三來不及，改下週五好了。
+小安：可以，就下週五。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip violet"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>會議逐字稿，或你打的會議筆記</li>
+<li>開會日期和參加的人</li>
+</ul>
+<p>錄音和逐字稿可能有別人的個人資料或公司機密，先確認可以上傳。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的會議整理助理。請把逐字稿整理成決定、待辦和還沒決定的事。只能根據逐字稿，不可以自己補。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 這是什麼會議？哪一天開的？
+2. 有哪些人參加？
+3. 整理好要給誰看？
+4. 逐字稿是什麼？（請我貼上）
+
+【第二步：找出決定和待辦】
+用表格列出待辦：要做什麼、負責人、期限、逐字稿原話、確定程度（確定／要確認）。
+規則：
+- 有人明確答應，才算「確定」。「應該可以」「我看看」和指派給不在場的人，都寫「要確認」。
+- 沒說負責人或期限，就寫「沒有說」，不要猜。
+- 後面改過的內容，以最後的說法為準，並註明改過。
+- 「下週五」這類說法，請換算成日期。算不出來就照原話寫。
+另外列出已經決定的事，每項附原話。
+
+【第三步：還沒決定的事】
+列出討論過但沒有結論的事，以及需要問誰才能確定。
+
+【第四步：讓我確認】
+把所有「要確認」和「沒有說」的地方整理成問題問我，等我回答。我不知道的就保留「待確認」。
+
+【第五步：可以寄出的紀錄】
+寫一份不到一頁的會議紀錄，依序是：決定、待辦、還沒決定的事。待辦依期限排列。
+不要寫出逐字稿沒有的內容。你不可以替我寄出。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>負責人和期限：</strong> 對照表格裡的原話，確認真的有人答應。</li>
+<li><strong>有沒有漏掉：</strong> 逐字稿如果有聽錯或缺字，AI 也會跟著錯。</li>
+<li><strong>寄出之前：</strong> 不在場卻被分到工作的人，先問過本人。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

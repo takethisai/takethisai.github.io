@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn a meeting transcript into to-dos | Take This AI</title>
+<meta name="description" content="Paste a transcript and get who does what by when. Anything that wasn’t made clear is listed separately instead of filled in.">
+<meta property="og:title" content="Turn a meeting transcript into to-dos | Take This AI">
+<meta property="og:description" content="Paste a transcript and get who does what by when. Anything that wasn’t made clear is listed separately instead of filled in.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/meeting-notes">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/meeting-notes">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/meeting-notes">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/meeting-notes">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=fa211683">
+<link rel="stylesheet" href="../../style.css?v=684653a1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/meeting-notes.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Turn a meeting transcript into to-dos</h1>
+<p class="lede">Paste a transcript and get who does what by when. Anything that wasn’t made clear is listed separately instead of filled in.</p>
+<div class="grab slip violet"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why some pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip violet"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The AI found 1 decision and 5 to-dos, and <strong>3 of them still need checking</strong>:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th>Task</th>
+<th>Owner</th>
+<th>Due date</th>
+<th>Exact words</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Make the sign-up form and show it to everyone</td>
+<td>Theo</td>
+<td>Friday, September 11, 2026</td>
+<td>“I’ll do it. I’ll show everyone this Friday.”</td>
+<td>Confirmed</td>
+</tr>
+<tr>
+<td>Draw the poster</td>
+<td>May</td>
+<td>Friday, September 18, 2026 (changed from Wednesday, September 16)</td>
+<td>“Actually, I can’t finish the poster by next Wednesday. Let’s say next Friday.” Ann: “OK, next Friday it is.”</td>
+<td>Confirmed</td>
+</tr>
+<tr>
+<td>Pay the venue deposit</td>
+<td>Gus was suggested, but he wasn’t there</td>
+<td>Not stated</td>
+<td>“Gus should probably pay that. He handled it last time.”</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Ask about insurance</td>
+<td>Not stated</td>
+<td>Not stated</td>
+<td>“Oh, someone needs to ask about insurance.” “Yeah, we should ask.”</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Borrow a sound system</td>
+<td>Theo</td>
+<td>Not stated</td>
+<td>“I should be able to borrow a sound system. I’ll see.”</td>
+<td>To check</td>
+</tr>
+</tbody>
+</table></div><p>Each of the three needs checking for a different reason. Gus wasn’t there, nobody took on insurance, and Theo only said “should.” The poster date changed partway through, so the AI used the last one and noted the change.</p>
+<p>Nobody settled what to do if it rains, so the AI listed that as an open question.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. A planning meeting for a fall street market, held on Monday, September 7, 2026.
+2. Ann, Theo and May were there. I'm Ann.
+3. Everyone on the market team will read the notes.
+4. Transcript:
+
+Ann: So we're set on 20 stalls, right?
+May: Yes, 20. No more than that.
+Ann: Who's making the sign-up form?
+Theo: I'll do it. I'll show everyone this Friday.
+May: I can draw the poster. I'll have it done next Wednesday.
+Ann: Great. What about the deposit for the venue?
+Theo: Gus should probably pay that. He handled it last time.
+Ann: Gus isn't here today.
+May: And what if it rains?
+Theo: Move it indoors? I don't know if we can get the gym, though.
+Ann: Let's leave that for now. Oh, someone needs to ask about insurance.
+May: Yeah, we should ask.
+Theo: I should be able to borrow a sound system. I'll see.
+May: Actually, I can't finish the poster by next Wednesday. Let's say next Friday.
+Ann: OK, next Friday it is.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip violet"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>A transcript, or your own typed notes</li>
+<li>The meeting date and who was there</li>
+</ul>
+<p>Transcripts can include personal details or confidential information, so check that you’re allowed to upload yours.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my meeting notes assistant. Turn the transcript into decisions, to-dos and open questions. Use only what is in the transcript. Don't fill in anything yourself.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What was the meeting about, and what date was it?
+2. Who was there?
+3. Who will read the notes?
+4. What is the transcript? (Ask me to paste it.)
+
+[Step 2: Find the decisions and to-dos]
+List the to-dos in a table: task, owner, due date, exact words from the transcript, and status (confirmed / to check).
+Rules:
+- It's only &quot;confirmed&quot; if someone clearly agreed to it. &quot;Should be fine,&quot; &quot;I'll see&quot; and work given to someone who wasn't there are all &quot;to check.&quot;
+- If no owner or date was given, write &quot;not stated.&quot; Don't guess.
+- If something changed later in the meeting, use the last version and note that it changed.
+- Turn phrases like &quot;next Friday&quot; into dates. If you can't work one out, keep the original words.
+Also list what was decided, with the exact words for each.
+
+[Step 3: Open questions]
+List anything that was discussed but not settled, and who could settle it.
+
+[Step 4: Let me confirm]
+Turn everything marked &quot;to check&quot; or &quot;not stated&quot; into questions for me, and wait for my answers. If I don't know, keep it as &quot;to be confirmed.&quot;
+
+[Step 5: Notes I can send]
+Write meeting notes of less than a page, in this order: decisions, to-dos, open questions. Sort the to-dos by due date.
+Don't include anything that isn't in the transcript or my answers. You must not send it for me.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Owners and dates:</strong> Compare them with the quoted words and make sure someone really agreed.</li>
+<li><strong>Anything missing:</strong> If the transcript misheard or dropped words, the AI will get it wrong too.</li>
+<li><strong>Before you send it:</strong> Check with anyone who was given work but wasn’t in the room.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

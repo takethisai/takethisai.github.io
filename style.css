@@ -262,3 +262,6 @@ html:lang(en) :is(.lede, .case p, .need, .prompt pre) { line-height: 1.6; }
   .top nav a { padding-inline: .35rem; }
 }
 @media (max-width: 72rem) { .mine, .try, .sample { margin-inline: calc(-1 * min(3vw, 1.25rem)); } }
+
+/* 沒有案例的短頁 */
+.no-case { margin: 1.25rem 0 0; max-width: 42rem; }

@@ -17,15 +17,15 @@
 <meta property="og:image" content="https://takethisai.github.io/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="fonts.css?v=7f87b8bd">
-<link rel="stylesheet" href="style.css?v=711caed8">
+<link rel="stylesheet" href="fonts.css?v=fa211683">
+<link rel="stylesheet" href="style.css?v=684653a1">
 </head>
 <body>
 <a class="skip" href="#main">跳到內容</a>
-<header class="top"><a class="brand" href="index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="index.html">案例</a><a href="about.html" aria-current="page">關於</a><a class="swap" href="en/about.html" lang="en" hreflang="en">English</a></nav></header>
+<header class="top"><a class="brand" href="index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="index.html">指令</a><a href="about.html" aria-current="page">關於</a><a class="swap" href="en/about.html" lang="en" hreflang="en">English</a></nav></header>
 <main id="main">
 <div class="wrap prose about"><h1><span class="clause">看懂別人怎麼做，</span><span class="clause">再決定自己要不要做</span></h1>
-<p>這裡一次拆解一個 AI 實作：原本的問題、每一步怎麼做、人在哪裡把關、出過什麼錯。每篇都附一段可以複製的指令，讓你在自己的工作上試。寫給不寫程式，但想把 AI 用進工作的人。</p>
+<p>每一頁都有一段可以複製的指令，讓你在自己的事情上試。有真實案例的，會再拆解原本的問題、每一步怎麼做、人在哪裡把關、出過什麼錯。寫給不寫程式，但想把 AI 用進工作的人。</p>
 <p>這裡不教工具的基本操作，不追產品更新，也不談純理論。</p>
 <h2>怎麼選案例</h2>
 <p>一個案例要同時符合這四項，才會寫成文章：</p>
@@ -36,8 +36,11 @@
 <li><strong>別人借得走。</strong> 至少有一個做法，換到其他工作也能用。</li>
 </ol>
 <p>願意公開失敗的案例會優先。賣工具或服務的公司寫的案例也會選，但會在文章裡寫明。</p>
+<h2 id="no-case">為什麼有些沒有案例</h2>
+<p>有些事很多人會用到，例如整理會議紀錄，但還沒找到符合上面四項的公開案例。這種頁面只放指令、範例結果和要自己檢查的事，並且會寫明沒有案例。</p>
+<p>這些指令由本站設計，都先用編出來的資料請 Claude 跑過。跑得出結果，不代表在真實工作上一樣好用。之後找到合適的案例，會再補上拆解。</p>
 <h2 id="evidence">怎麼標示證據</h2>
-<p>很多 AI 案例的成果，都是當事人自己說的。這不代表是假的，但你應該知道。每篇都會標示其中一級：</p>
+<p>很多 AI 案例的成果，都是當事人自己說的。這不代表是假的，但你應該知道。每篇案例都會標示其中一級：</p>
 <ul>
 <li><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>自述</span> 作者或廠商自己公布，沒有外部查核。</li>
 <li><span class="evidence"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>有佐證</span> 除了自述，還有公開的程式、成品或原始資料可以檢查。</li>
@@ -45,16 +48,16 @@
 </ul>
 <p>等級說的是成果有多少證據，不是案例好不好。每篇也會列出原文沒說的事。估計值和「可能省下」的金額，會和已經發生的成果分開寫。</p>
 <h2>內容怎麼寫</h2>
-<p>每篇都回到原文核對，用自己的話重寫，流程圖也重新繪製。「複製給你的 AI」是本站依案例的做法寫的指令，不是原作者使用的版本。「如果是我會怎麼用」是站長的個人觀點，不是原作者的說法。</p>
+<p>每篇案例都回到原文核對，用自己的話重寫，流程圖也重新繪製。「複製給你的 AI」是本站依案例的做法寫的指令，不是原作者使用的版本。「如果是我會怎麼用」是站長的個人觀點，不是原作者的說法。</p>
 <p>公開分享的多半是做成的案例。失敗後沒有發表的專案，不會出現在這裡。</p>
 <h2>AI 幫了哪些忙</h2>
 <p>這個網站也用 AI 製作。AI 負責找案例、讀原文、寫初稿、畫流程圖和寫指令，也用虛構的資料試跑過指令。</p>
 <p>站長決定網站的方向，「如果是我會怎麼用」經站長確認才定稿，文章要不要公開也由站長決定。</p>
-<p>AI 會出錯，所以每篇都附原文連結。數字和說法以原文為準。</p>
+<p>AI 會出錯，所以每篇案例都附原文連結。數字和說法以原文為準。</p>
 <h2>多久更新一次</h2>
-<p>預定每週一篇。找不到夠好的案例，那一週就不更新。</p>
+<p>預定每週更新。找不到夠好的案例時，會先放沒有案例的指令，或那一週不更新。</p>
 </div>
 </main>
-<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，用自己的話重寫，每篇附原文連結。</p><p><a href="about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="about.html">怎麼選案例、怎麼標示證據</a></p></footer>
 </body>
 </html>
