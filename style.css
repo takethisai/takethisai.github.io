@@ -59,6 +59,14 @@ a:hover { text-decoration-thickness: 2px; }
 .intro p { font-size: clamp(1.05rem, 1.6vw, 1.2rem); max-width: 36em; margin-top: .9rem; }
 .board { background: var(--wall); padding-block: clamp(1.5rem, 3.5vw, 2.5rem) clamp(2.5rem, 6vw, 4.5rem); }
 .ask { font-size: 1.35rem; }
+.find { margin-top: .9rem; max-width: 34rem; }
+.find input { width: 100%; font: inherit; line-height: 1.4; color: var(--ink); background: #fff; border: 2px solid var(--ink); border-radius: 4px; padding: .8rem 1rem; }
+.find input::placeholder { color: var(--soft); opacity: 1; }
+.found:empty { display: none; }
+.found { margin-top: 1.25rem; font-weight: 600; }
+.more { margin-top: 2.5rem; text-align: center; }
+.more button { font: 700 1.1rem/1.3 var(--head); color: #fff; background: var(--ink); border: 0; border-radius: 4px; padding: 1rem 1.75rem; cursor: pointer; }
+.more button:hover { background: var(--mat); }
 .filters { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .9rem; }
 .filters button { font: inherit; line-height: 1.2; display: inline-flex; align-items: center; color: var(--ink); background: #fff; border: 1.5px solid #8fa39c; border-radius: 4px; padding: .8rem 1.1rem; cursor: pointer; }
 .filters button span { margin-left: .4em; font-variant-numeric: tabular-nums; }
@@ -190,9 +198,11 @@ thead th { color: var(--soft); font-size: .9rem; border-top: 2px solid var(--ink
 .sample { --pad: clamp(1.4rem, 4vw, 2.25rem); display: block; padding: var(--pad) var(--pad) 0; margin-inline: calc(-1 * clamp(0rem, 3vw, 2.25rem)); border: 2px solid var(--paper); border-bottom: 0; }
 .sample .tear { width: calc(100% + 2 * var(--pad) + 4px); margin: 1.4rem calc(-1 * var(--pad) - 2px) 0; }
 .scroll { overflow-x: auto; margin-top: 1rem; }
-.scroll table { min-width: 34rem; }
+.scroll table { min-width: 30rem; }
 .scroll th, .scroll td { padding: .55rem 1rem .55rem 0; }
-.scroll :is(th, td):first-child { white-space: nowrap; }
+.scroll :is(th, td) { min-width: 7.5rem; }
+.scroll .short { min-width: 0; white-space: nowrap; }
+.scroll .long { min-width: 12rem; }
 .scroll + *, .sample details + p { margin-top: 1rem; }
 .sample details { margin-top: 1.25rem; }
 .sample summary { cursor: pointer; color: var(--link); text-decoration: underline; text-underline-offset: .2em; }
@@ -202,6 +212,7 @@ thead th { color: var(--soft); font-size: .9rem; border-top: 2px solid var(--ink
 .prompt { background: #fff; margin: 1.4rem calc(-1 * var(--pad)) 0; border-inline: 2px solid var(--paper); }
 .prompt .tear { width: calc(100% + 4px); margin-inline: -2px; }
 .prose .prompt + p { margin-top: 1.25rem; }
+.code-block { margin: 0 0 1rem; padding: .8rem 1rem; background: var(--wall); font: .9rem/1.6 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
 .prompt pre { margin: 0; padding: 1.25rem var(--pad) 1.5rem; font: 1rem/1.8 var(--text); white-space: pre-wrap; overflow-wrap: anywhere; }
 .prose .note { margin-top: 1rem; font-size: .95rem; }
 .prose .draft { display: inline-block; background: var(--ink); color: #fff; padding: .15rem .7rem; font-size: .95rem; }
@@ -231,7 +242,9 @@ thead th { color: var(--soft); font-size: .9rem; border-top: 2px solid var(--ink
   .node .shape { display: block; margin-top: .15rem; }
   .node > div { flex: 1; }
   .filters { gap: .4rem; }
-  .filters button { padding: .75rem .7rem; }
+  .filters button { padding: .7rem .6rem; font-size: 1rem; }
+  /* 手機上搜尋時先看結果，分類和提醒收起來 */
+  .finding :is(.filters, .heed) { display: none; }
   .tools li { grid-template-columns: 1fr; gap: 0; }
   .numbers thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .numbers tbody tr { display: block; border-top: 1px solid var(--rule); padding-block: .75rem; }
@@ -259,7 +272,9 @@ html:lang(en) :is(.lede, .case p, .need, .prompt pre) { line-height: 1.6; }
 @media (max-width: 22rem) {
   .top { gap: .5rem; width: min(100% - 1.5rem, 68rem); }
   .brand, html:lang(en) .brand { font-size: 1.05rem; }
-  .top nav a { padding-inline: .35rem; }
+  .top nav a { padding-inline: .3rem; }
+  html:lang(en) .top nav a { font-size: .95rem; padding-inline: .25rem; }
+  html:lang(en) .brand { gap: .3rem; }
 }
 @media (max-width: 72rem) { .mine, .try, .sample { margin-inline: calc(-1 * min(3vw, 1.25rem)); } }
 

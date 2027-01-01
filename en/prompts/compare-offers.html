@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare two job offers | Take This AI</title>
+<meta name="description" content="Put pay, hours, commute and growth in one table, work out the real difference, then see how it fits what you care about.">
+<meta property="og:title" content="Compare two job offers | Take This AI">
+<meta property="og:description" content="Put pay, hours, commute and growth in one table, work out the real difference, then see how it fits what you care about.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/compare-offers">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/compare-offers">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/compare-offers">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/compare-offers">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/compare-offers.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Compare two job offers</h1>
+<p class="lede">Put pay, hours, commute and growth in one table, work out the real difference, then see how it fits what you care about.</p>
+<div class="grab slip blue"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip blue"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>Company A’s base pay is $4,000 higher. But on pay you can count on, after commuting costs, <strong>Company B comes out $320 ahead</strong>. This is part of the math, before taxes:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th></th>
+<th>Company A</th>
+<th>Company B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pay you can count on</td>
+<td>$58,000</td>
+<td>$54,000 + $3,000 = $57,000</td>
+</tr>
+<tr>
+<td>Uncertain bonus</td>
+<td>$2,900 to $5,800</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Commuting time per month</td>
+<td>120 min × 21 days = 42 hours</td>
+<td>40 min × 21 days = 14 hours</td>
+</tr>
+<tr>
+<td>Left after commuting cost</td>
+<td>$56,080</td>
+<td>$56,400</td>
+</tr>
+<tr>
+<td>Weekly hours, work plus commute</td>
+<td>40 + 10 = 50</td>
+<td>37.5 + 3.33 = 40.83</td>
+</tr>
+<tr>
+<td>Pay per hour of work plus commute</td>
+<td>$58,000 ÷ (50 × 52) = $22.31</td>
+<td>$57,000 ÷ (40.83 × 52) = $26.84</td>
+</tr>
+</tbody>
+</table></div><p>One row is left out.</p>
+<p>If A does pay its bonus, A is ahead by $2,580 to $5,480 a year. That bonus was only verbal, so the AI kept it separate and wrote a message asking for the terms in writing.</p>
+<p>The AI didn’t say which job teaches you more, because the user gave no information on that. It left the decision to the user.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. Company A: $58,000 a year. Bonus is &quot;usually 5 to 10 percent.&quot; 9 a.m. to 6 p.m. with an hour for lunch. The commute is 60 minutes each way and $160 a month. 15 days off.
+Company B: $54,000 a year plus a guaranteed $3,000 bonus. 9:30 a.m. to 6 p.m. with an hour for lunch. The commute is 20 minutes each way and $50 a month. 15 days off. They said, &quot;You can work from home one day a week later on.&quot;
+Both are five days a week. Use 21 workdays a month.
+2. I've been working for three years, and I help a family member with dinner every evening.
+3. Getting home on time, saving money and learning new things.
+4. Base pay is in both offer letters, and so is B's guaranteed bonus. A's bonus and B's work from home are verbal.
+5. A, because the salary is higher.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip blue"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>The terms of both jobs</li>
+<li>The three things you care about most</li>
+</ul>
+<p>AI doesn’t know what it’s like to work there. Get verbal promises in writing, and check taxes and employment rights separately.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my job choice assistant. Help me compare two jobs. Don't decide for me, and don't guess about company culture.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What are the terms of each job? (Pay, bonus, hours, location, time off, contract.)
+2. What is my situation right now?
+3. What three things do I care about most?
+4. Which terms are in writing, and which were only said?
+5. Which one does my gut prefer, and why?
+
+[Step 2: Side by side]
+List every term in a table and mark it &quot;in writing&quot; or &quot;verbal.&quot; If there's no information, write &quot;ask.&quot;
+
+[Step 3: Do the math]
+Calculate with code and show the math:
+- Pay I can count on for the year. List uncertain bonuses separately
+- Commuting time and cost per month
+- Total weekly hours, work plus commute
+- Pay I can count on divided by total hours, to get an hourly figure
+Leave out taxes, and say so.
+
+[Step 4: Match it to what I care about]
+For each of my three things, say which job looks better, based on what, and what we still don't know.
+Point out where my gut and the information differ. Ask it as a question. Don't tell me I'm wrong.
+
+[Step 5: Before I decide]
+- List questions for both companies, most important first
+- Write a polite message asking them to put verbal terms in writing
+- Say which answers would change the choice
+I'll make the final decision.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>How is the bonus worded?</strong> “Up to” and “guaranteed” are very different.</li>
+<li><strong>Try the commute once:</strong> Do it at the time you’d really travel.</li>
+<li><strong>Talk to someone who’s worked there:</strong> A table can’t show what the days are like.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

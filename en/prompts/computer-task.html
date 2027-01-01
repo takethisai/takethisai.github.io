@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write up a repetitive computer task for AI to do | Take This AI</title>
+<meta name="description" content="Turn the clicks you repeat every time into steps AI can follow, with rules for when it has to stop and ask you.">
+<meta property="og:title" content="Write up a repetitive computer task for AI to do | Take This AI">
+<meta property="og:description" content="Turn the clicks you repeat every time into steps AI can follow, with rules for when it has to stop and ask you.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/computer-task">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/computer-task">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/computer-task">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/computer-task">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/computer-task.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Write up a repetitive computer task for AI to do</h1>
+<p class="lede">Turn the clicks you repeat every time into steps AI can follow, with rules for when it has to stop and ask you.</p>
+<div class="grab slip blue"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip blue"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The AI sorted the Friday photo task into eight steps and found that <strong>2 of them need the user’s OK first</strong>:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th class="long">Step</th>
+<th class="short">Type</th>
+<th class="long">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="long">Find this week’s emails with photos</td>
+<td class="short">Just follow it</td>
+<td class="long">Needs a clear date range</td>
+</tr>
+<tr>
+<td class="long">Download the attachments to a holding folder</td>
+<td class="short">Just follow it</td>
+<td class="long">Only from clients on your list</td>
+</tr>
+<tr>
+<td class="long">Work out which project each photo is for</td>
+<td class="short">Needs judgment</td>
+<td class="long">You said you sometimes can’t tell</td>
+</tr>
+<tr>
+<td class="long">Spot photos sent twice</td>
+<td class="short">Needs judgment</td>
+<td class="long">Same file, or just a similar shot?</td>
+</tr>
+<tr>
+<td class="long">Rename to date_client_number</td>
+<td class="short">Just follow it</td>
+<td class="long">Once the date and numbering rules are set</td>
+</tr>
+<tr>
+<td class="long">Put photos in the client’s folder</td>
+<td class="short">Ask me first</td>
+<td class="long">This is the worst one to get wrong, because clients can see their folders</td>
+</tr>
+<tr>
+<td class="long">Write the count in the spreadsheet</td>
+<td class="short">Just follow it</td>
+<td class="long"></td>
+</tr>
+<tr>
+<td class="long">Reply “Got them.”</td>
+<td class="short">Ask me first</td>
+<td class="long">It’s sending a message</td>
+</tr>
+</tbody>
+</table></div><p>The user didn’t have the missing rules yet, so the AI left them as [PLEASE DECIDE]. Until they’re settled, unclear photos go in a private “To check” folder.</p>
+<p>The user never said how long the task takes now, so the AI couldn’t say for sure whether it’s worth it. It guessed 3 hours to set up and 10 minutes a week to check. On those guesses, it isn’t worth it if the task takes about 15 minutes a week, and probably is at 30 minutes or more.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. Every Friday I sort photos from clients into cloud folders.
+2. Download the attachments from email. Open them to see which project they're for. Rename them &quot;date_client_number,&quot; such as 20261009_ForestCafe_01. Put them in that client's folder. Write the number received in a spreadsheet. Reply to the client, &quot;Got them.&quot;
+3. Renamed photos in each client's folder, and the count in the spreadsheet.
+4. Sometimes clients send the same photo twice. Sometimes I can't tell which project it's for.
+5. Putting photos in another client's folder, because clients can see their own folders.
+6. I don't know.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip blue"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>One computer task you do often, step by step</li>
+<li>Which step would cause trouble if it went wrong</li>
+</ul>
+<p>Start with copies or test files only. Don’t give AI your passwords, and do payments and sending yourself.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my automation assistant. Write up a repetitive computer task so another AI can follow it. Only write the steps for now. Don't do them.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What is the task, and how often do I do it?
+2. How do I do each step, and with which sites or programs?
+3. What should I have at the end?
+4. When do I do something differently?
+5. Which step would be worst to get wrong?
+6. Which kind of AI will do it? (It's fine if I don't know.)
+
+[Step 2: Find the judgment calls]
+Sort each step in a table: just follow it, needs judgment, or don't give to AI.
+Paying, sending, deleting, entering passwords and publishing always go under &quot;don't give to AI&quot; or &quot;ask me first.&quot;
+For anything that needs judgment, ask me for the rule and wait for my answer.
+
+[Step 3: Write the task instructions]
+1. Goal: what exists when it's done
+2. Files and sites it may use. It shouldn't touch anything else
+3. Steps: for each one, what it should see before going on
+4. Exceptions and what to do
+5. When it must stop and ask me
+6. What it must not do
+7. Report at the end: how many done, how many skipped and why
+It has to be safe to restart: if it stops halfway, starting again shouldn't do anything twice.
+
+[Step 4: Try it safely]
+Plan three tests: one item, five items, then all. For each, say what data to use, what I should check, and what result lets me go on to the next.
+
+[Step 5: Is it worth it?]
+Estimate the time it takes me now per month, and the time to set it up and check it. If I didn't give you a time, say your number is a guess. If it isn't worth it, say so.
+Ask whether there's something simpler to do first, such as a rule for file names.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Back up first:</strong> Make a copy of the original files before you start.</li>
+<li><strong>Watch it the first time:</strong> See where it stops and what it clicks by mistake.</li>
+<li><strong>Check the count:</strong> The number at the start and the end should match.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../fonts.css?v=fa211683">
-<link rel="stylesheet" href="../../style.css?v=684653a1">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -29,7 +29,7 @@
 <h1>Find common complaints in customer reviews</h1>
 <p class="lede">Paste in reviews and see what people complain about most. Every complaint comes with review numbers and a quote, so you can check it.</p>
 <div class="grab slip green"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
-<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why some pages have no case</a></p>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
 </header>
 <div class="wrap read">
 <nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
@@ -39,8 +39,8 @@
 <tr>
 <th>Complaint</th>
 <th>Number of reviews</th>
-<th>Review numbers</th>
-<th>Exact quote</th>
+<th class="short">Review numbers</th>
+<th class="long">Exact quote</th>
 <th>Relates to</th>
 </tr>
 </thead>
@@ -48,43 +48,43 @@
 <tr>
 <td>Lid is tight or hard to open</td>
 <td>3</td>
-<td>2, 3, 9</td>
-<td>“The lid is hard to open. My mom can’t turn it.” (2)</td>
+<td class="short">2, 3, 9</td>
+<td class="long">“The lid is hard to open. My mom can’t turn it.” (2)</td>
 <td>Bottle design</td>
 </tr>
 <tr>
 <td>Box arrived damaged</td>
 <td>2</td>
-<td>4, 8</td>
-<td>“The box was torn. Luckily the bottle was fine.” (8)</td>
+<td class="short">4, 8</td>
+<td class="long">“The box was torn. Luckily the bottle was fine.” (8)</td>
 <td>Packaging or delivery</td>
 </tr>
 <tr>
 <td>Slow delivery</td>
 <td>2</td>
-<td>7, 13</td>
-<td>“Shipping was a little slow.” (13)</td>
+<td class="short">7, 13</td>
+<td class="long">“Shipping was a little slow.” (13)</td>
 <td>Delivery</td>
 </tr>
 <tr>
 <td>Not clear how to clean it</td>
 <td>2</td>
-<td>12, 14</td>
-<td>“I can’t work out how to take the seal off to wash it.” (14)</td>
+<td class="short">12, 14</td>
+<td class="long">“I can’t work out how to take the seal off to wash it.” (14)</td>
 <td>Instructions</td>
 </tr>
 <tr>
 <td>Bottle arrived dented</td>
 <td>1</td>
-<td>4</td>
-<td>“The box was crushed when it arrived and the bottle had a dent.” (4)</td>
+<td class="short">4</td>
+<td class="long">“The box was crushed when it arrived and the bottle had a dent.” (4)</td>
 <td>Packaging or delivery</td>
 </tr>
 <tr>
 <td>Leaked</td>
 <td>1</td>
-<td>6</td>
-<td>“It leaked in my bag and soaked my papers.” (6)</td>
+<td class="short">6</td>
+<td class="long">“It leaked in my bag and soaked my papers.” (6)</td>
 <td>Bottle design (guess)</td>
 </tr>
 </tbody>

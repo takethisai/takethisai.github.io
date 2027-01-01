@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn a discussion into a one-page decision record | Take This AI</title>
+<meta name="description" content="Record what was decided, why, and which options were turned down, so there’s something to go back to when people ask.">
+<meta property="og:title" content="Turn a discussion into a one-page decision record | Take This AI">
+<meta property="og:description" content="Record what was decided, why, and which options were turned down, so there’s something to go back to when people ask.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/decision-record">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/decision-record">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/decision-record">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/decision-record">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/decision-record.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Turn a discussion into a one-page decision record</h1>
+<p class="lede">Record what was decided, why, and which options were turned down, so there’s something to go back to when people ask.</p>
+<div class="grab slip violet"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip violet"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The AI confirmed that Carol made a decision, and wrote it down as <strong>a two-month trial</strong>. This is the options table from the record:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th>Option</th>
+<th class="long">Advantages</th>
+<th class="long">Disadvantages</th>
+<th class="long">Why it wasn’t chosen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spreadsheet only</td>
+<td class="long">Free, and everyone knows how to use one (Ed)</td>
+<td class="long">Hard to fill in on a phone (Carol)</td>
+<td class="long">Not stated outright. Carol’s only comment was about phones.</td>
+</tr>
+<tr>
+<td>Paper logbook only</td>
+<td class="long">The simplest (Kim)</td>
+<td class="long">You can’t tell which books are overdue (Ed)</td>
+<td class="long">Not stated outright. Paper was kept as a backup.</td>
+</tr>
+<tr>
+<td>Lending app, $10 a month</td>
+<td class="long">Not mentioned</td>
+<td class="long">Costs money every month</td>
+<td class="long">“We don’t have a regular budget. Paying every month won’t work.” (Carol)</td>
+</tr>
+<tr>
+<td>Online form plus spreadsheet</td>
+<td class="long">People fill in the form on their phones and it goes straight into the spreadsheet (Ed)</td>
+<td class="long">Older neighbors may not know how to scan a code and fill in a form (Kim)</td>
+<td class="long">Chosen, with a paper log added</td>
+</tr>
+</tbody>
+</table></div><p>Where nobody gave a clear reason, the AI said so and didn’t fill one in. It kept Kim’s worry about older neighbors in Kim’s own words.</p>
+<p>The date of the discussion, the start of the trial and how to judge it were never mentioned. The AI asked about them, got no answer, and wrote “not recorded.”</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. How our neighborhood book corner should keep track of borrowed books.
+2. Carol, who runs it, decides.
+3. Volunteers who join later.
+4. Discussion:
+Ed: We could log everything in a spreadsheet. It's free and everyone knows how to use one.
+Carol: Spreadsheets are hard to fill in on a phone.
+Kim: Or just keep a paper logbook on the shelf. That's the simplest.
+Ed: With paper, you can't tell which books are overdue.
+Kim: There's also a lending app for $10 a month.
+Carol: We don't have a regular budget. Paying every month won't work.
+Ed: What about a spreadsheet plus an online form? People fill in the form on their phones and it goes straight into the spreadsheet.
+Kim: Older neighbors may not know how to scan a code and fill in a form. That worries me a bit.
+Carol: Then let's do the form and the spreadsheet, and keep a paper log next to it for anyone who needs it. Volunteers can enter those later. Let's try it for two months.
+Ed: I'll make the form. It'll be ready by the end of the month.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip violet"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>The discussion, such as messages, notes or a transcript</li>
+<li>Who made the final call</li>
+</ul>
+<p>Check that you’re allowed to upload it, and remove personal details that aren’t needed.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my decision record assistant. Turn a discussion into one page that someone who wasn't there can understand six months from now. Use only what was said. Don't add reasons nobody gave.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What needed to be decided?
+2. Who has the final say?
+3. Who will read this record?
+4. What was said? (Ask me to paste it.)
+
+[Step 2: Make sure a decision was really made]
+First tell me whether the person with the final say clearly decided, and quote their words.
+If not, title the record &quot;Not decided yet.&quot; Don't make it sound settled.
+
+[Step 3: Write it up]
+In this order:
+- Decision: one sentence
+- Background: why a decision was needed
+- Options considered: a table with each option, its advantages, its disadvantages and why it wasn't chosen. If something wasn't said, write &quot;not mentioned&quot;
+- Why this one: with the exact words or who said it
+- Objections and worries: keep them as they were. Don't soften them
+- What would make us think again
+- Next steps, with owners and due dates
+
+[Step 4: Ask me about the gaps]
+List what's missing and ask me up to five questions. Wait for my answers before giving me the full version. If I don't know, write &quot;not recorded.&quot;
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Are the objections still there?</strong> They’re often what people ask about later.</li>
+<li><strong>Who gave each reason?</strong> Make sure the AI didn’t add any.</li>
+<li><strong>Show it to the person who decided:</strong> Ask them to confirm it before it’s final.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../fonts.css?v=fa211683">
-<link rel="stylesheet" href="../../style.css?v=684653a1">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -88,30 +88,30 @@
 <section id="sample" class="sample slip red"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>Out of 12 charges, the AI flagged <strong>2</strong>, for a possible overcharge of <strong>$20</strong>:</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
 <tr>
-<th>Row</th>
+<th class="short">Row</th>
 <th>Original</th>
 <th>Calculated</th>
-<th>Difference</th>
+<th class="short">Difference</th>
 <th>Rule</th>
-<th>How sure</th>
+<th class="long">How sure</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>3</td>
+<td class="short">3</td>
 <td>A003, 3 kg standard, $14</td>
 <td>$9</td>
-<td>+$5</td>
+<td class="short">+$5</td>
 <td>Check 1: max($3 × 3, $8)</td>
-<td>High. It doesn’t match the rate card.</td>
+<td class="long">High. It doesn’t match the rate card.</td>
 </tr>
 <tr>
-<td>5</td>
+<td class="short">5</td>
 <td>A002, 11/09, 5 kg standard, $15</td>
 <td>$0 if it’s a repeat of row 2</td>
-<td>+$15</td>
+<td class="short">+$15</td>
 <td>Check 4: same ID as row 2 (11/03)</td>
-<td>Medium. Same ID, weight and amount, but a different date. It could be a real redelivery.</td>
+<td class="long">Medium. Same ID, weight and amount, but a different date. It could be a real redelivery.</td>
 </tr>
 </tbody>
 </table></div><p>A002 might really have been delivered twice, so the AI marked it “Medium” and left the call to the user. The $20 island delivery looks high, but the user had said that was normal, and the AI didn’t flag it.</p>

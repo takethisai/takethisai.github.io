@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../fonts.css?v=fa211683">
-<link rel="stylesheet" href="../style.css?v=684653a1">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
 </head>
 <body>
 <a class="skip" href="#main">跳到內容</a>
@@ -29,7 +29,7 @@
 <h1><span class="clause">從顧客評論找出常見抱怨</span></h1>
 <p class="lede">貼上評論，整理出大家最常抱怨什麼。每一項都附評論編號和原話，方便你回頭核對。</p>
 <div class="grab slip green"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
-<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼有些沒有案例</a></p>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
 </header>
 <div class="wrap read">
 <nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
@@ -38,53 +38,53 @@
 <div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
 <tr>
 <th>抱怨</th>
-<th>幾則提到</th>
-<th>評論編號</th>
-<th>一句原話</th>
+<th class="short">幾則提到</th>
+<th class="short">評論編號</th>
+<th class="long">一句原話</th>
 <th>跟哪個部分有關</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>蓋子太緊、很難打開</td>
-<td>3</td>
-<td>2、3、9</td>
-<td>「蓋子很難打開，我媽媽轉不開。」（2）</td>
+<td class="short">3</td>
+<td class="short">2、3、9</td>
+<td class="long">「蓋子很難打開，我媽媽轉不開。」（2）</td>
 <td>瓶身設計，要問工廠</td>
 </tr>
 <tr>
 <td>盒子壓扁或破掉</td>
-<td>2</td>
-<td>4、8</td>
-<td>「盒子破掉，還好瓶子沒事。」（8）</td>
+<td class="short">2</td>
+<td class="short">4、8</td>
+<td class="long">「盒子破掉，還好瓶子沒事。」（8）</td>
 <td>包裝、出貨</td>
 </tr>
 <tr>
 <td>出貨或到貨慢</td>
-<td>2</td>
-<td>7、13</td>
-<td>「保溫不錯，出貨有點慢。」（13）</td>
+<td class="short">2</td>
+<td class="short">7、13</td>
+<td class="long">「保溫不錯，出貨有點慢。」（13）</td>
 <td>出貨</td>
 </tr>
 <tr>
 <td>找不到清洗方式</td>
-<td>2</td>
-<td>12、14</td>
-<td>「不知道可不可以放洗碗機，說明書沒寫。」（12）</td>
+<td class="short">2</td>
+<td class="short">12、14</td>
+<td class="long">「不知道可不可以放洗碗機，說明書沒寫。」（12）</td>
 <td>說明</td>
 </tr>
 <tr>
 <td>瓶身有凹痕</td>
-<td>1</td>
-<td>4</td>
-<td>「收到時盒子壓扁了，瓶身有凹痕。」（4）</td>
+<td class="short">1</td>
+<td class="short">4</td>
+<td class="long">「收到時盒子壓扁了，瓶身有凹痕。」（4）</td>
 <td>包裝、出貨（推測是運送時壓到）</td>
 </tr>
 <tr>
 <td>漏水</td>
-<td>1</td>
-<td>6</td>
-<td>「放在包包裡會漏水，文件都濕了。」（6）</td>
+<td class="short">1</td>
+<td class="short">6</td>
+<td class="long">「放在包包裡會漏水，文件都濕了。」（6）</td>
 <td>原因不明，要問工廠</td>
 </tr>
 </tbody>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把一篇長文改成多則社群貼文｜AI 拿去用</title>
+<meta name="description" content="從一篇文章挑出幾個各自獨立的重點，寫成貼文。每則都能對回原文，不會誇大。">
+<meta property="og:title" content="把一篇長文改成多則社群貼文｜AI 拿去用">
+<meta property="og:description" content="從一篇文章挑出幾個各自獨立的重點，寫成貼文。每則都能對回原文，不會誇大。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/article-to-posts">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/article-to-posts">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/article-to-posts">
+<meta property="og:url" content="https://takethisai.github.io/prompts/article-to-posts">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/article-to-posts.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">把一篇長文改成多則社群貼文</span></h1>
+<p class="lede">從一篇文章挑出幾個各自獨立的重點，寫成貼文。每則都能對回原文，不會誇大。</p>
+<div class="grab slip yellow"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip yellow"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 從文章裡找出四個重點，寫成四則貼文。這是最後留下的第一則：</p>
+<blockquote>
+<p>每天澆水，我把羅勒澆死了。
+以為這樣才是照顧，結果根爛了。
+後來我先把手指伸進土裡，第一個指節是乾的才澆。
+這招在我的陽台有用，你家的日照可能不同。
+你種死過什麼？留言跟我說。
+#陽台種香草 #種植新手</p>
+</blockquote>
+<p>文章裡「你家的日照可能不同」這個條件有保留下來。</p>
+<p>核對時，AI 發現 <strong>第四則有兩處說得比原文強</strong>。初稿寫「我第一次就買了六盆」，原文只說「去年春天」。「先種一盆就好」也漏了「我會建議」。兩處都改掉了。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 文章是我寫的：
+〈在陽台種香草，我學到的事〉
+去年春天我買了六盆香草，夏天結束時只剩兩盆。活下來的是薄荷和迷迭香。
+羅勒是第一個死的。我每天澆水，以為這樣才是照顧，結果根爛了。後來我改成把手指伸進土裡，第一個指節是乾的才澆。這個方法在我的陽台有用，但你家的日照可能不同。
+第二個錯是把所有植物放在一起。薄荷喜歡濕一點，迷迭香喜歡乾一點，用同樣的方式澆水，一定有一盆不高興。
+今年我只種三盆，花的時間少了一半，收成反而比較多。如果你剛開始，我會建議先種一盆就好。
+2. Instagram，給沒種過植物的上班族。
+3. 希望大家留言說自己種死過什麼。
+4. 四則。平常語氣輕鬆，句子短。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip yellow"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>你自己寫的，或有權使用的文章</li>
+<li>要發在哪個平台，給誰看</li>
+</ul>
+<p>別人的文章不能直接改寫後當成自己的發布。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的社群內容助理。請把一篇文章改成幾則貼文。只能使用文章裡的內容，不可以加上文章沒有的數字、故事或保證。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 文章內容是什麼？（請我貼上。如果不是我寫的，請提醒我先確認能不能使用）
+2. 要發在哪個平台？給誰看？
+3. 希望看完的人做什麼？
+4. 要幾則？有沒有我平常的貼文可以參考語氣？
+
+【第二步：挑重點】
+用表格列出可以各自獨立的重點：重點、原文句子、誰會在意。
+太像的合併。文章撐不起我要的則數時，直接告訴我，不要硬湊。
+
+【第三步：寫貼文】
+每則只講一個重點：
+- 第一句就說出具體內容，不用「你知道嗎」開頭
+- 沒看過文章的人也看得懂
+- 每則的開頭方式不一樣
+- 最多一個行動，最多兩個標籤
+- 原文有條件或例外的，要保留
+
+【第四步：核對】
+用表格對照每則貼文：用到的事實、原文句子、有沒有說得比原文更強。
+有的話就改掉。
+
+【第五步：讓我挑】
+請我說出要留下、修改或刪掉哪幾則，再給定稿。你不可以替我發布。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>有沒有說過頭：</strong> 「可能有幫助」不可以變成「一定有效」。</li>
+<li><strong>單獨看會不會誤會：</strong> 少了前後文，意思有時會變。</li>
+<li><strong>像不像你：</strong> 唸出來，改掉你不會說的話。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

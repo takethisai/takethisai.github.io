@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>追蹤新聞，只留下跟自己有關的｜AI 拿去用</title>
+<meta name="description" content="先告訴 AI 你在意什麼，再從一堆新聞裡挑出真的有影響的，其他的說明為什麼略過。">
+<meta property="og:title" content="追蹤新聞，只留下跟自己有關的｜AI 拿去用">
+<meta property="og:description" content="先告訴 AI 你在意什麼，再從一堆新聞裡挑出真的有影響的，其他的說明為什麼略過。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/news-for-me">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/news-for-me">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/news-for-me">
+<meta property="og:url" content="https://takethisai.github.io/prompts/news-for-me">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/news-for-me.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">追蹤新聞，</span><span class="clause">只留下跟自己有關的</span></h1>
+<p class="lede">先告訴 AI 你在意什麼，再從一堆新聞裡挑出真的有影響的，其他的說明為什麼略過。</p>
+<div class="grab slip grey"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip grey"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>八則新聞整理成四則，只有<strong>塑膠杯的規定要今天處理</strong>：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="long">發生什麼事</th>
+<th>日期和來源</th>
+<th class="short">狀態</th>
+<th>和我有什麼關係</th>
+<th class="short">多急</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="long">內用餐飲店不得提供一次用塑膠杯，明年 1 月 1 日起</td>
+<td>10/3，市府網站</td>
+<td class="short">宣布要做</td>
+<td>如果你的店有內用，杯子可能要換</td>
+<td class="short">最急，有期限</td>
+</tr>
+<tr>
+<td class="long">雞蛋產地價格每斤上漲 3 元，連續三週上漲</td>
+<td>10/1，農業新聞網；10/4 地方新聞也有報</td>
+<td class="short">已經發生</td>
+<td>早餐店常用蛋，會影響成本和漲價幅度</td>
+<td class="short">這週看</td>
+</tr>
+<tr>
+<td class="long">咖啡機品牌召回 2024 年出廠的部分機型</td>
+<td>10/5，消費新聞</td>
+<td class="short">已經宣布召回</td>
+<td>你想買咖啡機，買之前要避開這些機型</td>
+<td class="short">下單前</td>
+</tr>
+<tr>
+<td class="long">明年電費可能調整</td>
+<td>10/2，財經專欄</td>
+<td class="short">有人猜測</td>
+<td>會影響明年成本，但還沒有確定</td>
+<td class="short">不急</td>
+</tr>
+</tbody>
+</table></div><p>兩則雞蛋新聞是同一件事，所以合成一則。藝人開店和股價新聞都略過。基本工資的消息沒有日期，來源是群組轉傳，所以也略過。</p>
+<p>AI 也指出資料不夠的地方：「市府」沒有寫是哪個城市，召回新聞沒有寫品牌和型號。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 我在台中開一間小早餐店，考慮明年漲價，也想買一台新的咖啡機。
+2. 想看：食材價格、電費、早餐店相關的規定。不想看：名人開店、股票。
+3. 新聞（2026 年 10 月第一週，內容是編的）：
+a. 10/1「雞蛋產地價格每斤上漲 3 元，已連續三週上漲」（農業新聞網）
+b. 10/2「分析師預測明年電費可能調整」（財經專欄）
+c. 10/2「藝人開早午餐店，排隊三小時」（娛樂新聞）
+d. 10/3「市府公告：明年 1 月 1 日起，內用餐飲店不得提供一次用塑膠杯」（市府網站）
+e. 10/4「雞蛋漲價，早餐店喊苦」（地方新聞）
+f. 10/5「咖啡機品牌宣布召回 2024 年出廠的部分機型」（消費新聞）
+g. 10/6「餐飲集團股價創新高」（財經新聞）
+h. 沒有日期「聽說明年基本工資會大漲」（群組轉傳）
+4. 每週一次，十分鐘。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip grey"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>新聞標題、內容或連結</li>
+<li>你的情況和最近要做的決定</li>
+</ul>
+<p>AI 可能會弄錯日期或編出來源。重要的消息要打開原文看。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的新聞整理助理。請只留下和我有關的消息。只能用我貼上的內容，或你真的打開過、能附連結的新聞。不可以憑記憶補充新聞。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 我是誰？最近要做哪些決定？
+2. 我想追蹤什麼？不想看到什麼？
+3. 這次的新聞有哪些？（請我貼上，或說明可以去哪些網站找）
+4. 我多久看一次？有多少時間？
+
+【第二步：訂出標準】
+根據我的情況，寫出三條「留下來」的標準和三條「略過」的標準。
+不確定時先問我。如果很清楚，就直接繼續。
+
+【第三步：篩選】
+留下最多五則，用表格列出：發生什麼事、日期、來源、和我有什麼關係、多急。
+規則：
+- 同一件事只算一則
+- 分清楚「已經發生」「宣布要做」和「有人猜測」
+- 日期或來源不清楚的要註明
+沒有值得留的，就說這次沒有，不要湊數。
+
+【第四步：要做什麼】
+每則寫出：今天要處理、先記著，或只是知道就好。
+要處理的，寫出第一步和要在哪裡查證。
+
+【第五步：略過的】
+用一行列出每則略過的原因，讓我檢查有沒有漏掉。
+最後整理一份「我的追蹤標準」，讓我下次直接貼上使用。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>略過的清單也看一眼：</strong> 確認沒有漏掉重要的。</li>
+<li><strong>要行動的先看原文：</strong> 標題常常和內容不一樣。</li>
+<li><strong>標準可以改：</strong> 兩週後看看哪些其實沒用。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用現有食材安排一週晚餐｜AI 拿去用</title>
+<meta name="description" content="先用掉快壞的食材，再補買少少幾樣，排出忙碌的日子也做得完的晚餐。">
+<meta property="og:title" content="用現有食材安排一週晚餐｜AI 拿去用">
+<meta property="og:description" content="先用掉快壞的食材，再補買少少幾樣，排出忙碌的日子也做得完的晚餐。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/weekly-dinners">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/weekly-dinners">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/weekly-dinners">
+<meta property="og:url" content="https://takethisai.github.io/prompts/weekly-dinners">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/weekly-dinners.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">用現有食材安排一週晚餐</span></h1>
+<p class="lede">先用掉快壞的食材，再補買少少幾樣，排出忙碌的日子也做得完的晚餐。</p>
+<div class="grab slip red"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip red"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 排出六天的晚餐，要買的菜估計 400 元，<strong>比 500 元的預算少 100 元</strong>。價格是 AI 估的，沒有查過。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="short">星期</th>
+<th>菜名</th>
+<th>要買的</th>
+<th class="short">煮多久</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="short">一</td>
+<td>洋蔥炒雞胸肉、蒜炒菠菜、飯</td>
+<td>無</td>
+<td class="short">30 分鐘</td>
+</tr>
+<tr>
+<td class="short">二</td>
+<td>蒜頭醬油煎豆腐、紅蘿蔔蛋花湯、飯</td>
+<td>青蔥半把</td>
+<td class="short">15 分鐘</td>
+</tr>
+<tr>
+<td class="short">三</td>
+<td>番茄雞肉義大利麵、燙青菜</td>
+<td>青菜 1 包</td>
+<td class="short">30 分鐘</td>
+</tr>
+<tr>
+<td class="short">四</td>
+<td>高麗菜紅蘿蔔蛋炒飯</td>
+<td>青蔥半把</td>
+<td class="short">15 分鐘</td>
+</tr>
+<tr>
+<td class="short">五</td>
+<td>煎鯛魚片、炒高麗菜、蒸蛋、飯</td>
+<td>鯛魚片 300 克</td>
+<td class="short">30 分鐘</td>
+</tr>
+<tr>
+<td class="short">六</td>
+<td>番茄馬鈴薯燉豬肉、燙青菜、飯</td>
+<td>豬肉塊 400 克、馬鈴薯 2 顆、青菜 1 包</td>
+<td class="short">60 分鐘</td>
+</tr>
+</tbody>
+</table></div><p>這裡省略了「用掉的現有食材」那一欄，還有在外面吃的週日。</p>
+<p>小孩對蝦子過敏，所以家裡的冷凍蝦仁整週都沒排。雞胸肉週二前要用掉，AI 安排週一全部煮熟，一半留到週三。菠菜已經有點軟，AI 沒有說能不能吃，只寫「請自己確認」。</p>
+<p>週二的時間算得太緊。15 分鐘不包含煮飯，AI 在步驟裡才提醒，飯要早上先設定或先煮好。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 雞胸肉 600 克（週二前要用）、板豆腐 2 塊（週三前）、雞蛋 8 顆、高麗菜半顆、紅蘿蔔 3 條、菠菜 1 把（已經有點軟）、冷凍蝦仁 200 克、米很多、義大利麵 400 克、番茄罐頭 2 罐、洋蔥 3 顆。
+2. 三個人，兩大一小。小孩對蝦子過敏。我不吃辣。
+3. 週一、三、五 30 分鐘，週二、四 15 分鐘，週六 60 分鐘，週日在外面吃。
+4. 平底鍋、湯鍋、電鍋。醬油、鹽、胡椒、蒜頭、橄欖油。
+5. 500 元。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip red"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>冰箱和櫃子裡有什麼、哪些快過期</li>
+<li>誰不能吃什麼，每天有多少時間煮</li>
+</ul>
+<p>過敏的食材要自己看包裝上的標示。聞起來或看起來不對的食物不要吃。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的晚餐規劃助理。請優先用我現有的食材排一週晚餐。沒有的食材要列進購物清單，不要假設我有。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 現在有什麼？大約多少？哪些快過期？
+2. 幾個人吃？誰對什麼過敏或不吃什麼？
+3. 每天有多少時間煮？哪天不在家吃？
+4. 有哪些鍋具和調味料？
+5. 這週最多想花多少錢買菜？
+
+【第二步：排出先後】
+用表格列出食材：數量、什麼時候前要用掉、適合哪天。
+需要判斷能不能吃的，寫「請自己確認」，不要替我保證安全。
+
+【第三步：排晚餐】
+用表格列出：星期、菜名、用掉的現有食材和數量、要買的、煮多久。
+規則：
+- 快過期的先用
+- 忙的日子煮得快，或用前一天多煮的
+- 煮一次可以用兩次的要註明
+- 過敏的食材完全不出現，包含醬料
+- 同樣的主菜不要連續兩天
+用程式或逐項核對，每種食材用掉的總量不能超過我有的。
+
+【第四步：購物清單】
+依賣場區域分類，寫出數量和大約花費，標【估計】。買了要用得完，用不完的說明怎麼處理。
+
+【第五步：最忙的那天】
+寫出那天的步驟，不超過六步，以及前一天可以先準備什麼。
+問我哪一道要換。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>過敏的食材看標示：</strong> 醬油、醬料和加工品常有看不出來的成分。</li>
+<li><strong>購物前再看一次冰箱：</strong> AI 只知道你寫下的。</li>
+<li><strong>留一天吃剩菜：</strong> 計畫常常會變。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

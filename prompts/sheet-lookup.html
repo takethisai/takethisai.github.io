@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把試算表變成查詢頁面｜AI 拿去用</title>
+<meta name="description" content="同事不用再翻整張表。輸入關鍵字就看到答案，也會知道資料是哪一天的。">
+<meta property="og:title" content="把試算表變成查詢頁面｜AI 拿去用">
+<meta property="og:description" content="同事不用再翻整張表。輸入關鍵字就看到答案，也會知道資料是哪一天的。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/sheet-lookup">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/sheet-lookup">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/sheet-lookup">
+<meta property="og:url" content="https://takethisai.github.io/prompts/sheet-lookup">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/sheet-lookup.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">把試算表變成查詢頁面</span></h1>
+<p class="lede">同事不用再翻整張表。輸入關鍵字就看到答案，也會知道資料是哪一天的。</p>
+<div class="grab slip blue"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip blue"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 做出一個查詢網頁，打「藍筆」「釘書針」都找得到。供應商電話<strong>整欄從檔案裡拿掉</strong>，不只是藏起來。</p>
+<p>AI 用 Node 執行檔案裡的程式，測了 8 種輸入。這裡列出 6 種：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th>打什麼</th>
+<th>應該看到</th>
+<th class="short">實際結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「  藍筆 」（前後有空格）</td>
+<td>藍色原子筆，前櫃 A1，45 支</td>
+<td class="short">一樣，1 筆</td>
+</tr>
+<tr>
+<td>釘書針</td>
+<td>訂書針，前櫃 A4，庫存「沒有資料」</td>
+<td class="short">一樣，1 筆</td>
+</tr>
+<tr>
+<td>a4（小寫）</td>
+<td>兩筆 A4 影印紙，沒有訂書針</td>
+<td class="short">一樣，2 筆</td>
+</tr>
+<tr>
+<td>公文（部分的字）</td>
+<td>信封（大），後倉 C1，60 個</td>
+<td class="short">一樣，1 筆</td>
+</tr>
+<tr>
+<td>剪刀</td>
+<td>說找不到，並建議換叫法</td>
+<td class="short">一樣，0 筆</td>
+</tr>
+<tr>
+<td>空白</td>
+<td>全部 6 筆</td>
+<td class="short">一樣，6 筆</td>
+</tr>
+</tbody>
+</table></div><p>訂書針的庫存本來是空白。AI 沒有寫成 0，因為不知道是沒有貨還是沒有數。搜尋只找品名和別名，打位置「B2」會找不到。</p>
+<p>測試用的是模擬的搜尋框，<strong>沒有在真的手機或瀏覽器上打開</strong>，所以字的大小和注音輸入還要自己試。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 資料（2026 年 10 月 1 日，文具店的備品）：
+品名,別名,位置,庫存,單位,供應商電話
+A4 影印紙,白紙,後倉 B2,12,包,02-0000-1111
+A4 影印紙,彩色紙,後倉 B3,3,包,02-0000-1111
+藍色原子筆,藍筆,前櫃 A1,45,支,02-0000-2222
+訂書針,釘書針,前櫃 A4,,盒,02-0000-2222
+透明膠帶,膠帶,前櫃 A3,18,捲,02-0000-3333
+信封（大）,公文封,後倉 C1,60,個,02-0000-1111
+2. 查東西放在哪裡、還有幾個。大家會打「藍筆」「釘書針」這類說法。
+3. 位置和庫存。
+4. 五位店員，用手機。一週更新一次。
+5. 供應商電話不要給店員看。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip blue"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>試算表的欄位和幾列資料</li>
+<li>大家最常查什麼</li>
+</ul>
+<p>資料會直接寫在網頁檔案裡，拿到檔案的人都看得到全部。不要放個人資料或機密。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是替不會寫程式的人做工具的工程師。請把一張試算表做成單一檔案的查詢網頁，打開就能用，不連到其他網站。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 試算表有哪些欄位？請給我資料（貼上，欄位用逗號或定位字元分開）
+2. 大家最常查什麼？會用哪些字來找？
+3. 查到之後，最想先看到哪些欄位？
+4. 誰會用？資料多久更新一次？
+5. 有沒有不能給別人看的欄位？
+
+【第二步：檢查資料】
+列出：幾列、空白、重複、寫法不一樣的地方。問我怎麼處理，等我回答。
+不能公開的欄位先拿掉，並提醒我：藏起來不算拿掉。
+
+【第三步：做查詢頁】
+給我一個完整的 HTML 檔案：
+- 上面一個大的搜尋框，邊打邊找
+- 不分大小寫，前後多餘的空格不影響
+- 找不到時，說找不到，並建議可以怎麼找
+- 沒有資料的欄位顯示「沒有資料」，不要留空白
+- 寫出資料日期和共有幾筆
+- 手機上也看得清楚
+資料集中放在檔案的一個地方，用註解標出來。
+
+【第四步：測試】
+列出至少六個測試：打什麼、應該看到哪幾筆。包含部分的字、找不到的字、重複的名稱、空白。
+能執行就先自己測，說明沒有測到什麼。
+
+【第五步：以後怎麼更新】
+用三到五個步驟教我怎麼換成新的資料。
+說明資料到多少列或多常更新時，就該換別的做法。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>抽三筆對照試算表：</strong> 數字和單位都要一樣。</li>
+<li><strong>檔案要傳給誰：</strong> 拿到的人看得到全部資料。</li>
+<li><strong>資料日期有沒有更新：</strong> 舊資料比沒有資料更容易誤導人。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

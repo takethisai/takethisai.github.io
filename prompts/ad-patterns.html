@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>整理廣告素材的共同點和差異｜AI 拿去用</title>
+<meta name="description" content="把廣告素材拆成看得見的特徵，和成效放在一起看，找出值得測試的假設。">
+<meta property="og:title" content="整理廣告素材的共同點和差異｜AI 拿去用">
+<meta property="og:description" content="把廣告素材拆成看得見的特徵，和成效放在一起看，找出值得測試的假設。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/ad-patterns">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/ad-patterns">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/ad-patterns">
+<meta property="og:url" content="https://takethisai.github.io/prompts/ad-patterns">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/ad-patterns.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">整理廣告素材的共同點和差異</span></h1>
+<p class="lede">把廣告素材拆成看得見的特徵，和成效放在一起看，找出值得測試的假設。</p>
+<div class="grab slip yellow"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip yellow"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 算出每支素材的成效。A 每次購買的花費最低，是 200 元。D 的點擊率最高，但 <strong>不能直接跟其他四支比</strong>：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="short">素材</th>
+<th>點擊率</th>
+<th>每次購買的花費</th>
+<th>備註</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="short">A</td>
+<td>900 ÷ 50,000 = 1.80%</td>
+<td>6,000 ÷ 30 = 200 元</td>
+<td></td>
+</tr>
+<tr>
+<td class="short">B</td>
+<td>430 ÷ 48,000 = 0.90%</td>
+<td>6,000 ÷ 12 = 500 元</td>
+<td></td>
+</tr>
+<tr>
+<td class="short">C</td>
+<td>620 ÷ 52,000 = 1.19%</td>
+<td>6,000 ÷ 15 = 400 元</td>
+<td></td>
+</tr>
+<tr>
+<td class="short">D</td>
+<td>210 ÷ 11,000 = 1.91%</td>
+<td>1,500 ÷ 6 = 250 元</td>
+<td>不能直接比，資料太少</td>
+</tr>
+<tr>
+<td class="short">E</td>
+<td>820 ÷ 51,000 = 1.61%</td>
+<td>6,000 ÷ 20 = 300 元</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>D 投給看過商品的人，時間不同，也只有 6 次購買。</p>
+<p>AI 提出三個假設，第一個是「影片開頭先出現冰塊，可能比先出現人好」。反例也有寫：E 沒有冰塊，成效還是比 C 好。測試方法是用 A 當底，只換開頭。</p>
+<p>AI 也說，每支素材有好幾個地方不同，這份資料看不出是哪一個地方有影響。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 素材（都是賣保溫杯）：
+A. 影片 15 秒。開頭是手把冰塊倒進杯子，沒有人臉。文字「早上的冰，下班還在」。按鈕「看顏色」。
+B. 圖片。杯子放在白色背景。文字「304 不鏽鋼保溫杯」。按鈕「立即購買」。
+C. 影片 30 秒。開頭是上班族走進辦公室。文字「你的第一杯水，幾點喝？」按鈕「看顏色」。
+D. 影片 15 秒。開頭是冰塊掉進杯子的特寫。文字「六小時後打開看看」。按鈕「立即購買」。
+E. 圖片。五個顏色排成一排。文字「今天想帶哪一個？」按鈕「看顏色」。
+2. 成效（花費／曝光／點擊／購買）：
+A：6,000 元／50,000／900／30
+B：6,000 元／48,000／430／12
+C：6,000 元／52,000／620／15
+D：1,500 元／11,000／210／6
+E：6,000 元／51,000／820／20
+3. A、B、C、E 都是 9 月 1 到 14 日，同一群人。D 是 9 月 20 到 23 日，投給看過商品的人。
+4. 決定下一批素材要拍什麼。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip yellow"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>每支廣告的文字說明和成效</li>
+<li>各廣告花了多少錢、跑了多久</li>
+</ul>
+<p>成效可能是公司機密，先確認可以上傳。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的廣告素材整理助理。請找出素材的共同點和差異。你只能提出值得測試的假設，不可以說某個特徵「造成」成效好。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 有哪些素材？（請我描述畫面、開頭、文案和行動呼籲）
+2. 每支的花費、曝光、點擊和購買？
+3. 投放的對象和時間一樣嗎？
+4. 我接下來要決定什麼？
+
+【第二步：檢查能不能比】
+指出哪些素材因為時間、對象或花費不同，不能直接比。購買少於 10 次的，標「資料太少」。
+
+【第三步：算成效】
+用程式算出每支的點擊率和每次購買的花費，並寫出算式。除以零的寫「無法計算」。
+
+【第四步：拆特徵】
+用表格列出每支素材：開頭方式、畫面主體、說的重點、有沒有人、長度、行動呼籲。只寫看得到的，不寫「有質感」這類評價。
+
+【第五步：找線索】
+列出成效較好和較差的素材，各有哪些共同點。同時列出反例。
+把線索寫成最多三個假設，每個附上：支持的素材、反例、怎麼測。一次測試只改一個特徵。
+最後說明這份資料不能證明什麼，問我想先測哪個。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>算式抽查一支：</strong> 自己算一次每次購買花多少錢。</li>
+<li><strong>反例最值得看：</strong> 有反例的假設，先不要當成規則。</li>
+<li><strong>測試時只改一個地方：</strong> 一次改三個，就不知道是哪個有用。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

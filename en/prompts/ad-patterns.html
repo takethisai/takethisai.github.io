@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find what your ads have in common | Take This AI</title>
+<meta name="description" content="Break ads down into features you can see, put them next to the results, and come away with ideas worth testing.">
+<meta property="og:title" content="Find what your ads have in common | Take This AI">
+<meta property="og:description" content="Break ads down into features you can see, put them next to the results, and come away with ideas worth testing.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/ad-patterns">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/ad-patterns">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/ad-patterns">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/ad-patterns">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/ad-patterns.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Find what your ads have in common</h1>
+<p class="lede">Break ads down into features you can see, put them next to the results, and come away with ideas worth testing.</p>
+<div class="grab slip yellow"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip yellow"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>Ad A had the lowest cost per purchase, at $6.67. Ad D had the highest click rate, but <strong>D can’t be compared with the others</strong>:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th>Ad</th>
+<th>Click rate</th>
+<th>Cost per purchase</th>
+<th>Purchases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>900 ÷ 50,000 = 1.80%</td>
+<td>$200 ÷ 30 = $6.67</td>
+<td>30</td>
+</tr>
+<tr>
+<td>E</td>
+<td>820 ÷ 51,000 = 1.61%</td>
+<td>$200 ÷ 20 = $10.00</td>
+<td>20</td>
+</tr>
+<tr>
+<td>C</td>
+<td>620 ÷ 52,000 = 1.19%</td>
+<td>$200 ÷ 15 = $13.33</td>
+<td>15</td>
+</tr>
+<tr>
+<td>B</td>
+<td>430 ÷ 48,000 = 0.90%</td>
+<td>$200 ÷ 12 = $16.67</td>
+<td>12</td>
+</tr>
+<tr>
+<td>D (not comparable)</td>
+<td>210 ÷ 11,000 = 1.91%</td>
+<td>$50 ÷ 6 = $8.33</td>
+<td>6, not enough data</td>
+</tr>
+</tbody>
+</table></div><p>D ran on different dates, with a smaller budget, to people who had already viewed the product.</p>
+<p>The two stronger ads, A and E, both show the product from the start and use a “See colors” button. The AI also listed the counterexamples: B shows the product from the start too, and it did worst. So its first idea is a test: take C and change only the opening shot, from the person to the tumbler.</p>
+<p>It said this data can’t prove that any one feature caused the results.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. The ads (all for an insulated tumbler):
+A. 15-second video. Opens with a hand pouring ice into the tumbler, no face. Text: &quot;Ice from this morning. Still there after work.&quot; Button: &quot;See colors.&quot;
+B. Image. Tumbler on a white background. Text: &quot;304 stainless steel tumbler.&quot; Button: &quot;Buy now.&quot;
+C. 30-second video. Opens with someone walking into an office. Text: &quot;What time is your first glass of water?&quot; Button: &quot;See colors.&quot;
+D. 15-second video. Opens with a close-up of ice dropping into the tumbler. Text: &quot;Open it six hours later.&quot; Button: &quot;Buy now.&quot;
+E. Image. Five colors in a row. Text: &quot;Which one's coming with you today?&quot; Button: &quot;See colors.&quot;
+2. Results (spend / impressions / clicks / purchases):
+A: $200 / 50,000 / 900 / 30
+B: $200 / 48,000 / 430 / 12
+C: $200 / 52,000 / 620 / 15
+D: $50 / 11,000 / 210 / 6
+E: $200 / 51,000 / 820 / 20
+3. A, B, C and E all ran September 1 to 14 to the same audience. D ran September 20 to 23 to people who had already viewed the product.
+4. What to shoot for the next batch.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip yellow"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>A description of each ad and its results</li>
+<li>How much was spent on each, and for how long</li>
+</ul>
+<p>Results may be confidential, so check that you’re allowed to upload them.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my ad creative assistant. Find what my ads have in common and how they differ. You can suggest ideas worth testing, but you can't say that a feature &quot;caused&quot; good results.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What are the ads? (Ask me to describe the visuals, opening, text and call to action.)
+2. What were the spend, impressions, clicks and purchases for each?
+3. Did they run to the same audience at the same time?
+4. What do I need to decide next?
+
+[Step 2: Check what can be compared]
+Point out ads that can't be compared directly because the timing, audience or spend was different. Mark anything with fewer than 10 purchases &quot;not enough data.&quot;
+
+[Step 3: Work out the results]
+Use code to work out each ad's click rate and cost per purchase, and show the math. If it means dividing by zero, write &quot;can't calculate.&quot;
+
+[Step 4: Break down the features]
+In a table, list for each ad: how it opens, the main subject, the main message, whether people appear, length and call to action. Write only what can be seen. Skip judgments like &quot;looks premium.&quot;
+
+[Step 5: Look for clues]
+List what the stronger ads share and what the weaker ads share, along with any counterexamples.
+Turn the clues into up to three ideas to test. For each, give the ads that support it, the counterexamples, and how to test it. Change only one feature per test.
+Finally, say what this data can't prove, and ask which one I want to test first.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Check the math for one ad:</strong> Work out its cost per purchase yourself.</li>
+<li><strong>Counterexamples matter most:</strong> Don’t treat an idea as a rule while it has one.</li>
+<li><strong>Change one thing per test:</strong> If you change three, you won’t know which one worked.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

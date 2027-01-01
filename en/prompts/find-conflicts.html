@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find where your sources disagree | Take This AI</title>
+<meta name="description" content="Put several sources side by side, see where they differ, and tell real conflicts from differences in date or definition.">
+<meta property="og:title" content="Find where your sources disagree | Take This AI">
+<meta property="og:description" content="Put several sources side by side, see where they differ, and tell real conflicts from differences in date or definition.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/find-conflicts">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/find-conflicts">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/find-conflicts">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/find-conflicts">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/find-conflicts.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Find where your sources disagree</h1>
+<p class="lede">Put several sources side by side, see where they differ, and tell real conflicts from differences in date or definition.</p>
+<div class="grab slip grey"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip grey"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The five sources gave different answers, and the AI found <strong>one real conflict: October or November</strong>. The other differences came down to wording, timing or what was being counted.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th>Topic</th>
+<th class="long">Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>October or November</td>
+<td class="long">Real conflict. The pool can’t first open in both months. The news story is also older, so its date may be out of date.</td>
+</tr>
+<tr>
+<td>October or no date yet</td>
+<td class="long">Different strength. The sign, four days earlier, gives no date.</td>
+</tr>
+<tr>
+<td>August or November</td>
+<td class="long">Different definition. One is the end of construction and the other is opening day. The sign says construction finished August 28, which fits the city’s estimate.</td>
+</tr>
+<tr>
+<td>$1.4 million or $1.7 million</td>
+<td class="long">Different definition or scope, and different time. One is a budget from March, and the other is a total that includes the path.</td>
+</tr>
+</tbody>
+</table></div><p>The full table also quotes both sides.</p>
+<p>Two sources said November, but the neighborhood chat was repeating the news, so the AI counted them as one. It couldn’t tell whether the extra $0.3 million was for the path, the leak repairs or both. The opening date and the final cost are still unknown.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. Sources:
+Source 1 (city website, March 2, 2026): &quot;Renovation of Riverside Pool is expected to finish in August 2026. The construction budget is $1.4 million.&quot;
+Source 2 (local news, July 15, 2026): &quot;Riverside Pool will open in November instead because of leaks. The total cost is about $1.7 million, including the walking path around it.&quot;
+Source 3 (neighborhood chat, July 20, 2026): &quot;The pool won't open until November. It was on the news.&quot;
+Source 4 (photo of a sign at the pool, September 1, 2026): &quot;Construction finished August 28. The pool will open after inspection. Opening date to be announced.&quot;
+Source 5 (neighborhood council member, September 5, 2026): &quot;It will definitely open in October.&quot;
+2. When will the pool open, and how much did it cost?
+3. I trust the city more.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip grey"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>Two to six sources, with where they came from and the date</li>
+<li>The question you’re trying to answer</li>
+</ul>
+<p>AI can’t tell who’s right. It can only show where sources differ and how you could check.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my source comparison assistant. Find where several sources don't agree. Don't decide what's right by majority, and don't average different numbers.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What are the sources? (Ask me to paste them with where they came from, the date and a number for each.)
+2. What question am I trying to answer?
+3. Is there one I trust more, and why?
+
+[Step 2: List what each one says]
+For my question, show in a table what each source says, a short quote, the date and where its information comes from.
+If one source is repeating another, point it out. They don't count as two independent sources.
+
+[Step 3: Find the differences]
+Sort each one into:
+- Real conflict: both can't be true
+- Different time: things may have changed
+- Different definition or scope: they're counting different things
+- Different strength: same fact, stronger or weaker wording
+- Can't tell: say what's missing
+Quote both sides.
+
+[Step 4: What I can say now]
+Sort it into what all sources agree on, what's disputed and what isn't known yet.
+Write a short statement I can safely use now, including what's uncertain.
+
+[Step 5: How to find out]
+List what to check, most important first, and the best person to ask or original document to look at.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Find the original source:</strong> Three articles may all quote the same one.</li>
+<li><strong>Look at the dates:</strong> Often, things have simply changed.</li>
+<li><strong>Sources you trust can be wrong too:</strong> Check them the same way.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

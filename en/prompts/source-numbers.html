@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trace every number in a report to its source | Take This AI</title>
+<meta name="description" content="Before you hand in a report, check where every number came from and whether it was copied right, and flag any without a source.">
+<meta property="og:title" content="Trace every number in a report to its source | Take This AI">
+<meta property="og:description" content="Before you hand in a report, check where every number came from and whether it was copied right, and flag any without a source.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/source-numbers">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/source-numbers">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/source-numbers">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/source-numbers">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/source-numbers.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Trace every number in a report to its source</h1>
+<p class="lede">Before you hand in a report, check where every number came from and whether it was copied right, and flag any without a source.</p>
+<div class="grab slip red"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip red"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The AI found 9 numbers in the report, including phrases like “more than half.” Seven held up and <strong>two didn’t match the sources</strong>. It suggested changing three sentences:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th class="long">Original</th>
+<th class="long">New version</th>
+<th class="short">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="long">More than half came from out of town.</td>
+<td class="long">Of the 50 students who answered our survey, 23 (46%) came from out of town.</td>
+<td class="short">Source 2</td>
+</tr>
+<tr>
+<td class="long">Student satisfaction reached 92%, which shows that everyone loves the new materials.</td>
+<td class="long">Of the 50 students who answered our survey, 46 (92%) were satisfied or very satisfied.</td>
+<td class="short">Source 2</td>
+</tr>
+<tr>
+<td class="long">Because of the new materials, the drop-out rate fell from 8% to 5%.</td>
+<td class="long">The drop-out rate fell from 8% in 2025 to 5% in 2026. We haven’t confirmed why.</td>
+<td class="short">Source 3</td>
+</tr>
+</tbody>
+</table></div><p>The 92% is correct, but it comes from 50 of the 482 students. The AI told the user to say that to the board.</p>
+<p>It also noticed that no source mentions the new materials. Free class switching started the same year and could have played a part, but the AI said the sources don’t prove that either.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. Report:
+&quot;This year 482 people took our courses, up about 20% from 401 last year. More than half came from out of town. Student satisfaction reached 92%, which shows that everyone loves the new materials. Classes averaged 24 people. Because of the new materials, the drop-out rate fell from 8% to 5%.&quot;
+2. Sources:
+Source 1 (registration records): 482 people in 2026, 401 in 2025. We ran 20 classes in 2026.
+Source 2 (student survey, 2026): 50 people answered, and 46 chose satisfied or very satisfied. Where they live: 27 local, 23 out of town.
+Source 3 (office records): Drop-out rate 8% in 2025, 5% in 2026. Starting in 2026, students can switch classes for free up to three days before the start.
+3. The board. The number of students and satisfaction matter most.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip red"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>The text of the report</li>
+<li>The original data, with a number for each source</li>
+</ul>
+<p>AI can only check against what you paste. It can’t tell whether the original data is right.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my number checker. Find the source of every number in a report. Use only what I give you. If you can't find a source, say so. Don't fill it in with something you know.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What does the report say? (Ask me to paste it.)
+2. What are the sources? (Ask me to paste them, and number each one.)
+3. Who will read the report, and which numbers matter most?
+
+[Step 2: List every number]
+Go sentence by sentence and find every number, including phrases like &quot;half,&quot; &quot;twice&quot; and &quot;the most.&quot; Tell me how many there are.
+
+[Step 3: Check each one]
+In a table, list: sentence, number, source and its exact words, and result.
+The result can only be:
+- Matches
+- Can be calculated: show the math and use code
+- Doesn't match: give the right number
+- No source found
+Point out differences in rounding, units or time period too.
+
+[Step 4: Does the wording go further than the number?]
+Find sentences where the number is right but the claim is too strong, such as turning a few people's answers into &quot;everyone,&quot; or saying &quot;caused&quot; when two things only happened together.
+
+[Step 5: Fix]
+List the sentences to change, with the original and the new version side by side and a source number for each new one.
+If there's no source, suggest deleting it or saying it hasn't been confirmed.
+Check the count: the table in Step 3 must have as many rows as the numbers found in Step 2.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Deal with “no source found” first:</strong> Find one or take the number out.</li>
+<li><strong>The date of the source:</strong> A number can match and still be out of date.</li>
+<li><strong>Numbers in charts:</strong> Anything you didn’t paste as text wasn’t checked.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

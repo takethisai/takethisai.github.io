@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keep only the news that matters to you | Take This AI</title>
+<meta name="description" content="Tell AI what you care about first, then let it pick out the news that affects you and say why it skipped the rest.">
+<meta property="og:title" content="Keep only the news that matters to you | Take This AI">
+<meta property="og:description" content="Tell AI what you care about first, then let it pick out the news that affects you and say why it skipped the rest.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/news-for-me">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/news-for-me">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/news-for-me">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/news-for-me">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/news-for-me.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Keep only the news that matters to you</h1>
+<p class="lede">Tell AI what you care about first, then let it pick out the news that affects you and say why it skipped the rest.</p>
+<div class="grab slip grey"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip grey"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The AI cut eight news items down to five, and only one needs attention today: <strong>the city’s notice about plastic cups</strong>.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th class="long">What happened</th>
+<th class="long">Date and source</th>
+<th>Status</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="long">Restaurants may not serve dine-in drinks in single-use plastic cups starting January 1</td>
+<td class="long">10/3, city website</td>
+<td>Has been announced</td>
+<td>Deal with it today</td>
+</tr>
+<tr>
+<td class="long">Some espresso machines made in 2024 were recalled</td>
+<td class="long">10/5, consumer news</td>
+<td>Has happened</td>
+<td>Keep it in mind</td>
+</tr>
+<tr>
+<td class="long">Wholesale egg prices rose 30 cents a dozen, third week in a row</td>
+<td class="long">10/1, farm news site (also 10/4, local news)</td>
+<td>Has happened</td>
+<td>Keep it in mind</td>
+</tr>
+<tr>
+<td class="long">Electricity rates may change next year</td>
+<td class="long">10/2, finance column</td>
+<td>Someone predicts</td>
+<td>Just good to know</td>
+</tr>
+<tr>
+<td class="long">The minimum wage may go up next year</td>
+<td class="long">No date, forwarded in a group chat</td>
+<td>Not confirmed</td>
+<td>Just good to know until you check it</td>
+</tr>
+</tbody>
+</table></div><p>The full table also says how each item affects the shop.</p>
+<p>The two egg stories were counted as one. The actor’s brunch spot and the stock story were skipped, each with a reason. The AI said not to set prices based on the minimum wage message, because it has no date and no clear source.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. I run a small breakfast place in Denver. I'm thinking about raising prices next year and buying a new espresso machine.
+2. Want: ingredient prices, electricity costs, rules for restaurants. Don't want: celebrity restaurants, stocks.
+3. News (first week of October 2026, made up for this example):
+a. 10/1 &quot;Wholesale egg prices up 30 cents a dozen, third week in a row&quot; (farm news site)
+b. 10/2 &quot;Analyst predicts electricity rates may change next year&quot; (finance column)
+c. 10/2 &quot;Actor opens brunch spot, three-hour line&quot; (entertainment news)
+d. 10/3 &quot;City notice: Starting January 1, restaurants may not serve dine-in drinks in single-use plastic cups&quot; (city website)
+e. 10/4 &quot;Breakfast spots feel the pain of egg prices&quot; (local news)
+f. 10/5 &quot;Espresso machine brand recalls some models made in 2024&quot; (consumer news)
+g. 10/6 &quot;Restaurant group's stock hits record high&quot; (finance news)
+h. No date, &quot;I heard the minimum wage is going way up next year&quot; (forwarded in a group chat)
+4. Once a week, ten minutes.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip grey"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>Headlines, articles or links</li>
+<li>Your situation and the decisions you’re facing</li>
+</ul>
+<p>AI can get dates wrong or make up sources. Open the original for anything important.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my news assistant. Keep only what matters to me. Use only what I paste, or news you've really opened and can link to. Don't add news from memory.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. Who am I, and what decisions do I have coming up?
+2. What do I want to follow, and what don't I want to see?
+3. What is the news this time? (Ask me to paste it, or tell you which sites to look at.)
+4. How often do I read this, and how much time do I have?
+
+[Step 2: Set the rules]
+Based on my situation, write three rules for what to keep and three for what to skip.
+If you aren't sure, ask me. If it's clear, carry on.
+
+[Step 3: Filter]
+Keep five at most. In a table, list: what happened, date, source, how it affects me and how urgent it is.
+Rules:
+- Count the same event once
+- Keep &quot;has happened,&quot; &quot;has been announced&quot; and &quot;someone predicts&quot; apart
+- Say so if the date or source isn't clear
+If nothing is worth keeping, say there's nothing this time. Don't pad the list.
+
+[Step 4: What to do]
+Mark each one: deal with it today, keep it in mind, or just good to know.
+If there's something to do, give the first step and where to verify it.
+
+[Step 5: What you skipped]
+Give a one-line reason for each skipped item so I can check that nothing was missed.
+Finally, write up &quot;my news rules&quot; so I can paste them in next time.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Glance at the skipped list:</strong> Make sure nothing important is there.</li>
+<li><strong>Read the original before you act:</strong> A headline often says something different from the article.</li>
+<li><strong>You can change the rules:</strong> In two weeks, see what wasn’t useful.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

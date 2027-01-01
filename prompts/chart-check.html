@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>檢查圖表會不會誤導人｜AI 拿去用</title>
+<meta name="description" content="交出圖表前，檢查刻度、比較方式和標題會不會讓人看錯，再建議怎麼改。">
+<meta property="og:title" content="檢查圖表會不會誤導人｜AI 拿去用">
+<meta property="og:description" content="交出圖表前，檢查刻度、比較方式和標題會不會讓人看錯，再建議怎麼改。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/chart-check">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/chart-check">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/chart-check">
+<meta property="og:url" content="https://takethisai.github.io/prompts/chart-check">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/chart-check.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">檢查圖表會不會誤導人</span></h1>
+<p class="lede">交出圖表前，檢查刻度、比較方式和標題會不會讓人看錯，再建議怎麼改。</p>
+<div class="grab slip red"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip red"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>圖上看起來客訴少了 73%，實際件數只少 7.9%。照訂單比例算，<strong>9 月的客訴比 4 月還多</strong>：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="short">月份</th>
+<th class="short">客訴</th>
+<th class="short">訂單</th>
+<th>每 100 筆訂單的客訴</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="short">4 月</td>
+<td class="short">101</td>
+<td class="short">2,000</td>
+<td>5.05</td>
+</tr>
+<tr>
+<td class="short">5 月</td>
+<td class="short">99</td>
+<td class="short">2,050</td>
+<td>4.83</td>
+</tr>
+<tr>
+<td class="short">6 月</td>
+<td class="short">97</td>
+<td class="short">1,980</td>
+<td>4.90</td>
+</tr>
+<tr>
+<td class="short">9 月</td>
+<td class="short">93</td>
+<td class="short">1,500</td>
+<td>6.20</td>
+</tr>
+</tbody>
+</table></div><p>直軸從 90 開始，所以差異被放大。圖上還少了 7 月和 8 月，這兩個月的客訴是九個月裡最高的。</p>
+<p>AI 建議補上全部月份，直軸從 0 開始，標題改成「新流程上線後，客訴還沒有明顯下降」。</p>
+<p>這些數字不能說明新流程有用，也不能證明它沒用。AI 請使用者先補上 7 月和 8 月的訂單數，再給主管看。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 長條圖。標題「新流程讓客訴大幅下降！」直軸從 90 到 102，橫軸是 4 月、5 月、6 月、9 月。沒有標出數值。
+2. 每月客訴：1 月 88 件、2 月 91、3 月 95、4 月 101、5 月 99、6 月 97、7 月 103、8 月 104、9 月 93。同時期訂單：4 月 2,000 筆、5 月 2,050、6 月 1,980、9 月 1,500。新流程 6 月 15 日開始。
+3. 想說明新流程有用，給主管看。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip red"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>圖表圖片，或寫出圖表類型、刻度和標題</li>
+<li>圖表背後的數字</li>
+</ul>
+<p>AI 看圖有時會讀錯數值，請一起附上原始數字。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的圖表檢查助理。請找出圖表可能讓人誤會的地方。先看圖表給人的印象，再和實際數字比對。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 圖表長什麼樣？（請我上傳圖片，或寫出類型、軸的起點和終點、標題、標籤）
+2. 背後的數字是什麼？
+3. 我想用這張圖說明什麼？給誰看？
+
+【第二步：第一眼的印象】
+只看圖表，用一句話說出一般人會得到什麼結論。
+
+【第三步：和數字比】
+用程式算出實際差異。說明第一眼的印象有沒有比實際大或小。
+
+【第四步：逐項檢查】
+用表格列出：項目、現況、會不會誤導、怎麼改。檢查：
+- 長條圖的軸有沒有從 0 開始
+- 每一格的時間或間距一樣嗎
+- 有沒有只選有利的時間
+- 比較的對象和單位一樣嗎
+- 有沒有寫出人數或樣本數
+- 標題說的，圖能不能支持
+- 顏色、立體效果或面積有沒有放大差異
+沒有資料可以判斷的，寫「看不出來」。
+
+【第五步：修改建議】
+最多三個，先改最會誤導的。給我新標題、軸的範圍和要加的註解。
+如果這些數字用一句話或小表格說更清楚，直接告訴我。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>給沒看過的人看五秒：</strong> 問對方看到什麼。</li>
+<li><strong>折線圖不一定要從 0 開始：</strong> 但要讓人看得出範圍。</li>
+<li><strong>少掉的資料：</strong> 為什麼從那一年開始？要說得出理由。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

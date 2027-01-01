@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>替簡報找出聽眾會問的難題｜AI 拿去用</title>
+<meta name="description" content="上台前先看一遍可能被問倒的地方，知道哪些答得出來、哪些要先補資料。">
+<meta property="og:title" content="替簡報找出聽眾會問的難題｜AI 拿去用">
+<meta property="og:description" content="上台前先看一遍可能被問倒的地方，知道哪些答得出來、哪些要先補資料。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/tough-questions">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/tough-questions">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/tough-questions">
+<meta property="og:url" content="https://takethisai.github.io/prompts/tough-questions">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/tough-questions.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">替簡報找出聽眾會問的難題</span></h1>
+<p class="lede">上台前先看一遍可能被問倒的地方，知道哪些答得出來、哪些要先補資料。</p>
+<div class="grab slip violet"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip violet"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 找到簡報最大的弱點：「超過八成員工支持」其實是 12 人裡的 10 人，<strong>只占全公司 90 人的約 11%</strong>。它列出八個難題，這是最嚴重的四個：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="short">順序</th>
+<th class="long">問題</th>
+<th class="short">誰會問</th>
+<th>對方真正擔心的事</th>
+<th class="short">簡報能回答嗎</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="short">1</td>
+<td class="long">只有 12 人回答，怎麼能說超過八成員工支持？</td>
+<td class="short">財務、部門主管</td>
+<td>買了沒人用，其他數字也不能信</td>
+<td class="short">不行</td>
+</tr>
+<tr>
+<td class="short">2</td>
+<td class="long">之後真的不用再花錢嗎？電費和維修誰付？</td>
+<td class="short">財務</td>
+<td>核准後又要追加</td>
+<td class="short">不行</td>
+</tr>
+<tr>
+<td class="short">3</td>
+<td class="long">輪到的人沒有清潔，誰負責？</td>
+<td class="short">總務主管</td>
+<td>最後變成總務的工作</td>
+<td class="short">部分</td>
+</tr>
+<tr>
+<td class="short">4</td>
+<td class="long">幾台微波爐同時用，用電安全嗎？</td>
+<td class="short">總務主管</td>
+<td>跳電或發生危險</td>
+<td class="short">不行</td>
+</tr>
+</tbody>
+</table></div><p>（另外四題沒有放在這裡。）</p>
+<p>簡報沒有答案的，AI 沒有編，改寫成可以當場說的話。例如問到之後的花費：</p>
+<blockquote>
+<p>「我還沒有算電費和維修費，『不用再花錢』這句不準確。我查完後再給您數字。」</p>
+</blockquote>
+<p>AI 建議改三頁，這次只改了第 2 頁。「之後不用再花錢」還留在簡報裡，AI 也提醒報告前要處理。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 簡報大綱：
+第 1 頁：建議在辦公室設共用午餐冰箱和微波爐區。
+第 2 頁：問卷有 12 人回答，10 人說會用。代表超過八成員工支持。（公司共 90 人）
+第 3 頁：設備 28,000 元，一次付清，之後不用再花錢。
+第 4 頁：每人每天省 80 元午餐錢。
+第 5 頁：下個月就能開始。清潔由大家輪流。
+2. 總務主管在意清潔和安全，財務在意花費，還有兩位部門主管。
+3. 希望同意買設備。
+4. 簡報 10 分鐘，問答 10 分鐘。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip violet"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>簡報的文字或大綱</li>
+<li>聽眾是誰，要他們決定什麼</li>
+</ul>
+<p>還沒公開的數字，先確認可以上傳。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的簡報練習對手。請站在聽眾的立場，找出會問倒我的問題。只根據簡報內容，不要替我編答案。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 簡報內容是什麼？（請我貼上）
+2. 聽眾有誰？各自在意什麼？
+3. 我希望他們聽完做什麼決定？
+4. 簡報和問答各有多久？
+
+【第二步：檢查簡報】
+用表格列出每個主要說法：內容、有什麼依據、哪裡可能被質疑。
+特別找出：沒有來源的數字、前後不一致、只講好處沒講風險、從少數例子推論全部。
+
+【第三步：難題】
+列出八個最可能被問的問題，依「答不好會有多嚴重」排列。每題寫出：
+- 哪一種聽眾會問
+- 對方真正擔心的是什麼
+- 我的簡報能不能回答：可以、部分、不行
+
+【第四步：準備回答】
+簡報裡有答案的，寫成三句以內的回答。
+沒有答案的，不要編。寫出要去查什麼，以及當場可以怎麼誠實地說還不知道。
+
+【第五步：改簡報】
+建議最多三個修改，讓最嚴重的問題在簡報裡就先回答。問我要不要改寫那幾頁。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>計算：</strong> AI 指出的數字問題，自己再算一次。</li>
+<li><strong>聽眾的想法是推測：</strong> 如果能先問一位聽眾，會比猜更準。</li>
+<li><strong>「還不知道」也是答案：</strong> 補上什麼時候可以回覆。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

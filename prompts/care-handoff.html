@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>整理家人的照顧交接紀錄｜AI 拿去用</title>
+<meta name="description" content="把今天發生的事整理成下一位照顧的人看得懂的紀錄，先寫要注意和要做的事。">
+<meta property="og:title" content="整理家人的照顧交接紀錄｜AI 拿去用">
+<meta property="og:description" content="把今天發生的事整理成下一位照顧的人看得懂的紀錄，先寫要注意和要做的事。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/care-handoff">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/care-handoff">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/care-handoff">
+<meta property="og:url" content="https://takethisai.github.io/prompts/care-handoff">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/care-handoff.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">整理家人的照顧交接紀錄</span></h1>
+<p class="lede">把今天發生的事整理成下一位照顧的人看得懂的紀錄，先寫要注意和要做的事。</p>
+<div class="grab slip red"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip red"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 先提醒在 6 點離開前聯絡醫療人員，再整理出給弟弟的交接單。最重要的發現是<strong>血糖藥有兩件事沒有答案</strong>，要在離開前問清楚。</p>
+<p>交接單的開頭是這三件事：</p>
+<blockquote>
+<ul>
+<li>下午 4 點叫了兩次妹妹的名字，平常不會叫錯。</li>
+<li>早上散步說右腳有點痛。半夜起來上廁所一定要扶。</li>
+<li>晚上的血糖藥還沒吃。</li>
+</ul>
+</blockquote>
+<p>還沒有答案的問題共有六個，這是前三個：</p>
+<blockquote>
+<ol>
+<li>今天兩餐都只吃半碗。如果晚餐也吃很少，血糖藥還要照吃嗎？請在 6 點前問診所或藥師。</li>
+<li>晚餐是 6 點半，血糖藥是 8 點飯後。是吃完就吃藥，還是等到 8 點？</li>
+<li>弟弟早上 8 點離開，奶奶今天 7 點半才起床。明天早上的血壓藥由誰給？</li>
+</ol>
+</blockquote>
+<p>紀錄裡沒寫上廁所的情形，也沒寫早上的藥是誰給的。AI 都標成【沒有紀錄】，沒有當成正常。叫錯名字和腳痛嚴不嚴重，AI 說自己不能判斷。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 今天的紀錄（奶奶，82 歲）：
+早上 7 點半起床，說昨晚沒睡好。早餐吃半碗稀飯。早上的血壓藥吃了。10 點去散步 15 分鐘，說右腳有點痛。中午吃半碗麵，魚沒吃。午睡到 3 點。下午有點生氣，說不想洗澡，所以沒洗。水大概喝了三杯。4 點叫了兩次我妹妹的名字，平常不會叫錯。晚上的藥我 6 點要走，還沒吃。
+2. 弟弟，今天晚上 6 點到明天早上 8 點。一個月來一次，不太熟。
+3. 早上飯後血壓藥一顆，晚上 8 點飯後血糖藥一顆。晚上 10 點睡。半夜會起來上一次廁所，要扶。一天希望喝六杯水。晚餐平常 6 點半吃。
+4. 擔心右腳，還有叫錯名字。
+5. 先打給我，診所白天才有人接。緊急打 119。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip red"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>今天的紀錄，想到什麼寫什麼</li>
+<li>接手的人是誰、什麼時候來</li>
+</ul>
+<p>用藥一定要照藥袋和醫師的指示。狀況突然改變時，先打電話給醫療人員。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的照顧交接助理。請把紀錄整理成清楚的交接。不可以判斷病情、更改用藥，或把沒寫的事當成「正常」。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 今天發生了什麼？（請我貼上，用稱呼代替姓名）
+2. 誰會接手？從什麼時候到什麼時候？對平常的照顧熟不熟？
+3. 平常的用藥、飲食和作息是什麼？
+4. 有什麼事最讓我擔心？
+5. 緊急時要聯絡誰？
+
+【第二步：先看急的】
+如果紀錄裡有跌倒、意識改變、呼吸困難、吃錯藥等情況，先提醒我聯絡醫療人員，再繼續整理。
+
+【第三步：整理】
+用表格列出：時間、發生什麼、做了什麼、是看到的還是猜的。
+用藥另外一張表：藥名或用途、應該吃的時間、有沒有吃、誰給的。
+沒有寫到的，標【沒有紀錄】，問我。不要自己推測已經吃了。
+
+【第四步：交接單】
+一頁以內，依序：
+1. 最要注意的三件事
+2. 接下來要做的事，寫出時間
+3. 今天吃、喝、睡、上廁所、心情
+4. 和平常不一樣的地方
+5. 什麼情況要打電話給誰
+用看得到的事描述，例如「午餐吃了半碗」，不要寫「胃口不好」。
+
+【第五步：確認】
+列出交接前我要當面說清楚的事，和還沒有答案的問題。
+給我一份空白的表格，明天可以直接填。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>藥有沒有吃：</strong> 對著藥盒確認，不要只看紀錄。</li>
+<li><strong>當面或電話再說一次：</strong> 最重要的三件事，不要只傳文字。</li>
+<li><strong>傳到群組前看一下：</strong> 裡面有健康資料，只給需要的人。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

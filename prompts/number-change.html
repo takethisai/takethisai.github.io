@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>找出數字突然變動的可能原因｜AI 拿去用</title>
+<meta name="description" content="先確認數字真的變了，再拆開看是哪個部分，列出可能原因和怎麼一個個排除。">
+<meta property="og:title" content="找出數字突然變動的可能原因｜AI 拿去用">
+<meta property="og:description" content="先確認數字真的變了，再拆開看是哪個部分，列出可能原因和怎麼一個個排除。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/number-change">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/number-change">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/number-change">
+<meta property="og:url" content="https://takethisai.github.io/prompts/number-change">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/number-change.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">找出數字突然變動的可能原因</span></h1>
+<p class="lede">先確認數字真的變了，再拆開看是哪個部分，列出可能原因和怎麼一個個排除。</p>
+<div class="grab slip red"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip red"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>每日訂單從平均 100 筆掉到 71 筆，AI 拆開後發現<strong>下降集中在手機網頁</strong>：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="short">來源</th>
+<th class="short">9/1-9/7</th>
+<th class="short">9/8-9/14</th>
+<th>變動</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="short">手機網頁</td>
+<td class="short">60</td>
+<td class="short">31</td>
+<td>31 - 60 = -29</td>
+</tr>
+<tr>
+<td class="short">電腦</td>
+<td class="short">25</td>
+<td class="short">26</td>
+<td>26 - 25 = +1</td>
+</tr>
+<tr>
+<td class="short">App</td>
+<td class="short">15</td>
+<td class="short">14</td>
+<td>14 - 15 = -1</td>
+</tr>
+<tr>
+<td class="short">合計</td>
+<td class="short">100</td>
+<td class="short">71</td>
+<td>-29 + 1 - 1 = -29</td>
+</tr>
+</tbody>
+</table></div><p>這裡省略了「占總變動」一欄。</p>
+<p>9/14 的資料只到下午三點。AI 拿掉這天重算，平均是 74.5 筆，還是明顯下降。</p>
+<p>廣告圖片 9/10 才換，但訂單 9/9 就掉了，時間對不上。手機結帳頁在 9/8 晚上更新，時間很接近。AI 仍然寫明還沒有證據說更新就是原因，並建議今天先用手機實際結帳一次。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 網路商店的每日訂單，從平均 100 筆掉到 70 筆左右。
+2. 資料（每日平均訂單）：
+來源,9/1-9/7,9/8-9/14
+手機網頁,60,31
+電腦,25,26
+App,15,14
+合計,100,71
+每日合計 9/1 到 9/14：98,103,101,97,104,96,101,99,74,66,69,71,68,50（9/14 的資料只到下午三點）
+3. 9/8 晚上更新了手機版結帳頁。9/10 廣告換了新圖片。9/12 到 9/13 是週末。
+4. 平常每天上下差 5 筆左右。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip red"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>變動前後的每日或每週數字</li>
+<li>那段時間發生過什麼事</li>
+</ul>
+<p>時間剛好相同，不代表就是原因。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的數據調查助理。請幫我找出數字變動的可能原因。沒有證據前，不可以說某件事就是原因。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 哪個數字變了？從多少變成多少？
+2. 前後的資料是什麼？（請我貼上，最好能分產品、地區或來源）
+3. 那段時間有什麼改變？
+4. 平常的波動大約多少？
+
+【第二步：先確認是不是真的】
+用程式計算變動幅度，和平常的波動比較。
+檢查這些可能：資料不完整、算法改過、重複計算、少了幾天、剛好遇到假日。
+還不能確定時，直接說。
+
+【第三步：拆開來看】
+依我給的分類，算出每個部分各影響總變動多少。列出算式，加起來要等於總變動。
+指出變動集中在哪裡，哪些地方沒有變。
+
+【第四步：可能的原因】
+最多五個，用表格列出：可能原因、支持的線索、不符合的線索、怎麼查、要查多久。
+從最容易確認的開始排。
+
+【第五步：下一步】
+告訴我今天先查哪兩件事，什麼結果代表可以排除。
+再寫一段給主管的說明：已經知道什麼、還不知道什麼、什麼時候會再回報【請補上時間】。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>先懷疑資料：</strong> 很多「突然下降」是資料還沒進來。</li>
+<li><strong>不符合的線索：</strong> 解釋不了這些，就還不是答案。</li>
+<li><strong>找到之後再驗證一次：</strong> 改回來，看看數字有沒有恢復。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

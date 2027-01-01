@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../fonts.css?v=fa211683">
-<link rel="stylesheet" href="../../style.css?v=684653a1">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -29,7 +29,7 @@
 <h1>Turn a meeting transcript into to-dos</h1>
 <p class="lede">Paste a transcript and get who does what by when. Anything that wasn’t made clear is listed separately instead of filled in.</p>
 <div class="grab slip violet"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
-<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why some pages have no case</a></p>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
 </header>
 <div class="wrap read">
 <nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
@@ -37,48 +37,48 @@
 <section id="sample" class="sample slip violet"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The AI found 1 decision and 5 to-dos, and <strong>3 of them still need checking</strong>:</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
 <tr>
-<th>Task</th>
+<th class="long">Task</th>
 <th>Owner</th>
-<th>Due date</th>
-<th>Exact words</th>
-<th>Status</th>
+<th class="long">Due date</th>
+<th class="long">Exact words</th>
+<th class="short">Status</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Make the sign-up form and show it to everyone</td>
+<td class="long">Make the sign-up form and show it to everyone</td>
 <td>Theo</td>
-<td>Friday, September 11, 2026</td>
-<td>“I’ll do it. I’ll show everyone this Friday.”</td>
-<td>Confirmed</td>
+<td class="long">Friday, September 11, 2026</td>
+<td class="long">“I’ll do it. I’ll show everyone this Friday.”</td>
+<td class="short">Confirmed</td>
 </tr>
 <tr>
-<td>Draw the poster</td>
+<td class="long">Draw the poster</td>
 <td>May</td>
-<td>Friday, September 18, 2026 (changed from Wednesday, September 16)</td>
-<td>“Actually, I can’t finish the poster by next Wednesday. Let’s say next Friday.” Ann: “OK, next Friday it is.”</td>
-<td>Confirmed</td>
+<td class="long">Friday, September 18, 2026 (changed from Wednesday, September 16)</td>
+<td class="long">“Actually, I can’t finish the poster by next Wednesday. Let’s say next Friday.” Ann: “OK, next Friday it is.”</td>
+<td class="short">Confirmed</td>
 </tr>
 <tr>
-<td>Pay the venue deposit</td>
+<td class="long">Pay the venue deposit</td>
 <td>Gus was suggested, but he wasn’t there</td>
-<td>Not stated</td>
-<td>“Gus should probably pay that. He handled it last time.”</td>
-<td>To check</td>
+<td class="long">Not stated</td>
+<td class="long">“Gus should probably pay that. He handled it last time.”</td>
+<td class="short">To check</td>
 </tr>
 <tr>
-<td>Ask about insurance</td>
+<td class="long">Ask about insurance</td>
 <td>Not stated</td>
-<td>Not stated</td>
-<td>“Oh, someone needs to ask about insurance.” “Yeah, we should ask.”</td>
-<td>To check</td>
+<td class="long">Not stated</td>
+<td class="long">“Oh, someone needs to ask about insurance.” “Yeah, we should ask.”</td>
+<td class="short">To check</td>
 </tr>
 <tr>
-<td>Borrow a sound system</td>
+<td class="long">Borrow a sound system</td>
 <td>Theo</td>
-<td>Not stated</td>
-<td>“I should be able to borrow a sound system. I’ll see.”</td>
-<td>To check</td>
+<td class="long">Not stated</td>
+<td class="long">“I should be able to borrow a sound system. I’ll see.”</td>
+<td class="short">To check</td>
 </tr>
 </tbody>
 </table></div><p>Each of the three needs checking for a different reason. Gus wasn’t there, nobody took on insurance, and Theo only said “should.” The poster date changed partway through, so the AI used the last one and noted the change.</p>

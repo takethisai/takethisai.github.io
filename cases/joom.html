@@ -17,8 +17,8 @@
 <meta property="og:image" content="https://takethisai.github.io/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../fonts.css?v=fa211683">
-<link rel="stylesheet" href="../style.css?v=684653a1">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
 </head>
 <body>
 <a class="skip" href="#main">跳到內容</a>
@@ -88,33 +88,33 @@
 <section id="sample" class="sample slip red"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>12 筆帳單裡，AI 找出 <strong>2 筆可疑</strong>，可能多收 <strong>200 元</strong>：</p>
 <div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
 <tr>
-<th>第幾行</th>
+<th class="short">第幾行</th>
 <th>單號</th>
-<th>原本的值</th>
-<th>我算出的值</th>
-<th>差額</th>
-<th>依據</th>
-<th>確定程度</th>
+<th class="short">原本的值</th>
+<th class="short">我算出的值</th>
+<th class="short">差額</th>
+<th class="long">依據</th>
+<th class="short">確定程度</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>4</td>
+<td class="short">4</td>
 <td>A003（北區、一般、3 kg）</td>
-<td>140</td>
-<td>90</td>
-<td>+50</td>
-<td>檢查 2：3 × 30 = 90，高於最低 80</td>
-<td>高</td>
+<td class="short">140</td>
+<td class="short">90</td>
+<td class="short">+50</td>
+<td class="long">檢查 2：3 × 30 = 90，高於最低 80</td>
+<td class="short">高</td>
 </tr>
 <tr>
-<td>6</td>
+<td class="short">6</td>
 <td>A002（南區、一般、5 kg）</td>
-<td>150</td>
-<td>0</td>
-<td>+150</td>
-<td>檢查 1：與第 3 行單號、地區、重量、服務、金額相同，只有日期不同</td>
-<td>中到高</td>
+<td class="short">150</td>
+<td class="short">0</td>
+<td class="short">+150</td>
+<td class="long">檢查 1：與第 3 行單號、地區、重量、服務、金額相同，只有日期不同</td>
+<td class="short">中到高</td>
 </tr>
 </tbody>
 </table></div><p>A002 也可能真的寄了兩次，所以 AI 沒有說死，而是建議先向物流商要兩次的簽收紀錄。離島那筆 200 元看起來偏高，但事先說過是正常的，AI 沒有誤報。</p>

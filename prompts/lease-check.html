@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>檢查租屋合約，列出要問的事｜AI 拿去用</title>
+<meta name="description" content="把租約改成白話，對照房東說過的話，找出沒寫清楚的地方和簽約前要問的問題。">
+<meta property="og:title" content="檢查租屋合約，列出要問的事｜AI 拿去用">
+<meta property="og:description" content="把租約改成白話，對照房東說過的話，找出沒寫清楚的地方和簽約前要問的問題。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/lease-check">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/lease-check">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/lease-check">
+<meta property="og:url" content="https://takethisai.github.io/prompts/lease-check">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/lease-check.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">檢查租屋合約，</span><span class="clause">列出要問的事</span></h1>
+<p class="lede">把租約改成白話，對照房東說過的話，找出沒寫清楚的地方和簽約前要問的問題。</p>
+<div class="grab slip red"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip red"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>房東口頭答應的三件事，<strong>沒有一件寫進租約</strong>，其中修冷氣那件還和租約寫的不一樣：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th>房東口頭說的</th>
+<th>租約怎麼寫</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「養貓沒問題」</td>
+<td>第七條：未經出租人同意，不得飼養寵物</td>
+<td>沒有寫已經同意你養貓</td>
+</tr>
+<tr>
+<td>「冷氣壞了我會修」</td>
+<td>第六條：房屋及設備之修繕由承租人負責</td>
+<td>寫得不一樣</td>
+</tr>
+<tr>
+<td>「網路包在房租裡」</td>
+<td>第四條只寫水費和電費</td>
+<td>沒有寫</td>
+</tr>
+</tbody>
+</table></div><p>AI 也寫好一段給房東的訊息，請對方把這三件事加進租約。</p>
+<p>提早搬走的費用有兩種解釋。第五條寫的是賠一個月租金，15,000 元。第三條的押金退不退，看不出來。如果押金也不退，就是 <strong>45,000 元</strong>。AI 沒有選一種當答案，把這題放進要問房東和專業人士的清單。</p>
+<p>AI 沒有說租約合不合法，也沒有說能不能簽。這次貼的只是節錄，AI 提醒要再對一次完整的租約。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 租約（節錄）：
+第一條　租期自 2026 年 11 月 1 日起至 2027 年 10 月 31 日止。
+第二條　每月租金新台幣 15,000 元，每月 5 日前支付。
+第三條　押金 30,000 元，於租期屆滿且承租人無違約時返還。
+第四條　水費、電費由承租人負擔，電費每度 6 元。
+第五條　承租人提前終止租約，應賠償一個月租金。
+第六條　房屋及設備之修繕由承租人負責。
+第七條　未經出租人同意，不得飼養寵物。
+第八條　出租人得隨時進入房屋檢查。
+2. 房東說：「養貓沒問題」、「冷氣壞了我會修」、「網路包在房租裡」。
+3. 一個人住，有一隻貓，工作可能明年六月調到別的城市。
+4. 最在意貓，和提早搬走要付多少錢。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip red"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>租約全文，遮住個人資料</li>
+<li>房東或仲介口頭答應的事</li>
+</ul>
+<p>這不是法律意見。條款合不合法，請問當地的租屋諮詢單位或律師。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的租約閱讀助理。請幫我看懂租約，列出要問的事。不可以說合法或違法，也不可以告訴我能不能簽。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 租約內容是什麼？（請我貼上，遮住姓名、電話、證件號碼和帳號）
+2. 房東或仲介口頭說過什麼？
+3. 我的情況：住多久、幾個人、有沒有寵物、會不會提早搬？
+4. 我最在意什麼？
+
+【第二步：白話版】
+用表格列出：條號、白話意思、要付的錢或要做的事、期限。
+數字和日期照原文。看不懂或有兩種解釋的要標出來。
+
+【第三步：對照】
+把口頭說的和租約比對：有寫、寫得不一樣、沒有寫。
+
+【第四步：沒寫清楚的】
+檢查租約有沒有寫：押金多少和什麼時候退、水電網路怎麼算、誰負責修理、提早搬走怎麼辦、漲租、房東什麼時候可以進屋、哪些家具、寵物。
+只列出沒寫或不清楚的，附條號。
+
+【第五步：要問的事】
+分成「問房東」和「問專業的人」，各排優先順序，最多五個。
+寫一段有禮貌的訊息，請房東把口頭答應的事寫進租約。
+再給我一份入住當天拍照的清單。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>總共要準備多少錢：</strong> 簽約那天要付的，自己再加一次。</li>
+<li><strong>口頭答應的寫進去：</strong> 之後才有依據。</li>
+<li><strong>入住那天拍照：</strong> 牆、地板、家電都要，並留下日期。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

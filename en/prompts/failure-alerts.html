@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan alerts for when an automation fails | Take This AI</title>
+<meta name="description" content="The worst failure is the one nobody notices. Think through how it could break, then plan the alerts, what to do and when to stop.">
+<meta property="og:title" content="Plan alerts for when an automation fails | Take This AI">
+<meta property="og:description" content="The worst failure is the one nobody notices. Think through how it could break, then plan the alerts, what to do and when to stop.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/failure-alerts">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/failure-alerts">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/failure-alerts">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/failure-alerts">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/failure-alerts.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Plan alerts for when an automation fails</h1>
+<p class="lede">The worst failure is the one nobody notices. Think through how it could break, then plan the alerts, what to do and when to stop.</p>
+<div class="grab slip blue"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip blue"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The AI listed eight ways the morning packing list could fail, kept it to three text alerts, and picked one check to add today: <strong>count the orders before the email goes out</strong>.</p>
+<p>This is the alert for last month’s problem, when the file was empty:</p>
+<blockquote>
+<p>Packing list HELD at [time]. Table has [X] orders, store shows [Y]. The warehouse has NOT been emailed. First: open the store and check yesterday’s orders. To stop: turn off the schedule.</p>
+</blockquote>
+<p>The other two texts are for no “done” signal by 7:30 and for a list that’s about to be sent twice.</p>
+<p>The AI explained that a process that never starts can’t report that it didn’t start. Something outside it has to watch for the signal. Until that’s set up, it suggested a phone alarm at 8:00 every day.</p>
+<p>It used the usual 20 to 60 orders as a warning only, because a busy day could be a good sale. It hadn’t seen or run the process, so the plan is based only on the description.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. At 7 every morning it pulls yesterday's online orders, makes a packing list and emails it to the warehouse. Steps: log in to the store and download orders, put them in a table, email the warehouse.
+2. The online store, a spreadsheet and email.
+3. The warehouse starts packing at 9. If they don't get it, orders go out a day late. I need to know by 8:30.
+4. I don't really check. Last month the file was empty once, the email went out anyway and the warehouse thought there were no orders.
+5. Me. I'm least likely to miss a text message. We usually get 20 to 60 orders a day.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip blue"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>The steps in your automation</li>
+<li>How soon you need to know when it breaks</li>
+</ul>
+<p>This only plans the alerts. It doesn’t watch anything for you. If money, safety or health is involved, have a person check regularly.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my automation check assistant. Help me think through how a process could fail and plan alerts. Don't assume it will tell me when it's broken.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What does it do, what are the steps and how often does it run?
+2. Which services or files does it use?
+3. If it doesn't run or gets something wrong, who is affected and how soon does it need fixing?
+4. How do I know now whether it worked?
+5. Who handles problems, and what kind of message are they least likely to miss?
+
+[Step 2: How it could fail]
+Go step by step in a table: how it could fail, what that would look like from outside and how serious it is.
+Always check these five:
+- It never started
+- It stopped halfway
+- It says it worked, but the result is wrong or empty
+- It did the same thing twice
+- A login expired or the other side changed its format
+
+[Step 3: Plan the checks]
+For each, say how I'd find out. Check the result first, not just error messages. For example, &quot;is today's file there, and how many rows does it have?&quot;
+&quot;It never started&quot; has to be caught by something outside the process. Explain how.
+
+[Step 4: Write the alerts]
+Sort into: tell me now, once a day, and only record it. Three &quot;tell me now&quot; alerts at most, because people ignore too many.
+Write the alert text: what broke, since when, who's affected, the first thing to do and how to stop it. No passwords or personal details.
+
+[Step 5: Fix and test]
+Write one page of steps: stop it, see what was affected, do the work by hand, then restart without doing anything twice.
+List three ways to break it on purpose, safely.
+Tell me which one check is most worth adding today.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Break it on purpose once:</strong> An alert you haven’t tested doesn’t count.</li>
+<li><strong>What if the person in charge is away?</strong> Add a second name.</li>
+<li><strong>Look at the alerts after a month:</strong> Change or delete the ones people ignore.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

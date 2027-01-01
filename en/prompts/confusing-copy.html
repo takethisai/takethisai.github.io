@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find the confusing parts of your web copy | Take This AI</title>
+<meta name="description" content="Have AI read your page as a first-time visitor, say what it understood and where it got stuck, then suggest fixes.">
+<meta property="og:title" content="Find the confusing parts of your web copy | Take This AI">
+<meta property="og:description" content="Have AI read your page as a first-time visitor, say what it understood and where it got stuck, then suggest fixes.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/confusing-copy">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/confusing-copy">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/confusing-copy">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/confusing-copy">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/confusing-copy.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Find the confusing parts of your web copy</h1>
+<p class="lede">Have AI read your page as a first-time visitor, say what it understood and where it got stuck, then suggest fixes.</p>
+<div class="grab slip yellow"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip yellow"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>On its first read, the AI could only tell that this was a 2.5-hour activity with materials. <strong>It couldn’t tell it was a woodworking class.</strong> Once the user explained what the page was for, the AI compared the two and rewrote the top five problems:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th class="long">Original</th>
+<th class="long">Problem</th>
+<th class="long">Suggested wording</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="long">Redefine your weekend</td>
+<td class="long">Doesn’t say it’s a woodworking class</td>
+<td class="long">Weekend woodworking for parents and kids</td>
+</tr>
+<tr>
+<td class="long">A one-stop lifestyle experience solution</td>
+<td class="long">Sounds like many services, and there’s no location or price</td>
+<td class="long">A class in Portland for one adult and one child. $30 per pair.</td>
+</tr>
+<tr>
+<td class="long">Each session is 2.5 hours, materials included. Adults and children sign up together, one adult per child.</td>
+<td class="long">Doesn’t say what you make or when</td>
+<td class="long">Each class is 2.5 hours, materials included. One adult and one child make [PLEASE ADD: project] together. Dates: [PLEASE ADD]</td>
+</tr>
+<tr>
+<td class="long">Begin the journey</td>
+<td class="long">Doesn’t say what happens when you click</td>
+<td class="long">Sign up for a class</td>
+</tr>
+<tr>
+<td class="long">Until full. Refunds subject to policy.</td>
+<td class="long">No number of spots and no refund policy</td>
+<td class="long">[PLEASE ADD] pairs per class. Sign-up closes when the class is full. Refunds up to [PLEASE ADD] days before class.</td>
+</tr>
+</tbody>
+</table></div><p>The original page never mentioned woodworking, Portland or the price. Those came from the user’s answer. Nobody gave the project, dates, number of spots or refund deadline, so the AI left blanks for them.</p>
+<p>“Life is more than just life” and the three features were also vague, but they came sixth, so the AI left them alone.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. Text on the page:
+Headline: Redefine your weekend
+Subhead: A one-stop lifestyle experience solution
+Paragraph: We believe life is more than just life. Through immersive co-learning spaces, we help every family rediscover connection.
+Three features: Local co-creation / Sustainable circularity / Cross-generational inclusion
+Paragraph: Each session is 2.5 hours, materials included. Adults and children sign up together, one adult per child.
+Button: Begin the journey
+Small print: Until full. Refunds subject to policy.
+2. Parents who click through from a social media post.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip yellow"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>All the text on the page, in order</li>
+<li>What you want visitors to understand and do</li>
+</ul>
+<p>An AI playing a reader can only catch obvious problems. It can’t replace real people.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are visiting this web page for the first time. Tell me what's confusing, then help me fix it. Go only by the words on the page. Don't fill in the meaning by guessing.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What is the text on the page? (Ask me to paste it in order.)
+2. Who visits, and where do they come from?
+Don't ask me what the page is offering yet. You'll ask in Step 3.
+
+[Step 2: First read]
+Using only the page, go section by section and write:
+- What I think this is saying
+- Words or sentences I got stuck on
+- Questions I have after reading it
+Then answer in one sentence each: what is this, who is it for, and what should I click? If you can't tell, say so.
+
+[Step 3: Compare]
+Ask me what people should understand and do after reading, and wait for my answer.
+Compare what you understood with what I say. List the gaps, most serious first:
+- Would make people leave
+- Would mislead people
+- Just reads awkwardly
+
+[Step 4: Rewrite]
+Fix only the top five problems. In a table, list: original, problem, and suggested wording.
+Don't add information that isn't on the page or from me. Write [PLEASE ADD] where something is missing.
+If a section is fine, say it doesn't need changes.
+
+[Step 5: Test with real people]
+Give me three questions to ask real people. They can't lead people to an answer.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Show it to two real people:</strong> Cover it after five seconds and ask what it’s selling.</li>
+<li><strong>Did the rewrite turn vague?</strong> It should be clearer and just as specific.</li>
+<li><strong>The button:</strong> Does clicking it do what the words say?</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

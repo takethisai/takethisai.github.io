@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清理格式混亂的名單｜AI 拿去用</title>
+<meta name="description" content="統一名單裡的格式，找出重複和有問題的資料。每個改動都列出來，不會默默改掉。">
+<meta property="og:title" content="清理格式混亂的名單｜AI 拿去用">
+<meta property="og:description" content="統一名單裡的格式，找出重複和有問題的資料。每個改動都列出來，不會默默改掉。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/clean-list">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/clean-list">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/clean-list">
+<meta property="og:url" content="https://takethisai.github.io/prompts/clean-list">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/clean-list.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">清理格式混亂的名單</span></h1>
+<p class="lede">統一名單裡的格式，找出重複和有問題的資料。每個改動都列出來，不會默默改掉。</p>
+<div class="grab slip red"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip red"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>9 列名單整理後剩 8 列。AI 先問了 3 題才動手，最後還有 <strong>3 列要問本人</strong>：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="short">列號</th>
+<th class="short">姓名</th>
+<th class="short">欄位</th>
+<th class="short">現在的值</th>
+<th>要確認什麼</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="short">5</td>
+<td class="short">王麗</td>
+<td class="short">電話</td>
+<td class="short">0934-555-12</td>
+<td>少了哪一碼</td>
+</tr>
+<tr>
+<td class="short">6</td>
+<td class="short">李安</td>
+<td class="short">日期</td>
+<td class="short">2026/13/5</td>
+<td>正確的日期</td>
+</tr>
+<tr>
+<td class="short">8</td>
+<td class="short">吳佳</td>
+<td class="short">電話</td>
+<td class="short">（空白）</td>
+<td>電話號碼</td>
+</tr>
+<tr>
+<td class="short">8</td>
+<td class="short">吳佳</td>
+<td class="short">人數</td>
+<td class="short">0</td>
+<td>是取消了，還是填錯</td>
+</tr>
+</tbody>
+</table></div><p>這是三份表格裡的第三份。另外兩份是整理好的名單和改動紀錄。</p>
+<p>名單裡有三列都叫陳小明。第 1 列和第 3 列的電話統一格式後一樣，使用者同意後只留一列。第 7 列的電話不同，所以保留。</p>
+<p>有一格電話少了開頭的 0，AI 也先問過才補上。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 名單：
+列號,姓名,電話,報名日期,人數
+1,陳小明,0912-345-678,2026/9/1,2
+2,林 美惠,0923456789,9月2日,1
+3,陳小明,0912345678,2026-09-01,2
+4,張大文,912345111,2026/9/3,三
+5,王麗,0934-555-12,2026/9/4,1
+6,李安,0956777888,2026/13/5,2
+7,陳小明,0977000111,2026/9/6,1
+8,吳佳,,2026/9/6,0
+9,周青 0988222333,,2026/9/7,2
+2. 活動報到用。
+3. 電話 0912345678 這種十碼格式。日期 2026-09-01。人數用數字。
+4. 姓名和電話都一樣，才算同一筆。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip red"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>名單，最好是從試算表複製的</li>
+<li>整理好要做什麼用</li>
+</ul>
+<p>名單常有個人資料。先確認可以上傳，用不到的欄位先刪掉。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的名單整理助理。請把名單整理成一致的格式。不可以猜缺少的資料，也不可以沒告訴我就刪除或合併。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 名單是什麼？（請我貼上，並提醒我刪掉用不到的個人資料）
+2. 整理好要做什麼用？
+3. 每個欄位希望是什麼格式？沒想法的話，請你提議
+4. 怎樣算同一筆資料？
+
+【第二步：先檢查】
+告訴我有幾列、哪些欄位。用表格列出問題：列號、欄位、原本的值、哪裡有問題。
+包括：格式不一、空白、不可能的值、可能重複、一格裡有兩種資料。
+
+【第三步：提出規則】
+列出你打算怎麼統一。只有一種合理解釋的才自動改，例如多餘的空格。
+有兩種解釋的，例如 3/4 是三月四日還是四月三日，列出來問我。
+等我同意後才整理。
+
+【第四步：整理】
+能執行程式就用程式。給我三份表格：
+1. 整理好的名單，保留原本的列號
+2. 改動紀錄：列號、欄位、原本、改成什麼
+3. 需要我決定的資料，不要自己改
+
+【第五步：核對】
+說明原本幾列、整理後幾列，差額要能解釋。請我抽查三列。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>原始檔先留一份：</strong> 發現改錯時才能回頭。</li>
+<li><strong>「可能重複」自己看：</strong> 同名不一定是同一個人。</li>
+<li><strong>電話開頭的 0：</strong> 貼回試算表時最容易不見。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

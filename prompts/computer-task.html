@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把重複的電腦工作寫成步驟交給 AI｜AI 拿去用</title>
+<meta name="description" content="把你每次都在點的那些步驟，寫成 AI 可以照做的說明，並規定哪裡要停下來問你。">
+<meta property="og:title" content="把重複的電腦工作寫成步驟交給 AI｜AI 拿去用">
+<meta property="og:description" content="把你每次都在點的那些步驟，寫成 AI 可以照做的說明，並規定哪裡要停下來問你。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/computer-task">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/computer-task">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/computer-task">
+<meta property="og:url" content="https://takethisai.github.io/prompts/computer-task">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/computer-task.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">把重複的電腦工作寫成步驟交給 AI</span></h1>
+<p class="lede">把你每次都在點的那些步驟，寫成 AI 可以照做的說明，並規定哪裡要停下來問你。</p>
+<div class="grab slip blue"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip blue"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 把工作拆成步驟，並把「放到客戶的資料夾」改成<strong>先問我</strong>，因為放錯了客戶會看到。下面列出 6 步，省略了下載附件、改檔名和寫數量：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th>步驟</th>
+<th class="short">分類</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 找出這週客戶寄來的信</td>
+<td class="short">照做就好</td>
+<td>要先有客戶信箱的名單</td>
+</tr>
+<tr>
+<td>3. 看是哪個案子</td>
+<td class="short">需要判斷</td>
+<td>你說有時候看不出來</td>
+</tr>
+<tr>
+<td>4. 找出重複的照片</td>
+<td class="short">需要判斷</td>
+<td>完全一樣和很像，是兩回事</td>
+</tr>
+<tr>
+<td>6. 放到客戶的資料夾</td>
+<td class="short">先問我</td>
+<td>客戶看得到，放錯最嚴重，等於公開</td>
+</tr>
+<tr>
+<td>8. 回信說「收到了」</td>
+<td class="short">先問我</td>
+<td>AI 只寫草稿，你來寄</td>
+</tr>
+<tr>
+<td>登入信箱和雲端</td>
+<td class="short">不能交給 AI</td>
+<td>密碼由你輸入</td>
+</tr>
+</tbody>
+</table></div><p>AI 不知道這件事現在要花多少時間，所以只用假設的數字估算。如果每週只花 20 分鐘，大約 11 個月才回本，它直接說不划算。</p>
+<p>它建議先試更簡單的方法：給每個客戶一個自己的上傳連結。雲端有沒有這個功能，還要確認。這次只寫了步驟，沒有真的執行。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 每週五把客戶傳來的照片整理到雲端資料夾。
+2. 從信箱下載附件。打開看是哪個案子。改檔名成「日期_客戶_編號」，例如 20261009_森林咖啡_01。放到那個客戶的資料夾。在試算表寫上收到幾張。回信給客戶說「收到了」。
+3. 每個客戶的資料夾裡有改好名稱的照片，試算表有數量。
+4. 有時候客戶寄重複的照片。有時候看不出是哪個案子。
+5. 放到別的客戶的資料夾最嚴重，因為客戶看得到自己的資料夾。
+6. 不知道。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip blue"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>一件常做的電腦工作，寫出每一步</li>
+<li>哪一步做錯會很麻煩</li>
+</ul>
+<p>第一次只用複製的檔案或測試資料。不要給 AI 密碼，付款和寄信的步驟自己來。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的自動化助理。請把我重複做的電腦工作寫成另一個 AI 可以照做的步驟。現在只寫步驟，不要執行。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 這件工作是什麼？多久做一次？
+2. 每一步怎麼做？用哪些網站或程式？
+3. 最後應該得到什麼？
+4. 什麼情況要用不同的做法？
+5. 哪一步做錯最嚴重？
+6. 我要交給哪一種 AI？（不知道也沒關係）
+
+【第二步：找出判斷】
+用表格把每一步分成：照做就好、需要判斷、不能交給 AI。
+付款、寄出、刪除、輸入密碼、公開發布，一律放在「不能交給 AI」或「先問我」。
+需要判斷的，問我規則是什麼，等我回答。
+
+【第三步：寫任務說明】
+1. 目標：做完會有什麼
+2. 可以用的檔案和網站，其他的不要碰
+3. 步驟：每步寫出看到什麼才能繼續
+4. 遇到例外：怎麼做
+5. 一定要停下來問我的情況
+6. 不可以做的事
+7. 完成後回報：做了幾筆、跳過幾筆、為什麼
+要能重做：做到一半停掉，再開始時不會重複。
+
+【第四步：安全地試】
+設計三次測試：一筆、五筆、全部。每次寫出用什麼資料、我要檢查什麼、什麼結果才能進到下一次。
+
+【第五步：值不值得】
+估算現在一個月花多少時間，和設定加上檢查要花多少時間。我沒說的時間，寫明是你猜的。不划算就直接說。
+問我有沒有更簡單的方法可以先做，例如改檔名的規則。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>先備份：</strong> 原始檔案複製一份再開始。</li>
+<li><strong>第一次坐在旁邊看：</strong> 看它停在哪裡、點錯哪裡。</li>
+<li><strong>核對筆數：</strong> 開始和結束的數量要對得上。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

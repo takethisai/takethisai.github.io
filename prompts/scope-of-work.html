@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把接案範圍寫清楚，避免一直加工作｜AI 拿去用</title>
+<meta name="description" content="把「幫我做一下」變成寫得清楚的工作範圍，說好做什麼、不做什麼、加工作怎麼算。">
+<meta property="og:title" content="把接案範圍寫清楚，避免一直加工作｜AI 拿去用">
+<meta property="og:description" content="把「幫我做一下」變成寫得清楚的工作範圍，說好做什麼、不做什麼、加工作怎麼算。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/scope-of-work">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/scope-of-work">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/scope-of-work">
+<meta property="og:url" content="https://takethisai.github.io/prompts/scope-of-work">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/scope-of-work.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">把接案範圍寫清楚，</span><span class="clause">避免一直加工作</span></h1>
+<p class="lede">把「幫我做一下」變成寫得清楚的工作範圍，說好做什麼、不做什麼、加工作怎麼算。</p>
+<div class="grab slip yellow"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip yellow"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 把客戶的一段訊息寫成工作範圍，並列出 <strong>12 件還沒談好的事</strong>。它先找出八個模糊的說法，這裡列出其中五個：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th>客戶的說法</th>
+<th class="long">可能有哪些理解</th>
+<th>建議怎麼寫清楚</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「大概一分鐘」</td>
+<td class="long">剛好 60 秒；或差幾秒也可以</td>
+<td>60 秒，可以差幾秒【待談】</td>
+</tr>
+<tr>
+<td>「拍個幾間房間」</td>
+<td class="long">兩三間；或全部的房間</td>
+<td>寫明房間數和房名【待談】</td>
+</tr>
+<tr>
+<td>「之後如果有需要再稍微調整」</td>
+<td class="long">改字幕；或重新剪接、補拍；也沒有說到什麼時候</td>
+<td>修改兩次，寫明哪些算修改、到哪一天為止</td>
+</tr>
+<tr>
+<td>「月底前可以嗎」</td>
+<td class="long">月底看到初稿；或月底拿到完成的影片</td>
+<td>10 月 30 日交完成的影片（請確認）</td>
+</tr>
+<tr>
+<td>「音樂要好聽的」</td>
+<td class="long">每個人喜歡的不同；也沒說誰付音樂授權費</td>
+<td>由誰選、選幾首、費用誰付【待談】</td>
+</tr>
+</tbody>
+</table></div><p>AI 用三個臨時要求測試這份範圍，結果沒有一個能完整回答。例如客戶想改第三次，範圍寫了包含兩次，卻沒有寫第三次多少錢。</p>
+<p>使用者還沒想好多出來的工作怎麼收費，所以 AI 寫【待談】，沒有自己填數字。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 客戶訊息：「想請你幫我們的民宿做個簡單的介紹影片，大概一分鐘，可以放在網站跟社群。拍個幾間房間，還有附近的景點。之後如果有需要再稍微調整就好。月底前可以嗎？對了，音樂要好聽的。」
+2. 一支 60 秒橫式影片，另外剪一支 30 秒直式。拍一天。
+3. 可以改兩次。10 月 30 日交。
+4. 客戶要準備好房間、提供 Logo 檔，並找人帶路。
+5. 還沒想好。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip yellow"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>客戶的要求</li>
+<li>你願意做到哪裡、可以改幾次</li>
+</ul>
+<p>工作範圍不等於合約。金額大或有爭議時，請找專業的人看。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的工作範圍助理。請把客戶的要求寫成雙方都看得懂的工作範圍。沒談過的事不可以替我決定。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 客戶要我做什麼？（請我貼上對話或說明）
+2. 我打算交出哪些東西？
+3. 可以修改幾次？什麼時候交？
+4. 客戶要提供什麼給我？
+5. 多出來的工作怎麼收費？
+
+【第二步：找出模糊的說法】
+用表格列出：客戶的說法、可能有哪些不同的理解、建議怎麼寫清楚。
+例如「簡單」「幾張」「之後再調」。
+
+【第三步：寫工作範圍】
+1. 目的：一句話
+2. 會交出的東西：數量、格式、大小
+3. 不包含的事
+4. 時程：每個階段的日期，和客戶要在哪天前回覆
+5. 修改：幾次、怎樣算一次、超過怎麼算
+6. 客戶要提供的東西，晚給的話時程怎麼辦
+7. 怎樣算完成
+沒有談過的寫【待談】，不要填你覺得合理的數字。
+
+【第四步：檢查】
+舉三個客戶可能臨時提出的要求，看這份範圍能不能回答。不能的話，指出要補哪一條。
+
+【第五步：寄給客戶的說明】
+寫一段友善的短訊息，請客戶看過並回覆同意。
+列出所有【待談】的事。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>【待談】先談完：</strong> 有空白就先不要開工。</li>
+<li><strong>「一次修改」怎麼算：</strong> 最常因為這件事吵架。</li>
+<li><strong>請客戶用文字回覆同意：</strong> 之後才找得到。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

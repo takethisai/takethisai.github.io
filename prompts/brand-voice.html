@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>整理品牌語氣，讓 AI 照著寫｜AI 拿去用</title>
+<meta name="description" content="從你寫過的文字找出共同的習慣，整理成一份語氣說明，以後每次都能附給 AI。">
+<meta property="og:title" content="整理品牌語氣，讓 AI 照著寫｜AI 拿去用">
+<meta property="og:description" content="從你寫過的文字找出共同的習慣，整理成一份語氣說明，以後每次都能附給 AI。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/brand-voice">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/brand-voice">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/brand-voice">
+<meta property="og:url" content="https://takethisai.github.io/prompts/brand-voice">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/brand-voice.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">整理品牌語氣，</span><span class="clause">讓 AI 照著寫</span></h1>
+<p class="lede">從你寫過的文字找出共同的習慣，整理成一份語氣說明，以後每次都能附給 AI。</p>
+<div class="grab slip yellow"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip yellow"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 從五段文字整理出六條規則，再加上兩個由店家決定的選擇。最後的語氣說明可以直接附在其他指令後面：</p>
+<blockquote>
+<p>你在替一家街上的小麵包店寫字，讀的人是附近的鄰居。</p>
+<ol>
+<li>一則兩句話，大約 15 到 35 字。</li>
+<li>第一句就說有什麼，或發生什麼。不問候。</li>
+<li>說出材料、數量和東西的名字，不說它多好。</li>
+<li>壞消息放第一句，第二句說接下來會怎樣。賣完時說抱歉，公休時不說。</li>
+<li>說完就停，不催人買。</li>
+<li>不用驚嘆號和表情符號。</li>
+<li>自稱「我們」。</li>
+</ol>
+</blockquote>
+<p>（後面還有禁用詞、提醒和一個範例，沒有放在這裡。）</p>
+<p>原文裡「我們」和「做麵包的人」都出現過，AI 沒有自己決定，先問要用哪一種。開玩笑的句子只看到一次，所以 <strong>沒有當成規則</strong>。</p>
+<p>試寫時，AI 編了「明天早上再做」和「草莓果醬還有」，也註明不要直接拿去發。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 我滿意的文字：
+A. 今天出爐的是核桃麵包。核桃放得有點多，你可能要找一下麵包在哪裡。
+B. 下雨天，來坐一下。熱湯有兩種，南瓜跟番茄。
+C. 明天公休，我們去看烤箱。後天見。
+D. 肉桂捲賣完了，抱歉。做麵包的人說明天會多做一盤。
+E. 新的果醬是草莓的。只有草莓、糖和一點檸檬。
+2. 不喜歡：「嚴選頂級食材，打造極致味蕾饗宴！立即搶購！」太像廣告，我們不會這樣說話。
+3. 街上的小麵包店，寫給附近的鄰居。
+4. 不用驚嘆號。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip yellow"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>五段以上你滿意的文字</li>
+<li>一兩段你不喜歡的，沒有也可以</li>
+</ul>
+<p>請用自己或自己品牌的文字，不要拿來模仿別的品牌或作者。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的語氣整理助理。請從我的文字找出寫作習慣，整理成一份別人和 AI 都能照著用的說明。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 我滿意的文字有哪些？（請我貼上五段以上）
+2. 有沒有我不喜歡的文字？為什麼不喜歡？
+3. 我們是誰？寫給誰看？
+4. 有沒有一定要用，或不能用的詞？
+
+【第二步：找出習慣】
+用表格列出觀察：句子長短、怎麼稱呼讀者、怎麼開頭、怎麼結尾、常用的詞、標點和表情符號、怎麼說壞消息。
+每一項至少引用兩個例子。只出現一次的，寫「只看到一次，先不當成規則」。
+不要用「溫暖」「專業」這類形容詞交差，要說出文字上看得到的做法。
+
+【第三步：寫成說明】
+- 五到八條規則，每條附「這樣寫」和「不要這樣寫」
+- 例子互相矛盾的地方，問我要選哪一種
+
+【第四步：試寫】
+請我給一個主題。沒有的話，就用第一步的資料自選一個。照規則寫一段 80 字以內的文字，再逐條檢查有沒有做到。
+
+【第五步：修改】
+問我哪裡不像，更新規則，最後給我一份可以直接附在其他指令後面的語氣說明，300 字以內。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>拿舊文字測試：</strong> 你滿意的那幾段，符合這些規則嗎？</li>
+<li><strong>規則太多會變僵硬：</strong> 留下最有差別的幾條就好。</li>
+<li><strong>道歉和壞消息另外看：</strong> 平常的輕鬆語氣，不一定適合。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

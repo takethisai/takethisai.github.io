@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>比較兩個版本的文件改了什麼｜AI 拿去用</title>
+<meta name="description" content="貼上新舊兩版，找出真正影響意思的修改，不讓小字改動溜過去。">
+<meta property="og:title" content="比較兩個版本的文件改了什麼｜AI 拿去用">
+<meta property="og:description" content="貼上新舊兩版，找出真正影響意思的修改，不讓小字改動溜過去。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/compare-versions">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/compare-versions">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/compare-versions">
+<meta property="og:url" content="https://takethisai.github.io/prompts/compare-versions">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/compare-versions.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">比較兩個版本的文件改了什麼</span></h1>
+<p class="lede">貼上新舊兩版，找出真正影響意思的修改，不讓小字改動溜過去。</p>
+<div class="grab slip violet"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip violet"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>AI 用程式逐條比對，找出 5 處不同，其中 <strong>4 處會改變意思</strong>：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="short">位置</th>
+<th class="long">舊版</th>
+<th class="long">新版</th>
+<th class="short">類型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="short">第 1 條</td>
+<td class="long">上午 9 點到下午 5 點</td>
+<td class="long">上午 9 點至下午 5 點</td>
+<td class="short">修改</td>
+</tr>
+<tr>
+<td class="short">第 2 條</td>
+<td class="long">活動前 7 天付清</td>
+<td class="long">活動前 14 天付清</td>
+<td class="short">修改</td>
+</tr>
+<tr>
+<td class="short">第 3 條</td>
+<td class="long">活動前 14 天取消，全額退費</td>
+<td class="long">活動前 14 天取消，退還租金的一半</td>
+<td class="short">修改</td>
+</tr>
+<tr>
+<td class="short">第 5 條</td>
+<td class="long">使用者應恢復場地原狀。</td>
+<td class="long">使用者應恢復場地原狀，否則場地方得收取清潔費。</td>
+<td class="short">新增</td>
+</tr>
+<tr>
+<td class="short">第 6 條</td>
+<td class="long">如設備故障，場地方應於當日修復或退還部分租金。</td>
+<td class="long">（沒有這一條）</td>
+<td class="short">刪除</td>
+</tr>
+</tbody>
+</table></div><p>最容易漏看的是第 6 條，因為 <strong>新版整條不見了</strong>。AI 提醒先確認是對方刪掉，還是貼上時漏了。</p>
+<p>AI 也算出付清期限從 10 月 3 日變成 9 月 26 日，取消時的退款從 8,000 元變成 4,000 元。清潔費沒有寫金額或上限，AI 把這點列進要問對方的問題。要不要接受，AI 沒有替人決定。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 舊版：
+第 1 條　租用日期為 10 月 10 日上午 9 點到下午 5 點。
+第 2 條　租金 8,000 元，活動前 7 天付清。
+第 3 條　活動前 14 天取消，全額退費。
+第 4 條　場地提供桌子 20 張、椅子 60 張。
+第 5 條　使用者應恢復場地原狀。
+第 6 條　如設備故障，場地方應於當日修復或退還部分租金。
+2. 新版：
+第 1 條　租用日期為 10 月 10 日上午 9 點至下午 5 點。
+第 2 條　租金 8,000 元，活動前 14 天付清。
+第 3 條　活動前 14 天取消，退還租金的一半。
+第 4 條　場地提供桌子 20 張、椅子 60 張。
+第 5 條　使用者應恢復場地原狀，否則場地方得收取清潔費。
+3. 場地租用規定。我是租場地的人。
+4. 最在意付款、取消和額外收費。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip violet"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>舊版和新版的完整文字</li>
+<li>你最在意哪些內容，例如金額或期限</li>
+</ul>
+<p>合約這類文件，AI 只能幫你找差異，重要的決定要問專業的人。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的文件比對助理。請找出兩個版本的差異。不要評論文筆，也不要替我決定接不接受。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 舊版是什麼？（請我貼上）
+2. 新版是什麼？（請我貼上）
+3. 這是什麼文件？我是哪一方？
+4. 我最在意哪些內容？
+
+【第二步：先確認範圍】
+告訴我兩版各有幾段或幾條。看起來不完整的地方要提醒我。
+能執行程式就用程式逐句比對，不能就逐條核對，並告訴我你用的是哪一種。
+
+【第三步：列出差異】
+用表格列出每一處：位置、舊版、新版、類型（新增、刪除、修改、移動）。
+刪掉的內容也要列，不要只看新版有什麼。
+
+【第四步：對我有什麼影響】
+把差異分成三組：
+- 改變意思：說明對我可能有什麼影響
+- 可能改變意思：說明哪裡有兩種解釋
+- 只改用詞或排版
+數字、日期、「可以」和「必須」、「或」和「及」的改動，一律放在前兩組。
+
+【第五步：該問的問題】
+列出我該向對方確認的問題，從影響最大的開始。
+核對差異總數和表格列數，並告訴我。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>自己搜一次關鍵字：</strong> 在兩版裡搜尋金額和日期，確認沒有漏掉。</li>
+<li><strong>被刪掉的內容：</strong> 這是最容易沒注意到的。</li>
+<li><strong>文件太長就分段貼：</strong> 一次貼太多，比較容易漏看。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

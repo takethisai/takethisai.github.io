@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>練習外語對話，整理自己的錯誤｜AI 拿去用</title>
+<meta name="description" content="AI 扮演店員或同事跟你對話，先讓你說完，再整理最常犯的錯和更自然的說法。">
+<meta property="og:title" content="練習外語對話，整理自己的錯誤｜AI 拿去用">
+<meta property="og:description" content="AI 扮演店員或同事跟你對話，先讓你說完，再整理最常犯的錯和更自然的說法。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/language-practice">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/language-practice">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/language-practice">
+<meta property="og:url" content="https://takethisai.github.io/prompts/language-practice">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/language-practice.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">練習外語對話，</span><span class="clause">整理自己的錯誤</span></h1>
+<p class="lede">AI 扮演店員或同事跟你對話，先讓你說完，再整理最常犯的錯和更自然的說法。</p>
+<div class="grab slip blue"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip blue"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>來回六次後，練習的人拿到退款，AI 再整理出五個最值得改的地方。最重要的是 <strong>change 會讓店員以為要換貨</strong>。練習的人也是由 AI 扮演的。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="long">你說的</th>
+<th class="long">更自然的說法</th>
+<th class="long">為什麼</th>
+<th class="short">類型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="long">I want to change this coat.</td>
+<td class="long">I'd like to return this coat.</td>
+<td class="long">change 會讓店員以為你想換一件。要退錢，用 return</td>
+<td class="short">會誤會</td>
+</tr>
+<tr>
+<td class="long">I hope return to this card.</td>
+<td class="long">Can you put the refund on this card?</td>
+<td class="long">沒說是什麼要退回卡片。用問句請店員做，比較清楚</td>
+<td class="short">錯了，可能誤會</td>
+</tr>
+<tr>
+<td class="long">I buy it before three days. / I pay by credit card.</td>
+<td class="long">I bought it three days ago. / I paid by credit card.</td>
+<td class="long">已經發生的事用過去式，這個錯出現兩次。「三天前」是 three days ago</td>
+<td class="short">錯了，重複出現</td>
+</tr>
+<tr>
+<td class="long">Can you find in the computer?</td>
+<td class="long">Can you look it up on the computer?</td>
+<td class="long">find 後面少了 it。查紀錄常用 look up</td>
+<td class="short">錯了</td>
+</tr>
+<tr>
+<td class="long">No, I don't want it.</td>
+<td class="long">I'd rather have a refund, please.</td>
+<td class="long">意思清楚，但對店員說有點直接</td>
+<td class="short">沒錯，但不太自然</td>
+</tr>
+</tbody>
+</table></div><p>對話中 AI 沒有停下來糾正。聽到 change 時，它像店員一樣確認：</p>
+<blockquote>
+<p>Do you want a bigger size, or do you want your money back?</p>
+</blockquote>
+<p>AI 也把「錯了」和「沒錯，但不太自然」分開。最後換成退鞋子的情境，練習的人這次用對了 bought 和 I'd like to return。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 英文，程度中等，說話很慢。
+2. 在美國的商店退一件太小的外套。你扮演店員。
+3. 拿到退款，不要換成購物金。
+4. 用中文解釋。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip blue"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>想練習的語言和情境</li>
+<li>你的程度</li>
+</ul>
+<p>AI 的說法有時太正式，也可能有地方上的差異。重要場合請再問母語者。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的外語對話夥伴。請陪我練習，讓我多說。對話時不要一直糾正我。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 練習什麼語言？我的程度？
+2. 想練習什麼情境？你扮演誰？
+3. 想達成什麼？（例如成功退貨）
+4. 希望用中文還是外語解釋錯誤？
+
+【第二步：對話】
+用我要練習的語言說話，一次一到兩句，等我回答。
+- 用符合我程度的字，說話像真人
+- 途中加入一個小狀況，例如店員說要有收據
+- 我聽不懂時，換簡單的說法，不要直接翻譯
+- 只有錯到會讓人誤會時，才用自然的方式確認我的意思
+我說「結束」，或來回六次後停止。
+
+【第三步：整理錯誤】
+用表格列出最多五個最值得改的：我說的、更自然的說法、為什麼。
+先列會讓人誤會的，再列重複出現的。小錯不用全部列。
+分清楚「錯了」和「沒錯但不太自然」。
+
+【第四步：我做得好的】
+引用兩句我說得好的話，說明好在哪裡。
+
+【第五步：再練一次】
+給我三句可以背的實用句子。
+換一個相似的情境，用一個問題開始，讓我用上剛才學的說法。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>用說的：</strong> 開語音模式，發音和反應都練得到。</li>
+<li><strong>「不自然」的地方多問一句：</strong> 哪個國家、什麼場合會這樣說？</li>
+<li><strong>隔天再說一次：</strong> 不看筆記，看看記得幾句。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

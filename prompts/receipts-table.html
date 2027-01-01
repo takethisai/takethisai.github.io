@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把收據整理成支出表｜AI 拿去用</title>
+<meta name="description" content="把收據內容整理成一張表，核對每張的金額。看不清楚的會標出來，不會亂填。">
+<meta property="og:title" content="把收據整理成支出表｜AI 拿去用">
+<meta property="og:description" content="把收據內容整理成一張表，核對每張的金額。看不清楚的會標出來，不會亂填。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/receipts-table">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/receipts-table">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/receipts-table">
+<meta property="og:url" content="https://takethisai.github.io/prompts/receipts-table">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/receipts-table.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">把收據整理成支出表</span></h1>
+<p class="lede">把收據內容整理成一張表，核對每張的金額。看不清楚的會標出來，不會亂填。</p>
+<div class="grab slip red"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip red"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>六張收據的總計是 1,240 元，其中 <strong>405 元要使用者自己決定怎麼分</strong>：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th class="short">類別</th>
+<th class="short">算式</th>
+<th class="short">小計</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="short">文具</td>
+<td class="short">230 + 220 - 60</td>
+<td class="short">390</td>
+</tr>
+<tr>
+<td class="short">餐飲</td>
+<td class="short">200</td>
+<td class="short">200</td>
+</tr>
+<tr>
+<td class="short">交通</td>
+<td class="short">245</td>
+<td class="short">245</td>
+</tr>
+<tr>
+<td class="short">其他</td>
+<td class="short">沒有</td>
+<td class="short">0</td>
+</tr>
+<tr>
+<td class="short">私人用</td>
+<td class="short">還沒確認</td>
+<td class="short">0</td>
+</tr>
+<tr>
+<td class="short">請我決定</td>
+<td class="short">200 + 235 - 30</td>
+<td class="short">405</td>
+</tr>
+<tr>
+<td class="short">總計</td>
+<td class="short"></td>
+<td class="short">1,240</td>
+</tr>
+</tbody>
+</table></div><p>AI 發現兩張咖啡收據幾乎一樣，可能是同一筆。它沒有刪掉，只說明拿掉一張後總計會變成 1,040 元。</p>
+<p>這兩張的品項加起來是 210 元，收據上的總計卻是 200 元。AI 列出 10 元差額，沒有猜原因。</p>
+<p>計程車收據的月份看不清楚，AI 寫成「2026/1【看不清楚】/9」，請使用者查叫車紀錄。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 收據（我打成文字）：
+A. 2026/10/3　好文具　筆記本 3 本 × 60 = 180、原子筆 2 支 × 25 = 50　總計 230　現金
+B. 2026/10/5　街角咖啡　拿鐵 120、蛋糕 90　總計 200　信用卡（和客戶開會）
+C. 2026/10/5　街角咖啡　拿鐵 120、蛋糕 90　總計 200　信用卡
+D. 2026/10/8　大超市　影印紙 2 包 × 110 = 220、牛奶 85、衛生紙 150　折扣 -30　總計 425　信用卡
+E. 2026/1?/9　計程車　245　（月份的第二個數字糊掉）
+F. 2026/10/12　好文具　退貨：筆記本 1 本 -60　總計 -60　現金
+2. 接案工作的支出紀錄。
+3. 文具、餐飲、交通、其他。私人用的另外放。
+4. 新台幣。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip red"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>收據照片或打好的文字</li>
+<li>你想用的支出分類</li>
+</ul>
+<p>遮住卡號、會員編號和不需要的個人資料。報稅規定要另外查。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的記帳助理。請把收據整理成支出表。看不清楚的字不可以猜。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 收據有哪些？（請我上傳照片或貼上文字，並提醒我遮住卡號）
+2. 支出表要做什麼用？
+3. 想分成哪幾類？
+4. 用哪一種貨幣？
+
+【第二步：逐張抄下來】
+用表格列出：收據編號、日期、店家、品項、金額、稅、總計、付款方式。
+看不清楚的寫【看不清楚】，沒有的寫「沒有寫」。
+
+【第三步：核對】
+用程式檢查每張收據的品項加起來是否等於總計，考慮折扣和稅。對不上的列出差額。
+找出可能重複的收據，說明哪裡一樣。不要自己刪掉。
+
+【第四步：分類】
+每筆放進一類。一張收據有兩種用途時拆開。不確定的放「請我決定」，說明原因。
+
+【第五步：支出表】
+給我可以貼進試算表的表格，和每一類的小計、總計。用程式計算。
+核對：各類小計加起來，等於所有收據的總計。差額要說明。
+最後列出【看不清楚】和要我決定的事。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>總計和日期：</strong> 拿著收據，抽三張對一次。</li>
+<li><strong>退款和折扣：</strong> 看看有沒有當成支出。</li>
+<li><strong>原始收據留著：</strong> 表格不能代替憑證。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

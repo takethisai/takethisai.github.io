@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write down how your expert does it | Take This AI</title>
+<meta name="description" content="Use questions to draw out the judgment in an expert’s head, and turn it into a guide others can follow, including what to do with exceptions.">
+<meta property="og:title" content="Write down how your expert does it | Take This AI">
+<meta property="og:description" content="Use questions to draw out the judgment in an expert’s head, and turn it into a guide others can follow, including what to do with exceptions.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/how-we-do-it">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/how-we-do-it">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/how-we-do-it">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/how-we-do-it">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/how-we-do-it.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Write down how your expert does it</h1>
+<p class="lede">Use questions to draw out the judgment in an expert’s head, and turn it into a guide others can follow, including what to do with exceptions.</p>
+<div class="grab slip green"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip green"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The AI turned the expert’s description into a six-step guide, and <strong>eight things still need an answer from the expert</strong>. This is the part on judgment calls:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th>If you see this</th>
+<th class="long">Do this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>It springs back slowly</td>
+<td class="long">It’s ready.</td>
+</tr>
+<tr>
+<td>It springs back right away</td>
+<td class="long">Wait longer, then poke it again. How long: [ASK THE EXPERT]</td>
+</tr>
+<tr>
+<td>It doesn’t spring back</td>
+<td class="long">It’s gone too far. Stop and ask. It can sometimes be saved: [ASK THE EXPERT]</td>
+</tr>
+<tr>
+<td>It smells too sour</td>
+<td class="long">Throw it out.</td>
+</tr>
+<tr>
+<td>The light on the proofing box is red</td>
+<td class="long">Call the expert. Leave the dough in or take it out: [ASK THE EXPERT]</td>
+</tr>
+</tbody>
+</table></div><p>The AI asked about words like “slowly” and “it depends.” Nobody had the answers yet, so it left those spots marked.</p>
+<p>It also added a few things the expert never said. One is a step to write down the time, which it labeled as its own. The list of common mistakes was its own guess too, and it asked for that to be checked.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. Judging when dough has risen, every morning at a bakery.
+2. The expert says: &quot;The dough goes in the proofing box for about an hour. Faster in summer. When it's about double the size, it's ready. Poke it with your finger. If it springs back slowly, it's right. If it springs back right away, wait longer. If it doesn't spring back, it's gone too far. You can still save it sometimes, it depends. If it smells too sour, throw it out. If the light on the proofing box is red, call me.&quot;
+3. An assistant who's been here a month and can knead and weigh dough.
+4. The whole batch can't be sold, about 60 loaves.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip green"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>Notes or a transcript of the expert describing the work</li>
+<li>One recent, real example</li>
+</ul>
+<p>If the work involves safety, the person responsible has to approve the guide before anyone uses it.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my guide writing assistant. Turn an experienced person's way of working into a how-to guide. Don't fill in steps the expert didn't mention.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What is the task, and how often is it done?
+2. How does the expert describe it? (Ask me to paste it.)
+3. Who will follow this guide, and what can they already do?
+4. What's the worst that can happen if it's done wrong?
+
+[Step 2: Find what isn't clear]
+Experts often describe judgment as a feeling. Find words like &quot;about,&quot; &quot;it depends&quot; and &quot;seems off.&quot;
+In a table, list: exact words, what's missing, and a question for the expert. Ask about specific things they see, hear or measure.
+Ask eight at most and wait for my answers. If I don't know yet, write [ASK THE EXPERT].
+
+[Step 3: Write the guide]
+1. When to do it, and when not to
+2. What you need
+3. Steps: one action each, and what it looks like when it's right
+4. Judgment calls: if you see this, do that, in a table
+5. When to stop and get someone
+6. Mistakes the expert often warns about
+Say which of the expert's sentences each step came from.
+
+[Step 4: Find the risk]
+Point out the step where a mistake would do the most harm, and suggest where to add a check.
+
+[Step 5: Plan a test]
+Tell me how to have someone who's never done it try it once, and what to watch for.
+List everything marked [ASK THE EXPERT].
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Show it to the expert:</strong> Ask, “What would go wrong if someone did this?”</li>
+<li><strong>Let a beginner try it while you stay quiet:</strong> Where they get stuck is what to fix.</li>
+<li><strong>Add a date and an owner:</strong> When the method changes, you’ll know which guide to update.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

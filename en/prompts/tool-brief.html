@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn an idea into a brief for a small tool | Take This AI</title>
+<meta name="description" content="You don’t need to code to explain an idea clearly: who uses it, how, and what happens when something goes wrong. Then hand it to AI or a developer.">
+<meta property="og:title" content="Turn an idea into a brief for a small tool | Take This AI">
+<meta property="og:description" content="You don’t need to code to explain an idea clearly: who uses it, how, and what happens when something goes wrong. Then hand it to AI or a developer.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/tool-brief">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/tool-brief">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/tool-brief">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/tool-brief">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/tool-brief.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Turn an idea into a brief for a small tool</h1>
+<p class="lede">You don’t need to code to explain an idea clearly: who uses it, how, and what happens when something goes wrong. Then hand it to AI or a developer.</p>
+<div class="grab slip blue"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip blue"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The AI wrote a brief with five must-haves, plus <strong>7 decisions the building still has to make</strong>. First it said a shared spreadsheet could do most of the job, and asked whether to go on.</p>
+<p>These are the first five decisions, most important first:</p>
+<ol>
+<li>Who can see a borrower’s name and unit number? You want to see who has a tool, but that also tells people who can open the page which unit someone lives in.</li>
+<li>How do you keep out people who don’t live in the building? One shared building code is the simplest.</li>
+<li>Who looks after it and corrects mistakes?</li>
+<li>Is the due-back date required?</li>
+<li>Who can mark a tool as returned?</li>
+</ol>
+<p>The due-back date wasn’t on the list of information the user gave. The AI added it because the drill example went wrong without one, and said to take it out if it isn’t wanted.</p>
+<p>It also pointed out something no tool can fix. If someone takes the cart without opening the page, the page will still say “Available.” Nothing has been built yet.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. Our building shares tools (a drill, a ladder, a cart), and we often don't know who has them. It happens about five times a week.
+2. 60 households, mostly on phones. The building manager uses a computer.
+3. People write in a notebook at the front desk. Last Wednesday someone borrowed the drill and didn't write when it would be back, so the next person made the trip for nothing.
+4. I want to see from home whether something is available and who has it.
+5. Name, unit number, and when it was borrowed and returned. Phone number is optional.
+6. Within a month, and I don't want to spend money.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip blue"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>The problem you want to solve</li>
+<li>How it’s done now, ideally with one real example</li>
+</ul>
+<p>If the tool will store customer data, take payments or serve a lot of people, have someone who knows this look at it first.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my requirements assistant. Turn my idea into a brief someone could build from. Don't write code yet, and don't add features I didn't ask for.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What problem do I want to solve, and how often does it happen?
+2. Who will use it, on a phone or a computer?
+3. How is it done now? Ask me for one real, recent example.
+4. What result do I most want to see?
+5. What information does it need, and is any of it personal?
+6. How much time and money do I have?
+
+[Step 2: Is it needed?]
+First say whether there's a simpler way, such as a spreadsheet or an existing tool. If so, explain the difference and ask whether I want to go on. Wait for my answer.
+
+[Step 3: Write the brief]
+1. One sentence: who it helps and what it does
+2. How it's used, step by step from opening it to finishing, using my example
+3. Must-haves for the first version, five at most
+4. What we're leaving out for now
+5. Information needed: name, format and who can see it
+6. What happens when something goes wrong: left blank, wrong, duplicate, no internet
+7. How we'll know it's done: sentences I can test, such as &quot;When I enter ..., I see ...&quot;
+Write [PLEASE DECIDE] where something isn't settled.
+
+[Step 4: Look for gaps]
+Walk through it as three people who don't do things in order, and see what isn't clear. Fill the gap or turn it into a question.
+
+[Step 5: Hand it over]
+Write an opening I can paste into an AI coding tool. It should ask for the smallest version first and an explanation of the plan before any building.
+List the decisions I need to make, most important first.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Can the first version lose one more thing?</strong> Smaller is easier to finish.</li>
+<li><strong>Can you follow “how we’ll know it’s done”?</strong> You should be able to test it yourself.</li>
+<li><strong>Where the information is kept:</strong> If it’s about other people, find out before you start.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

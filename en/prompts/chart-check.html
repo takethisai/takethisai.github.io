@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check whether a chart is misleading | Take This AI</title>
+<meta name="description" content="Before you share a chart, check whether its scale, comparison or title could mislead people, and get suggestions for fixing it.">
+<meta property="og:title" content="Check whether a chart is misleading | Take This AI">
+<meta property="og:description" content="Before you share a chart, check whether its scale, comparison or title could mislead people, and get suggestions for fixing it.">
+<meta property="og:site_name" content="Take This AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/en/prompts/chart-check">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/chart-check">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/chart-check">
+<meta property="og:url" content="https://takethisai.github.io/en/prompts/chart-check">
+<meta property="og:image" content="https://takethisai.github.io/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>Take This AI</span></a><nav aria-label="Main menu"><a href="../index.html">Prompts</a><a href="../about.html">About</a><a class="swap" href="../../prompts/chart-check.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">中文</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1>Check whether a chart is misleading</h1>
+<p class="lede">Before you share a chart, check whether its scale, comparison or title could mislead people, and get suggestions for fixing it.</p>
+<div class="grab slip red"><div class="sheet"><a href="#prompt">See the prompt and what you’ll need</a><a href="#sample">See a sample result</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button></div>
+<p class="no-case">There’s no real project behind this page. We designed the prompt ourselves and had Claude run it once on made-up data. <a href="../about.html#no-case">Why many pages have no case</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="In this article"><ul><li><a href="#sample">Sample result</a></li><li><a href="#prompt">Copy this into your AI</a></li><li><a href="#check">What to check yourself</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip red"><h2>Sample result</h2><p>Claude produced this from made-up data. We’ve kept only the main parts. Your result will depend on your data and the AI you use.</p><p>The chart makes complaints look almost gone by September. They fell by only 7.9%, and <strong>complaints per 1,000 orders went up</strong>:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sample table"><table><thead>
+<tr>
+<th></th>
+<th class="short">April</th>
+<th class="short">September</th>
+<th class="short">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Complaints</td>
+<td class="short">101</td>
+<td class="short">93</td>
+<td class="short">-8 (-7.9%)</td>
+</tr>
+<tr>
+<td>Height of the bar above 90</td>
+<td class="short">11</td>
+<td class="short">3</td>
+<td class="short">-73%</td>
+</tr>
+<tr>
+<td>Orders</td>
+<td class="short">2,000</td>
+<td class="short">1,500</td>
+<td class="short">-25%</td>
+</tr>
+<tr>
+<td>Complaints per 1,000 orders</td>
+<td class="short">50.5</td>
+<td class="short">62.0</td>
+<td class="short">+23%</td>
+</tr>
+</tbody>
+</table></div><p>The vertical axis starts at 90, so a small drop looks huge. The chart also skips July and August with no note. Those were the two highest months, and both came after the new process started.</p>
+<p>The AI suggested starting the axis at 0, showing all nine months, and using a plain title: “Monthly complaints, January to September 2026.” The year was its own assumption, and it said so.</p>
+<p>It didn’t say the new process failed. It said it’s too early to tell, and that order numbers for five of the months are missing.</p>
+
+<details><summary>See the made-up data</summary><pre class="sample-data">Here are my answers to Step 1. All of this is made up.
+
+1. A bar chart. Title: &quot;New process sends complaints way down!&quot; The vertical axis runs from 90 to 102. The horizontal axis shows April, May, June and September. No values are labeled.
+2. Monthly complaints: January 88, February 91, March 95, April 101, May 99, June 97, July 103, August 104, September 93. Orders in the same months: April 2,000, May 2,050, June 1,980, September 1,500. The new process started June 15.
+3. To show my manager that the new process works.</pre></details>
+<p>Want to run it yourself? Copy the prompt and the made-up data together, then paste them into your AI. It will stop to check with you along the way. If it looks right, reply “go on.”</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt and sample data</strong></button></section>
+<section id="prompt" class="try slip red"><h2>Copy this into your AI</h2><p>Have these ready:</p>
+<ul>
+<li>The chart image, or a description of its type, scale and title</li>
+<li>The numbers behind it</li>
+</ul>
+<p>AI sometimes misreads values in an image, so include the original numbers.</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">Copy prompt</strong></button><pre tabindex="0" aria-label="Prompt text">You are my chart checker. Find where a chart could mislead people. Start with the impression it gives, then compare that with the real numbers.
+
+[Step 1: Ask me first]
+Before you start, ask me all of these questions at once. If I've already answered them, go straight to Step 2:
+1. What does the chart look like? (Ask me to upload it, or describe the type, where the axes start and end, the title and the labels.)
+2. What are the numbers behind it?
+3. What do I want it to show, and who is it for?
+
+[Step 2: First impression]
+Looking only at the chart, say in one sentence what most people would conclude.
+
+[Step 3: Compare with the numbers]
+Use code to work out the real difference. Say whether the first impression makes it look bigger or smaller than it is.
+
+[Step 4: Check each point]
+In a table, list: what you checked, how it is now, whether it could mislead, and how to fix it. Check:
+- Does the axis on a bar chart start at 0?
+- Are the time periods or gaps even?
+- Were only favorable dates chosen?
+- Are the things compared alike, with the same units?
+- Does it say how many people or items it covers?
+- Can the chart support what the title says?
+- Do colors, 3D effects or area make the difference look bigger?
+If there isn't enough information to tell, write &quot;can't tell.&quot;
+
+[Step 5: How to fix it]
+Up to three changes, starting with the most misleading. Give me a new title, the axis range and any note to add.
+If one sentence or a small table would say it more clearly, tell me.
+
+Start now.</pre></div><p class="note">We designed this prompt. AI makes mistakes, so check the results yourself.</p></section>
+<section id="check"><h2>What to check yourself</h2><ul>
+<li><strong>Show it to someone new for five seconds:</strong> Ask what they saw.</li>
+<li><strong>Line charts don’t always have to start at 0:</strong> But people should be able to see the range.</li>
+<li><strong>Missing data:</strong> Why does it start in that year? You should have a reason.</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">See all prompts</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>Take This AI takes apart AI projects people have published and designs prompts you can use right away. Every case links to its source.</p><p><a href="../about.html">How we pick cases and grade evidence</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "Copied. Paste it into your AI to start." : "Copy didn’t work. The text is selected, so press your copy shortcut.";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>

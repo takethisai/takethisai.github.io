@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>找出幾份資料互相矛盾的地方｜AI 拿去用</title>
+<meta name="description" content="把幾份資料放在一起，看哪裡說法不同，分清楚是真的矛盾，還是時間或定義不一樣。">
+<meta property="og:title" content="找出幾份資料互相矛盾的地方｜AI 拿去用">
+<meta property="og:description" content="把幾份資料放在一起，看哪裡說法不同，分清楚是真的矛盾，還是時間或定義不一樣。">
+<meta property="og:site_name" content="AI 拿去用">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://takethisai.github.io/prompts/find-conflicts">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://takethisai.github.io/prompts/find-conflicts">
+<link rel="alternate" hreflang="en" href="https://takethisai.github.io/en/prompts/find-conflicts">
+<meta property="og:url" content="https://takethisai.github.io/prompts/find-conflicts">
+<meta property="og:image" content="https://takethisai.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css?v=820a5ebd">
+<link rel="stylesheet" href="../style.css?v=553438ec">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top"><a class="brand" href="../index.html"><svg class="shape code" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8.5h20M6 12l2.5 2.4L6 16.8M11.5 16.8H17" fill="none"/></svg><svg class="shape ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5V4"/><circle cx="12" cy="2.8" r="1.8"/><path d="M3 11.5H1v5h2M21 11.5h2v5h-2"/><rect x="3" y="6.5" width="18" height="15" rx="4"/><path d="M8.5 17.5h7" fill="none"/><g fill="#16302a" stroke="none"><circle cx="8.3" cy="12.6" r="1.7"/><circle cx="15.7" cy="12.6" r="1.7"/></g></svg><svg class="shape human" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 22.5c0-5.6 4-8.6 9.5-8.6s9.5 3 9.5 8.6Z"/><circle cx="12" cy="7" r="5"/></svg><span>AI 拿去用</span></a><nav aria-label="主選單"><a href="../index.html">指令</a><a href="../about.html">關於</a><a class="swap" href="../en/prompts/find-conflicts.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<article>
+<header class="wrap case-head">
+<h1><span class="clause">找出幾份資料互相矛盾的地方</span></h1>
+<p class="lede">把幾份資料放在一起，看哪裡說法不同，分清楚是真的矛盾，還是時間或定義不一樣。</p>
+<div class="grab slip grey"><div class="sheet"><a href="#prompt">先看指令和要準備的東西</a><a href="#sample">看範例結果</a></div><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button></div>
+<p class="no-case">這一頁沒有對應的真實案例。指令由本站自己設計，用編出來的資料請 Claude 跑過一次。 <a href="../about.html#no-case">為什麼很多頁沒有案例</a></p>
+</header>
+<div class="wrap read">
+<nav class="toc" aria-label="本篇內容"><ul><li><a href="#sample">範例結果</a></li><li><a href="#prompt">複製給你的 AI</a></li><li><a href="#check">自己要檢查什麼</a></li></ul></nav>
+<div class="prose">
+<section id="sample" class="sample slip grey"><h2>範例結果</h2><p>這是用編出來的資料，請 Claude 實際跑出來的結果，只節錄重點。你的資料和使用的 AI 不同，結果也會不同。</p><p>五份資料有五個地方不一致，<strong>開放日期和最後花費都還不能確定</strong>。下面是其中四個：</p>
+<div class="scroll" tabindex="0" role="region" aria-label="範例表格"><table><thead>
+<tr>
+<th>哪裡不同</th>
+<th class="long">兩邊原文</th>
+<th class="short">分類</th>
+<th class="long">說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11 月還是十月</td>
+<td class="long">資料 2：「延後到 11 月開放」／資料 5：「十月一定會開。」</td>
+<td class="short">真的矛盾</td>
+<td class="long">開放月份不可能兩個都對。資料 5 晚了七個多星期，情況也可能變了</td>
+</tr>
+<tr>
+<td>日期定了沒有</td>
+<td class="long">資料 4：「開放日期另行公告。」／資料 5：「十月一定會開。」</td>
+<td class="short">說法強弱不同</td>
+<td class="long">公告沒有給日期，里長說得很肯定，但沒有說根據</td>
+</tr>
+<tr>
+<td>8 月還是 11 月</td>
+<td class="long">資料 1：「預計 2026 年 8 月完工」／資料 2：「延後到 11 月開放」</td>
+<td class="short">定義或範圍不同</td>
+<td class="long">一個說完工，一個說開放。完工以後還要驗收</td>
+</tr>
+<tr>
+<td>4,200 萬還是 5,000 萬</td>
+<td class="long">資料 1：「工程經費 4,200 萬元」／資料 2：「總經費約 5,000 萬元，包含周邊步道」</td>
+<td class="short">定義或範圍不同</td>
+<td class="long">新聞的數字包含步道，市公所的沒有說包不包含</td>
+</tr>
+</tbody>
+</table></div><p>這裡省略了漏水那一列。社區群組的訊息是轉述新聞，AI 沒有把它算成另一個獨立來源，所以「11 月」只有一個來源。</p>
+<p>兩個金額差了約 800 萬元，AI 沒有直接說那就是步道的錢。使用者比較信任市公所，但 AI 提醒，市公所的資料是 3 月的，也沒有寫開放日期。</p>
+
+<details><summary>看這次用的假資料</summary><pre class="sample-data">以下是我對第一步的回答。全部是編出來的假資料。
+
+1. 資料：
+資料 1（市公所網站，2026 年 3 月 2 日）：「河濱游泳池整修工程預計 2026 年 8 月完工。工程經費 4,200 萬元。」
+資料 2（地方新聞，2026 年 7 月 15 日）：「河濱游泳池因為漏水問題，延後到 11 月開放。總經費約 5,000 萬元，包含周邊步道。」
+資料 3（社區群組訊息，2026 年 7 月 20 日）：「泳池 11 月才會開，新聞有報。」
+資料 4（泳池公告照片，2026 年 9 月 1 日）：「工程於 8 月 28 日完工，驗收後開放。開放日期另行公告。」
+資料 5（里長的話，2026 年 9 月 5 日）：「十月一定會開。」
+2. 泳池什麼時候開放？花了多少錢？
+3. 我比較信任市公所。</pre></details>
+<p>想自己跑一次，可以把指令和假資料一起複製，貼到你的 AI。它中間會停下來問你，同意就回「繼續」。</p><button type="button" class="tear" data-sample><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令和假資料</strong></button></section>
+<section id="prompt" class="try slip grey"><h2>複製給你的 AI</h2><p>先準備：</p>
+<ul>
+<li>二到六份資料，註明來源和日期</li>
+<li>你想回答的問題</li>
+</ul>
+<p>AI 不能判斷誰說的是真話。它只能指出哪裡不同，以及可以怎麼查。</p>
+<div class="prompt"><button type="button" class="tear"><span class="stub" aria-hidden="true"></span><strong class="paper">複製指令</strong></button><pre tabindex="0" aria-label="指令內容">你是我的資料比對助理。請找出幾份資料不一致的地方。不可以用多數決決定哪個對，也不可以把不同的數字平均。
+
+【第一步：先問我】
+開始之前，請一次問完這些問題。我如果已經回答了，就直接進行第二步：
+1. 資料有哪些？（請我貼上，註明來源、日期和編號）
+2. 我想回答什麼問題？
+3. 有沒有我比較信任的來源？為什麼？
+
+【第二步：列出每份說了什麼】
+針對我的問題，用表格列出每份資料的說法、原文短句、日期、資料從哪裡來。
+如果有一份是引用另一份，要指出來，不能算成兩個獨立來源。
+
+【第三步：找出不同】
+每個不一致分成：
+- 真的矛盾：不可能同時是對的
+- 時間不同：情況可能變了
+- 定義或範圍不同：算的東西不一樣
+- 說法強弱不同：事實一樣，語氣不同
+- 看不出來：缺少什麼資訊
+附上兩邊原文。
+
+【第四步：現在可以說什麼】
+分成：資料都一致的、有爭議的、還不知道的。
+寫出一段我現在可以放心使用的說法，把不確定的地方寫出來。
+
+【第五步：怎麼確認】
+依重要程度列出要查的事，以及最適合問誰或看什麼原始資料。
+
+請用繁體中文。現在開始。</pre></div><p class="note">這段指令由本站設計。AI 可能出錯，結果請自己核對。</p></section>
+<section id="check"><h2>自己要檢查什麼</h2><ul>
+<li><strong>找最原始的來源：</strong> 三篇報導可能都引用同一份資料。</li>
+<li><strong>看日期：</strong> 很多矛盾只是情況已經改變。</li>
+<li><strong>自己信任的來源也會錯：</strong> 一樣要核對。</li>
+</ul>
+</section>
+<p class="back"><a href="../index.html">看所有指令</a></p>
+</div></div><p class="sr" id="said" role="status"></p></article>
+</main>
+<footer class="foot"><p>「AI 拿去用」拆解公開發表的 AI 實作，也設計可以直接用的指令。有案例的文章都附原文連結。</p><p><a href="../about.html">怎麼選案例、怎麼標示證據</a></p></footer>
+<script>
+(function () {
+  var said = document.getElementById('said'), article = document.querySelector('.prompt pre'), timer, last;
+  function reset() { if (last) last.classList.remove('torn'); last = null; clearTimeout(timer); }
+  function select(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function old(text) {
+    var t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok;
+  }
+  document.querySelectorAll('.tear').forEach(function (b) { b.addEventListener('click', function () {
+    var text = (article || b.parentNode.querySelector('pre')).textContent;
+    // 「指令＋假資料」：貼一次就能開始。
+    if ('sample' in b.dataset) text += '\n\n---\n\n' + document.querySelector('.sample-data').textContent;
+    function done(ok) {
+      var words = ok ? "已複製，貼到你的 AI 就能開始" : "沒有複製成功。文字已選取，請按複製鍵";
+      reset(); last = b; b.querySelector('.stub').textContent = words; b.classList.add('torn'); b.focus({ preventScroll: true });
+      said.textContent = ''; setTimeout(function () { said.textContent = words; }, 50);
+      if (!ok && article) { select(article); article.scrollIntoView({ block: 'center' }); }
+      timer = setTimeout(reset, 6000);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(old(text)); });
+    else done(old(text));
+  }); });
+})();
+</script>
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.toc a')), waiting = false;
+  var parts = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    waiting = false;
+    var now = 0, end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= innerHeight * .3) now = i; });
+    if (end) now = links.length - 1;
+    links.forEach(function (a, i) { if (i === now) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  function later() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
+  addEventListener('scroll', later, { passive: true }); addEventListener('resize', later); mark();
+})();
+</script>
+</body>
+</html>
